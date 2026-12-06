@@ -123,7 +123,7 @@
     "alchaincyf-huashu-art-motion": "用代码让画动起来的艺术动画 skill：35 种艺术风格、9 种解说语法，把静态画作成可运动的片子。",
     "mromidev-claude-animated-shorts": "Claude skill：用 Three.js 与 Remotion 做动画故事短片，把 2D 角色放进 3D 世界里讲故事。",
     "arjun988-blender-skills": "面向 Cursor、Claude Code、Kiro 与 Codex 的 94 个 Blender 专项 skills，经 MCP 覆盖从 blockout 到引擎导出的流程。",
-    "shinyobjectz-raea": "Render Anything Engine：向 AI 描述要做的内容。视频、动效、3D 与游戏写成 React/TypeScript，在本机 GPU 上渲染。Rust + Bevy，支持 macOS、Linux、Windows。许可存疑。",
+    "shinyobjectz-raea": "Render Anything Engine：向 AI 描述要做的内容。视频、动效、3D 与游戏写成 React/TypeScript，在本机 GPU 上渲染。Rust + Bevy，支持 macOS、Linux、Windows。这是应用，不是 skill。许可存疑。",
     "diffusionstudio-lottie": "面向 Claude Code 或 Codex 的 skill，用来生成 Lottie 动画。",
     "nateherkai-scroll-craft": "做滚动驱动沉浸式网站的 agent skill，可用于 Codex、Claude Code 及其他 coding agent，也以 Claude Code 插件形式提供。",
     "zenstory-ai-drama-skills": "AI 短剧与漫剧制作技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 coding agent。",
@@ -389,7 +389,7 @@
     "greensock-gsap": "GSAP（GreenSock Animation Platform）是 JavaScript 动画库。GitHub 许可字段为空（SPDX NONE 或 NOASSERTION），许可存疑。是库，不是 skill。",
     "motion-canvas-motion-canvas": "Motion Canvas 是用代码可视化想法的程序化动画库（programmatic animation）。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
     "ffmpegwasm-ffmpeg-wasm": "编译到 WebAssembly 的 FFmpeg，用于浏览器内视频处理。本行是封装库，不是 ffmpeg.org 上游树，也不是 skill。本行类型是动画或视频相关库，不是 skill。",
-    "zulko-moviepy": "MoviePy 是用 Python 编写视频剪辑脚本的库。本行是库，不是 skill。部分流程可能需要 API 或付费账号。本行类型是动画或视频相关库，不是 skill。",
+    "zulko-moviepy": "MoviePy 是用 Python 编写视频剪辑脚本的库。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
     "kkroening-ffmpeg-python": "ffmpeg-python 为 FFmpeg complex filters 提供 Python bindings。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
     "jiaaro-pydub": "pydub 是高层 Python 音频处理库（high-level audio），常用于视频后期。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
     "rive-app-rive-react": "Rive 的 React 运行时。Rive 是面向游戏、应用与交互界面的 agent-native 二维/三维引擎。本行是库，不是 skill。本行类型是动画或视频相关库，不是 skill。",
@@ -411,7 +411,7 @@
     "hallmark": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。",
     "lemomo-ai-lemo-opuscar": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
     "remotion-dev-skills": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
-    "shinyobjectz-raea": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
+    "shinyobjectz-raea": "本行是应用/引擎，不是 skill 套件。Agent skills 在 shinyobjectz/raea-skills（skills/raea/SKILL.md）。许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
     "feitangyuan-onetake": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
     "vincentwei1021-anything2explainer": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
     "nateherkai-herk-edit-kit": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。",
@@ -475,8 +475,7 @@
     "shmuelronen-comfyui-latentsyncwrapper": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。",
     "cth9191-motion-design": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。",
     "wilwaldon-claude-code-video-toolkit": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。",
-    "greensock-gsap": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。",
-    "zulko-moviepy": "部分流程可能需要 API 或付费账号。这是库，不是 skill。"
+    "greensock-gsap": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
   },
   "license_summaries": {
     "MIT": "可商用、可修改；保留必要版权与许可声明",

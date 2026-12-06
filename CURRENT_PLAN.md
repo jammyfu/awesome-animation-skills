@@ -38,6 +38,7 @@ Phase 2 coverage: vetted batch intake of skills, MCP, apps/tools, libraries and 
 - [x] Run `python3 tools/render_readme.py`, `python3 tools/verify.py`, `python3 tools/check_links.py`
 - [x] Open one PR against main; do not merge
 - [x] Add Preview / 封面 as the first include-table column (official GitHub social/OG hotlinks; CoderSkills unlabeled-private cell)
+- [x] Codex P1 on PR #2: classify raea as app-tool with `skills/raea/SKILL.md`; MoviePy `license_status=clear` MIT (not api-only)
 
 ## Verification
 

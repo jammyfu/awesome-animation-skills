@@ -1127,8 +1127,8 @@
       "id": "shinyobjectz-raea",
       "name": "raea",
       "url": "https://github.com/shinyobjectz/raea",
-      "type": "skill",
-      "table": "skill",
+      "type": "app",
+      "table": "app-tool",
       "categories": [
         "agent-skills",
         "motion",
@@ -1141,19 +1141,19 @@
       "license_source": "https://github.com/shinyobjectz/raea/blob/main/LICENSE",
       "has_skill_md": true,
       "skill_paths": [
-        "docs/manual/reference/cli/skill.md"
+        "skills/raea/SKILL.md"
       ],
       "repo_visibility": "public",
       "copyleft": false,
       "stars_observed": 5897,
       "stars_observed_at": "2026-12-07",
       "source": "pr-ready-2026-12-07",
-      "en": "Render Anything Engine: tell an AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on a local GPU. Rust plus Bevy; macOS, Linux and Windows. License unknown.",
-      "zh": "Render Anything Engine：向 AI 描述要做的内容。视频、动效、3D 与游戏写成 React/TypeScript，在本机 GPU 上渲染。Rust + Bevy，支持 macOS、Linux、Windows。许可存疑。",
-      "notes": "License not clearly declared on GitHub; recorded as unknown, SPDX not invented.",
+      "en": "Render Anything Engine: tell an AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on a local GPU. Rust plus Bevy; macOS, Linux and Windows. An app, not a skill. License unknown.",
+      "zh": "Render Anything Engine：向 AI 描述要做的内容。视频、动效、3D 与游戏写成 React/TypeScript，在本机 GPU 上渲染。Rust + Bevy，支持 macOS、Linux、Windows。这是应用，不是 skill。许可存疑。",
+      "notes": "App/engine, not a SKILL.md package. Agent skills live in the raea-skills submodule at skills/raea/SKILL.md, not docs/manual/reference/cli/skill.md. GitHub SPDX is NOASSERTION; README states FSL-1.1-ALv2.",
       "link_note": {
-        "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
-        "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+        "en": "App/engine, not a skill package. Agent skills live in shinyobjectz/raea-skills (skills/raea/SKILL.md). License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
+        "zh": "本行是应用/引擎，不是 skill 套件。Agent skills 在 shinyobjectz/raea-skills（skills/raea/SKILL.md）。许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
       },
       "preview": {
         "kind": "github-og",
@@ -10755,7 +10755,7 @@
       ],
       "license": "MIT",
       "license_spdx": "MIT",
-      "license_status": "api-only",
+      "license_status": "clear",
       "license_source": "https://github.com/Zulko/moviepy/blob/master/LICENCE.txt",
       "has_skill_md": false,
       "skill_paths": [],
@@ -10764,13 +10764,9 @@
       "stars_observed": 15269,
       "stars_observed_at": "2026-12-07",
       "source": "pr-ready-2026-12-07",
-      "en": "Python library for video editing. A library, not a skill. An API or paid account may be required depending on the pipeline.",
-      "zh": "MoviePy 是用 Python 编写视频剪辑脚本的库。本行是库，不是 skill。部分流程可能需要 API 或付费账号。本行类型是动画或视频相关库，不是 skill。",
-      "notes": "API / account may be required; keep license_status=api-only.",
-      "link_note": {
-        "en": "An API or paid account may be required depending on the pipeline. Do not treat this library as a skill.",
-        "zh": "部分流程可能需要 API 或付费账号。这是库，不是 skill。"
-      },
+      "en": "Python library for video editing. A library, not an agent skill.",
+      "zh": "MoviePy 是用 Python 编写视频剪辑脚本的库。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
+      "notes": "",
       "preview": {
         "kind": "github-og",
         "url": "https://opengraph.githubassets.com/e3acc0f6fdda3f2c0b772e1a2ba3bc2b32dc4870952f1e64bedcd2e7cc674601/Zulko/moviepy",

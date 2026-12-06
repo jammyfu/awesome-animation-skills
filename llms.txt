@@ -21,9 +21,9 @@ CC0 applies to this catalog's text, tables, docs and tools. It does not relicens
 
 ## Tables
 
-- Agent skills (animation / video): 253
+- Agent skills (animation / video): 252
 - MCP servers: 6
-- Apps and tools (some ship skills): 21
+- Apps and tools (some ship skills): 22
 - Libraries (not skills): 17
 - Models / post-production: 4
 - Design-adjacent skills (UI taste / anti-slop): 4

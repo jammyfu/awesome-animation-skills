@@ -123,7 +123,7 @@
     "alchaincyf-huashu-art-motion": "Art-animation skill that moves paintings with code: 35 art styles and 9 narration grammars.",
     "mromidev-claude-animated-shorts": "Claude skill for animated story shorts with 2D characters in a 3D world, using Three.js and Remotion.",
     "arjun988-blender-skills": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex. MCP-powered pipeline from blockout to engine export.",
-    "shinyobjectz-raea": "Render Anything Engine: tell an AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on a local GPU. Rust plus Bevy; macOS, Linux and Windows. License unknown.",
+    "shinyobjectz-raea": "Render Anything Engine: tell an AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on a local GPU. Rust plus Bevy; macOS, Linux and Windows. An app, not a skill. License unknown.",
     "diffusionstudio-lottie": "Agent skill that generates Lottie animations with Claude Code or Codex for a coding-agent workflow.",
     "nateherkai-scroll-craft": "Agent skill for building immersive scroll-driven websites. Works with Codex, Claude Code and other coding agents. Also available as a Claude Code plugin.",
     "zenstory-ai-drama-skills": "Agent skills for AI short dramas and motion comics: novel-to-script, visual setup, storyboards, image/video prompts and edit-to-finish. Aimed at Claude Code and Codex.",
@@ -389,7 +389,7 @@
     "greensock-gsap": "GSAP (GreenSock Animation Platform) is a JavaScript animation library. GitHub license field is empty (SPDX NONE or NOASSERTION); license unknown. A library, not a skill.",
     "motion-canvas-motion-canvas": "Motion Canvas is a programmatic animation library for visualizing ideas with code. A library, not an agent skill.",
     "ffmpegwasm-ffmpeg-wasm": "FFmpeg compiled to WebAssembly for in-browser video processing. This is a wrapper library, not the ffmpeg.org upstream tree and not a skill.",
-    "zulko-moviepy": "Python library for video editing. A library, not a skill. An API or paid account may be required depending on the pipeline.",
+    "zulko-moviepy": "Python library for video editing. A library, not an agent skill.",
     "kkroening-ffmpeg-python": "Python bindings for FFmpeg with support for complex filters. A library, not an agent skill.",
     "jiaaro-pydub": "High-level Python library for audio manipulation, often used in video post-production. A library, not an agent skill.",
     "rive-app-rive-react": "React runtime for Rive, an agent-native 2D and 3D engine for games, apps, and interactive UI. A library, not a skill.",
@@ -411,7 +411,7 @@
     "hallmark": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
     "lemomo-ai-lemo-opuscar": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
     "remotion-dev-skills": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
-    "shinyobjectz-raea": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
+    "shinyobjectz-raea": "App/engine, not a skill package. Agent skills live in shinyobjectz/raea-skills (skills/raea/SKILL.md). License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
     "feitangyuan-onetake": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
     "vincentwei1021-anything2explainer": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
     "nateherkai-herk-edit-kit": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
@@ -475,8 +475,7 @@
     "shmuelronen-comfyui-latentsyncwrapper": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
     "cth9191-motion-design": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
     "wilwaldon-claude-code-video-toolkit": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
-    "greensock-gsap": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
-    "zulko-moviepy": "An API or paid account may be required depending on the pipeline. Do not treat this library as a skill."
+    "greensock-gsap": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant."
   },
   "license_summaries": {
     "MIT": "Commercial use and modification; keep required notices",

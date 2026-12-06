@@ -60,6 +60,8 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(by_id["ffmpeg-skill"]["table"], "skill")
         self.assertEqual(by_id["mcp-for-blender"]["table"], "mcp")
         self.assertEqual(by_id["hyperframes"]["table"], "app-tool")
+        self.assertEqual(by_id["shinyobjectz-raea"]["table"], "app-tool")
+        self.assertEqual(by_id["shinyobjectz-raea"]["type"], "app")
         self.assertEqual(by_id["remotion"]["table"], "library")
         self.assertEqual(by_id["real-esrgan"]["table"], "model")
         self.assertEqual(by_id["unslop"]["table"], "design-adjacent")
@@ -69,6 +71,29 @@ class CatalogTests(unittest.TestCase):
             if e["id"] in {"remotion", "threejs"}:
                 self.assertEqual(e["type"], "library")
                 self.assertEqual(e["table"], "library")
+
+    def test_raea_is_app_with_real_skill_package_path(self):
+        raea = next(e for e in self.data["entries"] if e["id"] == "shinyobjectz-raea")
+        self.assertEqual(raea["type"], "app")
+        self.assertEqual(raea["table"], "app-tool")
+        self.assertIn("skills/raea/SKILL.md", raea["skill_paths"])
+        self.assertNotIn("docs/manual/reference/cli/skill.md", raea["skill_paths"])
+        self.assertIn("not a skill", raea["en"].lower())
+
+    def test_moviepy_is_clear_mit_library(self):
+        moviepy = next(e for e in self.data["entries"] if e["id"] == "zulko-moviepy")
+        self.assertEqual(moviepy["type"], "library")
+        self.assertEqual(moviepy["table"], "library")
+        self.assertEqual(moviepy["license_status"], "clear")
+        self.assertEqual(moviepy["license_spdx"], "MIT")
+        self.assertFalse(moviepy.get("link_note"))
+        blob = " ".join(
+            str(moviepy.get(k) or "")
+            for k in ("en", "zh", "notes", "license_status")
+        ).lower()
+        self.assertNotIn("api-only", blob)
+        self.assertNotIn("paid account", blob)
+        self.assertNotIn("付费账号", blob)
 
     def test_design_adjacent_not_in_skill_table(self):
         ids = {e["id"] for e in self.data["entries"] if e["table"] == "design-adjacent"}

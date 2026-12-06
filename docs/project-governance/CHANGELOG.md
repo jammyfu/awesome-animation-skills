@@ -1,5 +1,10 @@
 # CHANGELOG.md
 
+## 2026-12-07 (Codex P1 catalog honesty)
+
+- `shinyobjectz/raea` moved from the skill table to apps/tools. The listed skill path is `skills/raea/SKILL.md` (raea-skills submodule), not the CLI manual page. License stays unknown (GitHub SPDX NOASSERTION).
+- `zulko/moviepy` `license_status` is `clear` MIT. Dropped the incorrect API/account warning.
+
 ## 2026-12-07 (preview column)
 
 - Added a Preview / 封面 first column to every include table. Public rows hotlink the official GitHub social/OG card; CoderSkills uses a labeled private empty cell. Third-party preview files are not stored in this repo. Display is not a redistribution grant.

@@ -1,5 +1,10 @@
 # WORKLOG.md
 
+## 2026-12-07 — Codex P1 on PR #2
+
+- raea: type/table `app` / `app-tool`; skill path `skills/raea/SKILL.md` (submodule of shinyobjectz/raea-skills). Did not keep the CLI docs page as a fake skill package.
+- MoviePy: `license_status=clear`, MIT; removed api-only and paid-account copy. Regenerated READMEs. Did not merge.
+
 ## 2026-12-07 — Preview / 封面 column
 
 - Added `preview` on every include row. Public GitHub repos hotlink `openGraphImageUrl` (official social/OG card). CoderSkills is `private-none` (no leaked screenshot). guiji-renoise-remake uses the GitHub default OG card only, not demo MP4s.

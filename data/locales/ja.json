@@ -123,7 +123,7 @@
     "alchaincyf-huashu-art-motion": "コードで絵を動かすアートアニメーションスキル。画風 35 と解説文法 9 で、静止画を動く映像にする。",
     "mromidev-claude-animated-shorts": "Claude スキル。Three.js と Remotion でアニメ物語の短尺を作り、2D キャラを 3D 世界に置いて語る。",
     "arjun988-blender-skills": "Cursor、Claude Code、Kiro、Codex 向けの Blender 専門スキル 94。MCP 経由でブロックアウトからエンジン書き出しまで。",
-    "shinyobjectz-raea": "Render Anything Engine。AI に作りたいものを伝える。動画、モーショングラフィックス、3D、ゲームを React/TypeScript で書き、手元 GPU で描画。Rust + Bevy。macOS、Linux、Windows。ライセンス不明。",
+    "shinyobjectz-raea": "Render Anything Engine。AI に作りたいものを伝える。動画、モーショングラフィックス、3D、ゲームを React/TypeScript で書き、手元 GPU で描画。Rust + Bevy。macOS、Linux、Windows。アプリでありスキルではない。ライセンス不明。",
     "diffusionstudio-lottie": "Claude Code または Codex で Lottie アニメーションを生成するスキル。コーディングエージェント経由で書く。",
     "nateherkai-scroll-craft": "スクロール駆動の没入型サイトを作るエージェントスキル。Codex、Claude Code ほかで動く。Claude Code プラグインとしても提供。",
     "zenstory-ai-drama-skills": "AI 短編ドラマとモーションコミック向けスキル。小説から脚本、ビジュアル設定、絵コンテ、画像／動画プロンプト、編集まで。Claude Code / Codex 向け。",
@@ -389,7 +389,7 @@
     "greensock-gsap": "GSAP（GreenSock Animation Platform）は JavaScript アニメーションライブラリ。GitHub のライセンス欄は空（SPDX NONE または NOASSERTION）でライセンス不明／存疑。ライブラリでありスキルではない。",
     "motion-canvas-motion-canvas": "Motion Canvas はコードでアイデアを可視化するプログラム的アニメーションライブラリ。この行はライブラリでありエージェントスキルではない。種類はライブラリであり、アニメーションや動画用途の付表に載せる。スキルではない。",
     "ffmpegwasm-ffmpeg-wasm": "ブラウザ内動画処理向けに WebAssembly へコンパイルした FFmpeg。この行はラッパライブラリであり、ffmpeg.org 上流ツリーでもスキルでもない。",
-    "zulko-moviepy": "Python で動画編集するライブラリ。この行はライブラリでありスキルではない。パイプラインによっては API または有償アカウントが必要な場合がある。種類はライブラリであり、アニメーションや動画用途の付表に載せる。スキルではない。",
+    "zulko-moviepy": "Python で動画編集するライブラリ。この行はライブラリでありスキルではない。",
     "kkroening-ffmpeg-python": "複雑なフィルタに対応した FFmpeg の Python バインディング。動画処理グラフを組む。この行はライブラリでありエージェントスキルではない。種類はライブラリであり、アニメーションや動画用途の付表に載せる。スキルではない。",
     "jiaaro-pydub": "動画ポストでよく使う、高レベルな Python 音声操作ライブラリ。この行はライブラリでありエージェントスキルではない。種類はライブラリであり、アニメーションや動画用途の付表に載せる。スキルではない。",
     "rive-app-rive-react": "ゲーム、アプリ、インタラクティブ UI 向けのエージェントネイティブ 2D/3D エンジン Rive の React ランタイム。この行はライブラリでありスキルではない。",
@@ -411,7 +411,7 @@
     "hallmark": "デザイン隣接：UI の味／反スロップであり、動画タイムラインエンジンではない。",
     "lemomo-ai-lemo-opuscar": "ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
     "remotion-dev-skills": "ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
-    "shinyobjectz-raea": "ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
+    "shinyobjectz-raea": "この行はアプリ／エンジンでありスキルパッケージではない。エージェントスキルは shinyobjectz/raea-skills（skills/raea/SKILL.md）にある。ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
     "feitangyuan-onetake": "ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
     "vincentwei1021-anything2explainer": "ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
     "nateherkai-herk-edit-kit": "ライセンス不明（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
@@ -475,8 +475,7 @@
     "shmuelronen-comfyui-latentsyncwrapper": "ライセンス不明／存疑（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
     "cth9191-motion-design": "ライセンス不明／存疑（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
     "wilwaldon-claude-code-video-toolkit": "ライセンス不明／存疑（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
-    "greensock-gsap": "ライセンス不明／存疑（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。",
-    "zulko-moviepy": "パイプラインによっては API または有償アカウントが必要な場合がある。ライブラリでありスキルではない。"
+    "greensock-gsap": "ライセンス不明／存疑（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。"
   },
   "license_summaries": {
     "MIT": "商用・改変できる。必要な表示を残す。",
@@ -491,5 +490,5 @@
     "BSD-2-Clause": "商用・改変できる。必要な表示を残す。",
     "Unlicense": "パブリックドメイン奉献（Unlicense）"
   },
-  "source_sha256": "d7d3c35f3965e04b40b3922ad5500f1d5df665dd2b0a5b08ffd6099dec3564a5"
+  "source_sha256": "d1e268a567adb182ba21caef3bceef24036840165fcf62067a6fe9bd3e2461f2"
 }
