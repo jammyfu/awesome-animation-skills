@@ -94,7 +94,12 @@
       "source": "seed-post",
       "en": "Local video-editing skill for coding agents: 41 FFmpeg tool contracts plus MCP. Cut, captions, reframing, loudness and platform export with no cloud keys.",
       "zh": "给 coding agent 用的本地视频剪辑 skill：41 个 FFmpeg 工具合同 + MCP；裁剪、字幕、 reframing、响度、平台导出，无云端密钥。",
-      "notes": "Core skill. Do not confuse with upstream FFmpeg."
+      "notes": "Core skill. Do not confuse with upstream FFmpeg.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1356077516/f66b5343-33ba-4d7f-b3cc-72c5eab733f0",
+        "custom": true
+      }
     },
     {
       "id": "anidoodle",
@@ -124,7 +129,12 @@
       "source": "seed-post",
       "en": "Turns illustration, looped motion and launch videos into reproducible code. Ships as Claude/Codex plugins with an anidoodle SKILL.md and engine.",
       "zh": "把插画/循环动画/发布片写成可复现代码；Claude/Codex 插件形态，含 anidoodle SKILL.md 与引擎。",
-      "notes": "True motion-oriented agent skill/plugin."
+      "notes": "True motion-oriented agent skill/plugin.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1381356320/25714b81-e333-4ef0-ae7a-396a05c370ae",
+        "custom": true
+      }
     },
     {
       "id": "emilkowalski-skills",
@@ -160,7 +170,12 @@
       "source": "search",
       "en": "Designer/engineer skill pack: animate, choreograph, animation-performance/vocabulary, plus improve/review/remove-animations. Web/UI motion, not FFmpeg editing.",
       "zh": "设计师/工程师向 skill 包：animate、choreograph、animation-performance/vocabulary、improve/review/remove-animations 等。偏 Web/UI 动效，不是 FFmpeg 剪辑。",
-      "notes": "Web/UI motion skills."
+      "notes": "Web/UI motion skills.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ec0cd34ca6e604c0ffdc7002867f6b25bb5c125272cd8038297c847498068c6e/emilkowalski/skills",
+        "custom": false
+      }
     },
     {
       "id": "guiji-renoise-remake",
@@ -194,6 +209,11 @@
       "link_note": {
         "en": "License unknown (no LICENSE). Do not copy commercial demo assets.",
         "zh": "许可存疑（无 LICENSE）。禁止复制商业演示成片。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/823b81bf7bbf292bb59fbbb738d63f1ed3734e0b59630ca71d07bbdabddf425c/10291124jcjc-dotcom/guiji-renoise-remake",
+        "custom": false
       }
     },
     {
@@ -224,7 +244,12 @@
       "source": "search",
       "en": "Reusable coding-agent skills for games: feel, combat, camera, engine adapters and runnable examples. Game animation, not short-form editing.",
       "zh": "用 coding agent 做游戏的可复用 skills（手感、战斗、相机、引擎适配等）与可运行示例。偏游戏动画/手感，与短视频剪辑不同轨。",
-      "notes": "jammyfu public repo."
+      "notes": "jammyfu public repo.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/edc9443f07e03549ff6014eb32e830cb3e91c0845d207ff92ef0cd02aa0fb8f1/jammyfu/open-game-skills",
+        "custom": false
+      }
     },
     {
       "id": "coderskills-video-bundle",
@@ -267,6 +292,11 @@
       "link_note": {
         "en": "Source repository is currently private. Skill paths named for maintainers; not a public install source.",
         "zh": "源仓目前为私有。此处只列出 skill 路径，不是公开安装源。"
+      },
+      "preview": {
+        "kind": "private-none",
+        "url": null,
+        "custom": false
       }
     },
     {
@@ -298,6 +328,11 @@
       "link_note": {
         "en": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
         "zh": "GPL-3.0 copyleft。与专有管线结合时需履行源码义务。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5efd9b3e10c7ab87fd2610d7c2e1309bba059bd83ebe3f7611ca805c01b4ed09/ahujasid/mcp-for-blender",
+        "custom": false
       }
     },
     {
@@ -330,7 +365,12 @@
       "source": "seed-post",
       "en": "Open-source AI video editor: write HTML/motion, render MP4. Ships Claude/Codex/Cursor plugins and agent skills (captions, changelog videos, motion doctrine). This row is a tool, not a skill.",
       "zh": "开源 AI 视频编辑器：写 HTML/动效后渲染 MP4；带 Claude/Codex/Cursor 插件与多套 agent skills。主体是工具，不是单一 skill。",
-      "notes": "App/tool that includes skills."
+      "notes": "App/tool that includes skills.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375",
+        "custom": true
+      }
     },
     {
       "id": "openscreen",
@@ -362,7 +402,12 @@
       "source": "seed-post",
       "en": "Open-source GPU-accelerated screen recorder / demo-video app (Windows/macOS/Linux) with openscreen-capture/demo/motion/effects agent skills. An app, not a skill.",
       "zh": "开源 GPU 加速录屏/演示片工具（Win/macOS/Linux）；附 openscreen-capture/demo/motion/effects 等 agent skills。这是应用，不是 skill。",
-      "notes": "App plus plugin skills."
+      "notes": "App plus plugin skills.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e0c85b01d3182ad678c3358587e5c9a9a7aa145a3a785f487e0e39bf2f99b031/getopenscreen/openscreen",
+        "custom": false
+      }
     },
     {
       "id": "open-design",
@@ -391,7 +436,12 @@
       "source": "seed-post",
       "en": "Local-first collaborative AI design workspace for motion, prototypes, sites, decks and graphic video. Includes design-templates and contribution skills. An app, not a single skill.",
       "zh": "本地优先的协作 AI 设计工作区，可做 motion/原型/站点/演示/图视频；含 design-templates 与贡献向 skills。是应用，勿整仓当单一 skill。",
-      "notes": "Large design app."
+      "notes": "Large design app.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1223170290/77c7d9e3-c082-47b5-9061-c485cab6d710",
+        "custom": true
+      }
     },
     {
       "id": "money-printer-turbo",
@@ -419,7 +469,12 @@
       "source": "search",
       "en": "Workflow tool that auto-builds HD short videos from a topic/keyword. Ships docs/skill/SKILL.md. Type=tool; promotional/sponsor content may appear upstream.",
       "zh": "按主题/关键词自动化生成高清短视频的工作流工具；仓内 docs/skill/SKILL.md。类型是 tool，不是 skill。注意上游推广/赞助内容。",
-      "notes": "Pipeline/tool with a skill doc."
+      "notes": "Pipeline/tool with a skill doc.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7dd1a2a7aceddd6f44caa163cc48d78b260d1dc4bac055b24b40a11b0dba0ab5/harry0703/MoneyPrinterTurbo",
+        "custom": false
+      }
     },
     {
       "id": "remotion",
@@ -451,6 +506,11 @@
       "link_note": {
         "en": "Restrictive dual license: free for individuals/small orgs; Company License required above the size threshold.",
         "zh": "限制性双许可：个人/小团队免费；超过规模阈值需 Company License。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/274495425/970f34be-47bd-4010-9def-bc1bf7fb0669",
+        "custom": true
       }
     },
     {
@@ -477,7 +537,12 @@
       "source": "seed-post",
       "en": "JavaScript 3D library for the browser (WebGL/WebGPU). Animation infrastructure, not an agent skill. This catalog does not vendor Three.js.",
       "zh": "浏览器端 JavaScript 3D 库（WebGL/WebGPU），动画相关基础设施。不是 agent skill。本仓不 vendor Three.js。",
-      "notes": "Related library appendix only."
+      "notes": "Related library appendix only.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/576201/6c52fa00-6238-11eb-8763-f36f6e226bba",
+        "custom": true
+      }
     },
     {
       "id": "real-esrgan",
@@ -503,7 +568,12 @@
       "source": "seed-post",
       "en": "Practical image/video super-resolution and restoration. A model/tool, not an agent skill. Upstream last pushed 2024-08; still a common post step.",
       "zh": "实用图像/视频超分与修复算法实现。是模型/工具，不是 agent skill。上游较久未推（2024-08），但仍是常用后期项。",
-      "notes": "Model/post appendix."
+      "notes": "Model/post appendix.",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/387326890/6c552346-f525-47b6-a22e-1f3575422a5f",
+        "custom": true
+      }
     },
     {
       "id": "unslop",
@@ -536,6 +606,11 @@
       "link_note": {
         "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
         "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/776ab9bcc995c789c46bb61fdfb35898ff3187d54ba74a0855ea62f35ce7b5f6/heydamir/unslop",
+        "custom": false
       }
     },
     {
@@ -570,6 +645,11 @@
       "link_note": {
         "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
         "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/53011d802c969c4597549b7ddf33ff0c8bcba71a7d8d9f00b4b4f726add22fd6/pbakaus/impeccable",
+        "custom": false
       }
     },
     {
@@ -603,6 +683,11 @@
       "link_note": {
         "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
         "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1162099055/0a968964-fdca-4781-853b-84afc2bc2d31",
+        "custom": true
       }
     },
     {
@@ -635,6 +720,11 @@
       "link_note": {
         "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
         "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1a94d46c8b32278c7719e36532f9a526b2fd8f1a90d1c44a57d5450f4bc8ef08/Nutlope/hallmark",
+        "custom": false
       }
     },
     {
@@ -667,6 +757,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1389011744/04eb4278-1a5c-42b0-8a7e-be7c03f48516",
+        "custom": true
       }
     },
     {
@@ -696,7 +791,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code and Codex skill for editable product promo videos in Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench, and JianYing (CapCut CN) export.",
       "zh": "面向 Claude Code 与 Codex 的 Remotion 产品宣传片 skill：124 张镜头配方卡、150 个动效预览、节拍同步、声音设计、Motion Workbench 与剪映导出。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1305663861/4b328b82-5651-427a-a3db-57fe949bdcf9",
+        "custom": true
+      }
     },
     {
       "id": "latent-spaces-brag",
@@ -724,7 +824,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that turns a project you just built into a short, shareable launch video with one command.",
       "zh": "面向 coding agent 的 skill：把刚完成的项目用一条命令做成可分享的短发布视频，用来对外展示刚构建的成果。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/11ada139f4380bc574058b8dd714fb69ac59dcd8222bc9d0eb2cc709d2a73f3a/latent-spaces/brag",
+        "custom": false
+      }
     },
     {
       "id": "greensock-gsap-skills",
@@ -758,7 +863,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Official GreenSock AI skills for GSAP: they teach coding agents core usage, timelines, ScrollTrigger, plugins, React/Vue/Svelte, performance, and common animation patterns.",
       "zh": "GreenSock 官方 GSAP AI skills，教 coding agent 正确使用核心 API、时间线、ScrollTrigger、插件、React/Vue/Svelte 与性能做法。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e5a3adf6e628ae9490c646aec8347fe8bf9c0002e55605483fda10f30a562ef4/greensock/gsap-skills",
+        "custom": false
+      }
     },
     {
       "id": "juneyaooo-rea-video",
@@ -785,7 +895,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Reverse-engineer a video shot by shot, whether filmed, AI-generated or coded, and how to remake it. Breakdowns use the open VIDEO.md format.",
       "zh": "逆向拆解视频的 agent skill：逐镜头判断是实拍、AI 生成还是代码制作，并说明如何复刻；拆解结果按开放的 VIDEO.md 格式输出。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1438661890/d788df99-c663-416e-8859-67af82fb3eff",
+        "custom": true
+      }
     },
     {
       "id": "patch-gg-pixelfx",
@@ -811,7 +926,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "244 pixel-art effects, each a small piece of code, plus a Claude Code skill to author more of your own.",
       "zh": "收录 244 个像素画效果，每个都是一小段代码，并附带 Claude Code skill，用来继续自制同类效果。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b8521d2389f4fd3724350cca36e9ec9abc06edfc7c321df291fd67e9c0cd1a83/patch-gg/pixelfx",
+        "custom": false
+      }
     },
     {
       "id": "kaomei-stickman-video-director",
@@ -839,7 +959,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code, Codex and similar agent skill: turn a script into animated stickman videos for faceless YouTube, Shorts and TikTok. 20+ styles with voiceover, captions and SFX. MIT.",
       "zh": "面向 Claude Code、Codex 等的 agent skill：把脚本做成火柴人动画视频，用于无露脸 YouTube、Shorts 与 TikTok。20 余种风格，含旁白、字幕与音效。MIT。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9d8dab756549c597c5f41aedbad0cc9ce5283ccb237b6884b9a978c777d05df9/kaomei/stickman-video-director",
+        "custom": false
+      }
     },
     {
       "id": "remotion-dev-skills",
@@ -882,6 +1007,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d7cabd002b0ade3590b370c1dbcfdb348397fab1ccbdee7dab56d63dd46c8108/remotion-dev/skills",
+        "custom": false
       }
     },
     {
@@ -909,7 +1039,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Art-animation skill that moves paintings with code: 35 art styles and 9 narration grammars.",
       "zh": "用代码让画动起来的艺术动画 skill：35 种艺术风格、9 种解说语法，把静态画作成可运动的片子。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1406706284/9452a39e-6cc8-453b-99d2-2fc49fcf9e89",
+        "custom": true
+      }
     },
     {
       "id": "mromidev-claude-animated-shorts",
@@ -938,7 +1073,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude skill for animated story shorts with 2D characters in a 3D world, using Three.js and Remotion.",
       "zh": "Claude skill：用 Three.js 与 Remotion 做动画故事短片，把 2D 角色放进 3D 世界里讲故事。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/476a6459df9a9d9c1d95df2aee8dd723bb6a7212461cadf617c1d03dedcd259b/mromidev/claude-animated-shorts",
+        "custom": false
+      }
     },
     {
       "id": "arjun988-blender-skills",
@@ -976,7 +1116,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex. MCP-powered pipeline from blockout to engine export.",
       "zh": "面向 Cursor、Claude Code、Kiro 与 Codex 的 94 个 Blender 专项 skills，经 MCP 覆盖从 blockout 到引擎导出的流程。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f57f9f02fe93eccb87283fa47cadc1f3c95fbb9519dc869f96cd01b8a0dd40a6/arjun988/blender-skills",
+        "custom": false
+      }
     },
     {
       "id": "shinyobjectz-raea",
@@ -1009,6 +1154,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2",
+        "custom": true
       }
     },
     {
@@ -1036,7 +1186,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that generates Lottie animations with Claude Code or Codex for a coding-agent workflow.",
       "zh": "面向 Claude Code 或 Codex 的 skill，用来生成 Lottie 动画。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fad4d5a3ac18154ed97ada4ca39fd8108cdfb7668fb56eebba1c18cbfedc32cb/diffusionstudio/lottie",
+        "custom": false
+      }
     },
     {
       "id": "nateherkai-scroll-craft",
@@ -1062,7 +1217,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for building immersive scroll-driven websites. Works with Codex, Claude Code and other coding agents. Also available as a Claude Code plugin.",
       "zh": "做滚动驱动沉浸式网站的 agent skill，可用于 Codex、Claude Code 及其他 coding agent，也以 Claude Code 插件形式提供。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a29a60c906471d585f3f124f046617f706116fb69dd977a87047eba1be622ef5/nateherkai/scroll-craft",
+        "custom": false
+      }
     },
     {
       "id": "zenstory-ai-drama-skills",
@@ -1101,7 +1261,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for AI short dramas and motion comics: novel-to-script, visual setup, storyboards, image/video prompts and edit-to-finish. Aimed at Claude Code and Codex.",
       "zh": "AI 短剧与漫剧制作技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 coding agent。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5adb9b4eddea26b71b9ec72e7d861d954ff23a7e34f5bb8a562e1e8b2e844a0c/zenstory-ai/drama-skills",
+        "custom": false
+      }
     },
     {
       "id": "el4cteo-blender-skills",
@@ -1139,7 +1304,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Blender 5.3 workflows as agent skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "zh": "把 Blender 5.3 流程做成 agent skills，面向 Claude Code、Codex、Gemini CLI、Copilot 与 Cursor：建模、UV、PBR、烘焙、绑定、动画、导出与质检。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a3adb189c8bf630e70638ec0d513a924226ac67160d125fa97bec4214cc22cf3/EL4CTEO/blender-skills",
+        "custom": false
+      }
     },
     {
       "id": "feitangyuan-onetake",
@@ -1170,6 +1340,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ec7ffdee1c57f764d8f6f0158ec6c0e5751697489c1b664a0c6a65e064a28ed6/feitangyuan/onetake",
+        "custom": false
       }
     },
     {
@@ -1208,7 +1383,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Three.js skill pack covering animation, fundamentals and interaction for coding agents.",
       "zh": "面向 Three.js 的 skill 包，覆盖动画、基础与交互，供 coding agent 编写浏览器三维动效。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6585ac9ba59a42461d3381eae2db6fd75919db8f48939aa5c51349437f196875/CloudAI-X/threejs-skills",
+        "custom": false
+      }
     },
     {
       "id": "elvarofficial-teardown",
@@ -1235,7 +1415,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that turns a machine into an interactive 3D simulator you can take apart.",
       "zh": "Claude Code skill：把一台机器做成可拆解的交互 3D 模拟器，用来拆开看内部结构。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1439522537/bdfd9e2b-0ca9-4146-b1cb-75a376517286",
+        "custom": true
+      }
     },
     {
       "id": "lottiefiles-motion-design-skill",
@@ -1263,7 +1448,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion design principles for AI agents: timing, easing, choreography, and Disney animation principles adapted for UI.",
       "zh": "给 AI agent 的动效设计原则 skill：时间、缓动、编排，以及面向 UI 改写的迪士尼动画原则，用来约束界面动效而不是剪片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/80f1c917705d8ffaab5508ff30721adf226bf945ade32f26d2a836682b12244c/LottieFiles/motion-design-skill",
+        "custom": false
+      }
     },
     {
       "id": "vincentwei1021-anything2explainer",
@@ -1296,6 +1486,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fc54b8f25af381b6b03839426d47808f30de4db90caed1d61100e95772aa8e26/Vincentwei1021/anything2explainer",
+        "custom": false
       }
     },
     {
@@ -1323,7 +1518,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for browser motion graphics: openers, promos, bumpers, kinetic type, and five explainer styles. Single index.html output. Works with Claude Code, Codex, Gemini CLI and Cursor.",
       "zh": "浏览器动效 agent skill：片头、宣传、bumper、动态字，以及五种讲解风格。输出单个 index.html。可用于 Claude Code、Codex、Gemini CLI、Cursor。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b37b14dd8ef910ef679aeb7ecf597811699738e6cfcca67d45cd2e7a4102f018/bangtutorial/bang-motion",
+        "custom": false
+      }
     },
     {
       "id": "alchaincyf-huashu-motion",
@@ -1350,7 +1550,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that has a coding agent produce product launch films: it can compose music and edit by pointing at a frame.",
       "zh": "让 coding agent 做产品宣传片的 skill：会作曲，并能指着画面修改指定帧，而不是只给一条成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1424340323/42c72146-fa8c-48c7-b5b8-92f1470bd2bf",
+        "custom": true
+      }
     },
     {
       "id": "majidmanzarpour-threejs-game-skills",
@@ -1386,7 +1591,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for playable Three.js browser games: gameplay, graphics, UI, QA, and optional AI-generated 3D, image and audio assets.",
       "zh": "用 Three.js 做可玩浏览器游戏的 agent skills，覆盖玩法、画面、UI、质检，以及可选的 AI 生成 3D / 图像 / 音频资源。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8bd3563dc290489e000812156df51c6cb56fcb41da5b4b409c0734a3b4a267fb/majidmanzarpour/threejs-game-skills",
+        "custom": false
+      }
     },
     {
       "id": "niazmorshed2007-reanimate",
@@ -1412,7 +1622,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that reverse-engineers an animation frame by frame, then checks that the remake moves the same way.",
       "zh": "Claude Code skill：逐帧逆向已有动画，再验证复刻的运动是否与原片一致。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/322e458542f1cc13580fa635ad78190bf36a3fd910b7f948cf81572195d39e83/NiazMorshed2007/reanimate",
+        "custom": false
+      }
     },
     {
       "id": "nateherkai-herk-edit-kit",
@@ -1456,6 +1671,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0b2482e6ed3098ad98837493ba6ddd2988d7ed2f552654860b5acc23be26291c/nateherkai/herk-edit-kit",
+        "custom": false
       }
     },
     {
@@ -1490,7 +1710,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Video-editing agent built with Claude Code Skills, for cutting video inside a coding-agent workflow.",
       "zh": "用 Claude Code Skills 做成的视频剪辑 Agent，在 coding agent 对话里完成剪辑步骤。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/917b9cb071d6ff2865a50d8169d34a1605629da5484c99cff6d4f6562b53bb02/Agentchengfeng/chengfeng-videocut-skills",
+        "custom": false
+      }
     },
     {
       "id": "oil-oil-oil-motion",
@@ -1517,7 +1742,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Web animation skill for Claude Code and Codex: page motion that follows scroll and the mouse.",
       "zh": "面向 Claude Code 与 Codex 的网页动画 skill，做跟着滚动和鼠标动的页面动效，而不是时间线剪辑。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/47e523b6392c0c8c6f9cd8b6e5aef0978c7579dd28940408317de29bf2c0d0e4/oil-oil/oil-motion",
+        "custom": false
+      }
     },
     {
       "id": "academa-labs-manimgx",
@@ -1545,7 +1775,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent animation engine for math and 3D videos using Manim's Python API on a Rust GPU core.",
       "zh": "给 agent 用的动画引擎：用 Manim 的 Python API 做数学讲解与 3D 视频，底层是 Rust GPU 核心。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/35462f533d79dadd20a123fa17b619c3ec6c67b49af96e9aa7e76f58a6945d38/academa-labs/manimgx",
+        "custom": false
+      }
     },
     {
       "id": "digitalsamba-agent-video-toolkit",
@@ -1583,7 +1818,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Make videos with a coding agent: script, AI voiceover, music, clips and render, using open-source models.",
       "zh": "用 coding agent 做视频：从脚本、AI 旁白、配乐、片段到渲染，整条链路基于开源模型。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f0dbb6f5ad6181182a3e2af072d6251751c89079b2a0ac84c88b872eb1f69d7d/digitalsamba/agent-video-toolkit",
+        "custom": false
+      }
     },
     {
       "id": "motionsites-ai-claude-skill",
@@ -1614,6 +1854,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6de0e60c8c984c9360d4b70303cd011a246b4814539c32572ab983bcea1f5f02/Motionsites-AI/claude-skill",
+        "custom": false
       }
     },
     {
@@ -1641,7 +1886,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for procedural canvas explainers: short single-file videos with story, look and storyboard check-ins. Seven built-in styles or a match from references; optional beat-mapped music.",
       "zh": "面向 Claude Code 的程序化 canvas 讲解视频：单文件短片，含故事、外观与分镜确认。7 种内置风格或按参考匹配；可选按节拍贴音乐与产品截图。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e41a60210a8dd704ce204e2e08c9faac7a28e649529040b3f18dcb6f6fd85f47/cth9191/animate",
+        "custom": false
+      }
     },
     {
       "id": "nolangz-pixel2motion",
@@ -1669,7 +1919,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "AI logo animation skill: turn raster PNG/JPG logos into SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence.",
       "zh": "AI logo 动画 skill：把 PNG/JPG 栅格 logo 做成 SVG 动画、动态 HTML 演示、GIF/视频预览与动效质检材料。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/36517536638c751b6ab803c9b37d3e74df15c87981096e2df375dd3679d0d552/nolangz/pixel2motion",
+        "custom": false
+      }
     },
     {
       "id": "vincentwei1021-video-talkcraft",
@@ -1702,6 +1957,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/16341439da17090465931f29cb76b11f44b6d6358644a855b00bb797c2638d44/Vincentwei1021/video-talkcraft",
+        "custom": false
       }
     },
     {
@@ -1746,6 +2006,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fb567ba6031b89e6c555f19df9a7c796413bed57e594533988e7cf6afc843089/vibe-motion/skills",
+        "custom": false
       }
     },
     {
@@ -1778,6 +2043,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1447586025/c7dc900b-e055-48b4-868b-d204b7fe09a3",
+        "custom": true
       }
     },
     {
@@ -1805,7 +2075,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Editorial halftone paper-collage B-roll agent skill: three-gate review, Gemini Omni Flash first-and-last-frame assembly into animation.",
       "zh": "半调纸拼贴 B-roll 的 agent skill：三闸门审批，用 Gemini Omni Flash 按首尾帧组装动画。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/03f150342107f6852ca906440dd929cff22ad207f07114c575d6fd6e0c939683/pyang5166/gbro-collage-broll",
+        "custom": false
+      }
     },
     {
       "id": "remocn-remocn",
@@ -1838,7 +2113,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Remotion plugin that supplies animations, transitions, backgrounds and scenes, plus a video skill.",
       "zh": "Remotion 插件：提供动画、转场、背景与场景，并带一条视频 skill，给 Remotion 项目用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3d91cbe2a86d47e287356b9f528e6849e35e59797b211102ffa55710c4609d0c/Remocn/remocn",
+        "custom": false
+      }
     },
     {
       "id": "artemnovitckii-claude-animation-skills",
@@ -1875,7 +2155,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Eleven Claude Code skills that make reel animations without footage: low-poly, Minecraft voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figures, map routes, exploded views, line graphs.",
       "zh": "11 个无需实拍素材的 Claude Code 动画 skills，含低多边形、Minecraft 风体素、3D 卡通讲解、Kurzgesagt 风太空、Dan Koe 线稿、火柴人、地图路线、爆炸视图与折线图。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e3b640d6e972a693f61468d622280e8387f13e2f37f1c421210a1d8e555f205f/artemnovitckii/claude-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "tejashmakwana-motionmaxxing",
@@ -1903,7 +2188,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that restyles generic AI videos toward a motion-designer look, instead of leaving them as unedited slop.",
       "zh": "把看起来像 AI 乱生成的视频往动效设计处理上改的 agent skill，用来收掉 slop 观感。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f3905e866f655bae1237dbada6339827f852315fc1650156cd7c6305b98196f3/Tejashmakwana/motionmaxxing",
+        "custom": false
+      }
     },
     {
       "id": "juliobsz-skills",
@@ -1931,7 +2221,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that builds websites from a one-line prompt, with Awwwards/jury-oriented motion quality.",
       "zh": "用一行提示搭建网站、并按 Awwwards/jury 动效质量取向处理的 agent skill，偏网页动效而不是剪片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/75688b2b8ecd796c99dbddb35af38c8d531dbe89f01bfa2cc6e4b62acc5019d1/juliobsz/skills",
+        "custom": false
+      }
     },
     {
       "id": "kubai087-kubai-icons",
@@ -1963,6 +2258,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f9eaa4dadbb01cb0c2573ea915649ae413074134038d0232255e581c7066897a/kubai087/kubai-icons",
+        "custom": false
       }
     },
     {
@@ -1994,6 +2294,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/03db6845e4cd5e33df6ae4a14229a326957eee1b10ca2ce1e4a0a7f0448e07e4/XiaoyeCodes/code-animation-prompts",
+        "custom": false
       }
     },
     {
@@ -2021,7 +2326,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that turns a topic into a narrated explainer video for a coding agent to run.",
       "zh": "把一个主题做成带旁白讲解视频的 agent skill，给 coding agent 按题出片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4fed5dce95c6d624a51c1c9849047c774372fc9e380e502dd0937de4c8ee16e7/Agents365-ai/video-podcast-maker",
+        "custom": false
+      }
     },
     {
       "id": "leonxlnx-cinetic",
@@ -2048,7 +2358,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Cinematic launch films and motion design written in code, directed by a coding agent.",
       "zh": "用代码做电影感发布片与动效设计，由 coding agent 担任导演来调度这场片子。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dbea734f2e1f088477fb040734af3abc7b373f20fe44763aff56d7224105d0d4/Leonxlnx/cinetic",
+        "custom": false
+      }
     },
     {
       "id": "kylezantos-design-motion-principles",
@@ -2075,7 +2390,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion design skill with two modes: build interactive components with purposeful motion, or audit existing animations. Guidance distilled from published work of Emil Kowalski, Jakub Krehel and Jhey Tompkins.",
       "zh": "动效设计 skill，两种模式：用有目的的动效做交互组件，或审计已有动画。指引提炼自 Emil Kowalski、Jakub Krehel、Jhey Tompkins 的公开作品。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/96563bd4bf58506f8a53ae4a618ece8b906a5bedcd967500d0f1674090dbf1cc/kylezantos/design-motion-principles",
+        "custom": false
+      }
     },
     {
       "id": "barty-bart-motion-graphics",
@@ -2111,6 +2431,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b846eec2ac96cd78411ab7b1b722b1f1e93bf7be1c2d8e0b89bc74886bac172f/Barty-Bart/motion-graphics",
+        "custom": false
       }
     },
     {
@@ -2143,6 +2468,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4bcb5b671001242865e3c71b14516144acbb9428518ca380efa711c88d0829bc/dacnay816y62-hub/cinema-dna-21x9x3",
+        "custom": false
       }
     },
     {
@@ -2173,7 +2503,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code and Claude Desktop skill for creating and editing Remotion motion-graphics videos: B-roll, captions, and sound design from a prompt.",
       "zh": "面向 Claude Code 与 Claude Desktop 的 Remotion 动态图形 skill：用一条提示词创建和编辑运动图形视频，覆盖 B-roll、字幕与声音设计。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/98200bd2fbe00be95c88d6f7a53b3357616429f98718fe27a33af4936eb30afa/haidrrrry/claude-remotion-skill",
+        "custom": false
+      }
     },
     {
       "id": "vincentsch-explainroo",
@@ -2201,7 +2536,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for explainer videos and product demos: local Kokoro voice, Whisper word timing, and a canvas renderer turn a script into a narrated MP4.",
       "zh": "开源 agent skill，用来做讲解片和产品演示：本地 Kokoro 配音、Whisper 字级时间轴、canvas 渲染，把脚本做成带旁白的 MP4。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/15dca8e4cd83923aa09495a448abc86a778d89c083d2ad03c3e78d48308658ac/vincentsch/explainroo",
+        "custom": false
+      }
     },
     {
       "id": "freshtechbro-claudedesignskills",
@@ -2244,6 +2584,11 @@
       "link_note": {
         "en": "Animation/video subset only; not the whole design monorepo.",
         "zh": "只收录动画/视频子集，不是整仓设计包。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/93fc1a85a485f6a8ebfbdcc41a4a54b7b8401277869fcbfed2e91398ef417eb8/freshtechbro/claudedesignskills",
+        "custom": false
       }
     },
     {
@@ -2270,7 +2615,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for narrated cinematic films built entirely from code. Picture and narration are authored as code.",
       "zh": "给 coding agent 用的 skill：用代码制作带旁白的电影感短片，画面与旁白都在代码里完成。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8514e48aa6623d8b640ede9897bb2f5979c4759732125df46b95fdafc011a36e/Moh4696/cinematic-skill",
+        "custom": false
+      }
     },
     {
       "id": "adithya-s-k-manim-skill",
@@ -2298,7 +2648,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for Manim that produce 3Blue1Brown-style mathematical animations in a coding-agent workflow.",
       "zh": "给 coding agent 用的 Manim skills，用来做 3Blue1Brown 风格的数学动画，在 agent 工作流里出片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a8fa60eb3b549e33b60bb2d641c36c4721cad491a6f62ca2e114f0afde54da39/adithya-s-k/manim_skill",
+        "custom": false
+      }
     },
     {
       "id": "bas3line-ascii",
@@ -2325,7 +2680,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "TypeScript ASCII animation for web pages: React, Next.js, Astro, SVG, terminal, or a single HTML tag.",
       "zh": "TypeScript ASCII 动画 skill，可用于网页、React、Next.js、Astro、SVG、终端，或只放一个 HTML 标签。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f0f1c86ed3aee2440af6d4f3a08c6f8291570a2ba211917f7a873a1a657d3820/bas3line/ascii",
+        "custom": false
+      }
     },
     {
       "id": "dgreenheck-webgpu-claude-skill",
@@ -2357,6 +2717,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b3aa899cebf73b205c1bf654bd0080330765a1d3e5f4acc500abfe3d8fb9d67e/dgreenheck/webgpu-claude-skill",
+        "custom": false
       }
     },
     {
@@ -2386,7 +2751,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Learning notes and tooling skills for AI video workflows, packaged as agent skills rather than a standalone editor.",
       "zh": "面向 AI 视频的学习笔记与工具 skill：给 coding agent 用，覆盖学习与工具向流程，不是独立剪辑软件。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e39c0b8dc528fae745d4b2e878ff887439155a40f40256e8b0c994af2f67d244/eternityspring/reelbench-skills",
+        "custom": false
+      }
     },
     {
       "id": "zeropointrepo-youtube-skills",
@@ -2424,7 +2794,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "YouTube Transcript API skills for agents: get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other runtimes.",
       "zh": "封装 YouTube Transcript API 的 agent skills：拉取字幕、搜索视频、浏览频道；可用于 OpenClaw、Hermes Agent 等运行时。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/69f8a5da3dd07e87310d21ecefbc8e477d050409f38c5a1bcd2289dd1564d42b/ZeroPointRepo/youtube-skills",
+        "custom": false
+      }
     },
     {
       "id": "kurbaitaev-ghost-editor",
@@ -2451,7 +2826,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source AI video editor skill for Claude Code: talking-head take in, finished reel out, with 19 styles.",
       "zh": "面向 Claude Code 的开源 AI 视频剪辑 skill：口播素材进、成片出，内含 19 种风格，在 agent 里完成精剪。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bc379f2f25a369de9c6717227181a553c452d22542944fbf2448a613c05cfdf2/kurbaitaev/ghost-editor",
+        "custom": false
+      }
     },
     {
       "id": "shang-zhu-violin",
@@ -2478,7 +2858,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source Video Translation Skill for coding agents. Use it in an agent workflow to translate video.",
       "zh": "开源的视频翻译 agent skill，给 coding agent 在工作流里做视频翻译，不是独立翻译产品。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7c63637eb738a9d92ebba578db39addbeb1cc1c42f68d6ab7b1ae72bcbf33c90/shang-zhu/violin",
+        "custom": false
+      }
     },
     {
       "id": "scottstts-threejs-awesome-graphics-agent-skills",
@@ -2516,7 +2901,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Three.js agent skills for scene and game graphics: atmosphere, bloom, camera, and color grading.",
       "zh": "面向场景和游戏画面的 Three.js agent skills：大气、bloom、相机与调色，给 coding agent 写图形用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6ced605a4f504b3b8a5bb79c6ecf66865c00bd8445a768fdebb039f80f25a837/scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+        "custom": false
+      }
     },
     {
       "id": "op7418-guizang-product-video-skill",
@@ -2547,6 +2937,11 @@
       "link_note": {
         "en": "AGPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
         "zh": "AGPL-3.0 copyleft。与专有管线结合时需履行源码共享义务。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ea18594256ba82e611cb4a6a742a8a2996e50fc9ce5e51a90c1276290cf83277/op7418/guizang-product-video-skill",
+        "custom": false
       }
     },
     {
@@ -2591,6 +2986,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ec52aac1ed853c17c6d9100f9678cc17eca5612060f969835dec3f4ab8bb2c52/AThevon/genjutsu",
+        "custom": false
       }
     },
     {
@@ -2621,7 +3021,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for motion-design videos in HTML plus Playwright plus FFmpeg. No After Effects and no Remotion license.",
       "zh": "用 HTML、Playwright 与 FFmpeg 做动态设计视频的 Claude Code skill。不用 After Effects，也不需要 Remotion 许可。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/96d40b8e9a53bd596f9d75c5af8431b606e8e6e61f23f7137566a4ab520a1e1b/howseen-ai/claude-motion-design",
+        "custom": false
+      }
     },
     {
       "id": "charlie947-motion-graphics-skills",
@@ -2660,7 +3065,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Thirteen Claude Code skills for motion graphics built as code. No After Effects and no video generator.",
       "zh": "13 个用代码做动态图形的 Claude Code skills。不用 After Effects，也不用视频生成器，每帧都在代码里。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9f8f5beea957c221d65bc778da933249dc489b0275a8cb3ba53e3fb1cb2ecff0/charlie947/motion-graphics-skills",
+        "custom": false
+      }
     },
     {
       "id": "xiejunjie524-handdraw-story-video",
@@ -2687,7 +3097,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that turns hand-drawn story illustrations into 35-45 second line-reveal and gradual-coloring videos with HyperFrames.",
       "zh": "用 HyperFrames 把手绘故事插画做成 35-45 秒线稿显现与逐步上色视频的 agent skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2a1505009504caa5def7850ff01e503aae959f6e74038bb2cac6f74aa0c3a61c/xiejunjie524/handdraw-story-video",
+        "custom": false
+      }
     },
     {
       "id": "petergyang-video-explainer",
@@ -2716,7 +3131,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "HyperFrames skill that turns a topic, doc, codebase, or URL into a one-minute explainer in Motion, Illustrated, or Three.js 3D style.",
       "zh": "用 HyperFrames 把主题、文档、代码库或网址做成约 1 分钟讲解片的 skill，可选 Motion、插画或 Three.js 三维风格。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6348c773b28d757330aad80d9d847cb3137ebb04cef9f1fc019b24961aad4c05/petergyang/video-explainer",
+        "custom": false
+      }
     },
     {
       "id": "dylantarre-animation-principles",
@@ -2755,7 +3175,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill on Disney's 12 animation principles, with motion rules by domain such as 3D, accessibility, brand, data, and games.",
       "zh": "面向 Claude Code 的迪士尼 12 条动画原则 skill，按 3D、无障碍、品牌、数据、游戏等域给出运动规则，在 skill 市场分发。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/74ef1395d7827672cf98252454997b404de7c20b52410427a6247ed0b24c2c1e/dylantarre/animation-principles",
+        "custom": false
+      }
     },
     {
       "id": "pluviobyte-video-production-skills",
@@ -2790,6 +3215,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e8f0c16fbff261efc1b3ff705b5961649aa6fb2daff2c211a83d14f63a3e157b/Pluviobyte/video-production-skills",
+        "custom": false
       }
     },
     {
@@ -2819,7 +3249,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that cuts longform to shortform with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping.",
       "zh": "把长视频切成短视频的 Claude Code skill：Remotion 渲染动态字幕、AI 片段打分、光标跟踪，并按音频对齐切点。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/82298b1080c2a8bb2ce3fda505afdcdbcb9684e3016d6dd044df9c89d33efdf1/AgriciDaniel/claude-shorts",
+        "custom": false
+      }
     },
     {
       "id": "patch-gg-anymove",
@@ -2853,7 +3288,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
       "zh": "从一条 AI 视频给任意生物做动作捕捉的 skill：同一帧里两台相机、DINOv2 关节读取、双视角套骨架，输出 GLB。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8506704a9a003a8257e8a7fa5508b01c31655a90d1d7c586df1d14cc5d8b471f/patch-gg/anymove",
+        "custom": false
+      }
     },
     {
       "id": "staryone-motlab",
@@ -2886,6 +3326,11 @@
       "link_note": {
         "en": "An API or paid account may be required.",
         "zh": "可能需要 API 或付费账号。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6cbfe11a1d261b14936643f6cfac6c983939eafcbb5273d19e503127782e6e20/staryone/motlab",
+        "custom": false
       }
     },
     {
@@ -2923,7 +3368,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Eight agent skills for 3D and animated sites: Three.js from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks, 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI.",
       "zh": "八个面向 3D 与动画网站的 agent skills：用代码搭 Three.js 场景、滚动视频、透明视频、光标绑定、爆炸视图、AI 动效资产、浏览器检查与 60 fps 录制。Claude Code、Codex、Cursor、Gemini CLI。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2b3c9cac2eaa8e301bc1f380d7ebd2e28b0e65c9796b8ffa31e2fb3bd24c9d1a/Moh4696/open-3d-skills",
+        "custom": false
+      }
     },
     {
       "id": "zenstory-ai-video-recap-skills",
@@ -2952,7 +3402,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for narrated video recaps: auto cuts, commentary from picture, voice and mix, with Jianying/CapCut draft export. No GPU required.",
       "zh": "视频解说 agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU，给 agent 用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bf7b9a8be97d172111a50d9394d995b1dfc363697b8e34f0a7c5f2672445c2fe/zenstory-ai/video-recap-skills",
+        "custom": false
+      }
     },
     {
       "id": "jaycheng1103-chatgpt-video-editing-skills",
@@ -2980,7 +3435,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "ChatGPT and Codex skills to install an AI editing environment and finish a verifiable short-form cut in eight steps.",
       "zh": "用 ChatGPT／Codex 安装 AI 剪辑环境，并按八个步骤完成可核验的短视频剪辑的 agent skills。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/820fb6ed51cc518e8ea328b13c6b2b5e891f1a6b3ff1002d542eca50aaaecb5d/Jaycheng1103/chatgpt-video-editing-skills",
+        "custom": false
+      }
     },
     {
       "id": "unclecheng-li-ai-animation-skill",
@@ -3007,7 +3467,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Toolset skill that uses AI to turn explainer text into HTML demo animations for video makers.",
       "zh": "用 AI 把科普文本做成 HTML 演示动画的工具集 skill，给视频创作者把文字转成演示动画用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/332c38d4b3e757a6c4c9d0c4c9e682ec274279c5bf1f4e5b268874848f6e80a4/Unclecheng-li/AI-Animation-Skill",
+        "custom": false
+      }
     },
     {
       "id": "jamesdimachkie-make-the-film",
@@ -3034,7 +3499,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief.",
       "zh": "给 coding agent 用的 skill：按开放任务说明做短片与动效段落，画面与声音同步，从 brief 做到成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1476346416/b45ce7e1-e55e-43f9-b3fb-4545c58fbece",
+        "custom": true
+      }
     },
     {
       "id": "tuzhechen2005-opus-video-skills",
@@ -3066,6 +3536,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/09231a827b488f39ac2c4db4955e40347746097f875609f3c79ff58c8bfb41c3/tuzhechen2005/opus-video-skills",
+        "custom": false
       }
     },
     {
@@ -3095,7 +3570,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Pure-code beat-synced showcase-video agent skill: HTML/Canvas/SVG/Three.js frame-by-frame plus Python numpy/scipy score plus FFmpeg. No generative models.",
       "zh": "纯代码、按节拍同步的展示片 agent skill：HTML/Canvas/SVG/Three.js 逐帧，加上 Python numpy/scipy 配乐分析与 FFmpeg。不用生成模型。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3abf20d6b5dc4f2afa8bf899a6719a91d2fd2cf9b1388e2e278df3d19f163f97/Moessif/code-video-showcase",
+        "custom": false
+      }
     },
     {
       "id": "masonmosen-muse-video-prompt-skill",
@@ -3122,7 +3602,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Prompt-engineering workflow skill for Muse Video: six-part prompt templates, generation, multi-segment stitching, and frame verification.",
       "zh": "Muse 内置视频（Muse Video）提示词流程 skill：六段提示词模板、生成、多段拼接成长片、抽帧核验。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/907af64c07631bbc0b4e8cb3b4ecf15f255257a1df703cba4a028fecc3a140c1/masonmosen/muse-video-prompt-skill",
+        "custom": false
+      }
     },
     {
       "id": "heygen-com-skills",
@@ -3152,7 +3637,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "HeyGen AI agent skills for avatar creation and video production via the v3 Video Agent pipeline.",
       "zh": "HeyGen AI agent skills：经 v3 Video Agent 管线做数字人创建与视频制作，给 agent 调用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9cd10e9bcbb219c415661e154e0ecb30be74c726aef2f45fc15f77782782fdfd/heygen-com/skills",
+        "custom": false
+      }
     },
     {
       "id": "abubakrchan-product-launch-motion",
@@ -3181,7 +3671,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for product-launch videos from code: one shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2 is for Claude Opus 5.5.",
       "zh": "用代码做产品发布片的 Claude Code skill：一个形状不切镜、弹簧运动、光标驱动每次变化、节拍同步音效、60 fps 运动模糊。v2 配合 Claude Opus 5.5。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1313498910/5cdeeb30-fa9a-49aa-96d1-4e5bf9c217de",
+        "custom": true
+      }
     },
     {
       "id": "actionow-ai-vvv",
@@ -3209,7 +3704,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source editable wedding-video templates and agent skill: build a video template once, reuse it across Claude Code, Codex, and 25-plus agents.",
       "zh": "开源可编辑婚礼视频模板与 agent skill：一次搭模板，在 Claude Code、Codex 等 25 个以上 agent 上复用同一模板。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ef73bf85fe34e78e8462a13ba4379092e7d4fe73beaec883200beb421eb97f39/actionow-ai/vvv",
+        "custom": false
+      }
     },
     {
       "id": "yeje-cpu-seecut",
@@ -3239,6 +3739,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ad453f1b3d38bdf3f93936eae1de032a39e12fdd9c919f71f8938b58668f36b1/YeJe-cpu/SeeCut",
+        "custom": false
       }
     },
     {
@@ -3272,7 +3777,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Hardware-aware Codex skill for local MiniMax H3 video generation through ComfyUI.",
       "zh": "面向 Codex 的硬件感知 skill：经 ComfyUI 在本地跑 MiniMax H3 视频生成，按机器条件选用路径。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/17a34557855edfe6afd651b10ab11e976a187108d2562255db30db33067a95d0/Rimagination/h3lite",
+        "custom": false
+      }
     },
     {
       "id": "talsiach-take-one",
@@ -3299,7 +3809,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where notes make the next take.",
       "zh": "一句话做发布片、广告和 MV 的 Claude Code skill：创意、脚本、画面、配音、配乐、剪辑与审片，审片室批注进入下一 take。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b20a76390e1c3af1a17a329c03cc428b3754218771917737063be7864abd4b6d/talsiach/take-one",
+        "custom": false
+      }
     },
     {
       "id": "liyupi-ai-promo-video-maker",
@@ -3328,7 +3843,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that makes product promo videos with Cursor, Claude Code or Codex: product research, style frames, 4K page captures, beat-synced edit, AI voiceover with transcript check. Built on Remotion and ElevenLabs.",
       "zh": "用 Cursor、Claude Code 或 Codex 做产品宣传片的 skill：调研产品、出风格样图、截 4K 页面、按节拍剪辑、生成旁白并逐句转写校验。基于 Remotion 与 ElevenLabs。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4cd18bc8c990d888f090188bfcc0e0acc437f2c51f6a251142fdcfe14b7f76ad/liyupi/ai-promo-video-maker",
+        "custom": false
+      }
     },
     {
       "id": "blotato-contentskills",
@@ -3366,7 +3886,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Content skills for AI agents: create and edit video, write scripts, apply effects, post to social media, and run DM automations. Whitelabel for agency and SaaS use.",
       "zh": "给 AI agent 的内容 skills：做视频、剪视频、写脚本、套特效、发社交、做私信自动化。可供代理商与 SaaS 做白标部署。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/56889ea644a29600608f6d8ab25e566a87b8c49cfaddaf1b132fd48f29d3660e/blotato/contentskills",
+        "custom": false
+      }
     },
     {
       "id": "appariciojunior-video-editor-skills",
@@ -3410,6 +3935,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4b1b120c67053d266ee3c5d024ffa914f6a6aa5492c9c2564553e33856cd6e76/appariciojunior/video-editor-skills",
+        "custom": false
       }
     },
     {
@@ -3443,6 +3973,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a2ffc175a54e19ef514c56acd451e4c08dc1549a3ddcffbc4e4636103c35e922/wshuyi/remotion-video-skill",
+        "custom": false
       }
     },
     {
@@ -3475,6 +4010,11 @@
       "link_note": {
         "en": "AGPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
         "zh": "AGPL-3.0 copyleft。与专有管线结合时需履行源码共享义务。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dfd94efd1d94dade0e5525e21eb59103ec99cbb7257ce1b700d0caf65f06fe72/geekjourneyx/hyperframes-motion-director",
+        "custom": false
       }
     },
     {
@@ -3505,7 +4045,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill using Claude Opus 5.5 to make video in code: three plans and previews first, then frame-by-frame render via Canvas, WebGL, Three.js, Remotion, or HyperFrames.",
       "zh": "用 Claude Opus 5.5 写代码做视频的 Claude Code skill：先给三个方案和预览，确认后经 Canvas、WebGL、Three.js、Remotion 或 HyperFrames 逐帧渲染成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/38f9d911f6be63c6c4f68e4fdd637019608d8137b214fb52c4828159997976e2/Kianzzz/xilo-opus-video",
+        "custom": false
+      }
     },
     {
       "id": "kelano86-what-if-animation",
@@ -3533,7 +4078,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code and OpenCode skill: one topic line in, a 15-25 s What If stick-figure episode out. Frames drawn in SVG plus Remotion; voice and sound from ElevenLabs.",
       "zh": "Claude Code 与 OpenCode skill：一句话主题进，输出 15-25 秒 What If 火柴人短片。帧用 SVG 加 Remotion 绘制，语音与音效来自 ElevenLabs。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bdcebcb218d394d09c983292e008585a646c7885111498d15fec7fdd1d88c8e5/kelano86/what-if-animation",
+        "custom": false
+      }
     },
     {
       "id": "moguzbulbul-blueprint-animation",
@@ -3563,6 +4113,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7349c2fac2c9b9dc1a14f381027ab69faf942bb9fbf180afa75d2f89c2552afe/moguzbulbul/blueprint-animation",
+        "custom": false
       }
     },
     {
@@ -3595,6 +4150,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不要当作明确的 SPDX 许可。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1403170338/8fd23741-93c7-480d-8932-54ab5c4b3e7e",
+        "custom": true
       }
     },
     {
@@ -3628,7 +4188,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code faceless YouTube Shorts skill: TSX Remotion visuals, ElevenLabs voice with word-exact captions, library-first sound design. Includes 12 example shorts.",
       "zh": "面向 Claude Code 的无出镜 YouTube Shorts skill：纯 TSX Remotion 画面、ElevenLabs 配音与逐词字幕、素材库优先的声音设计。含 12 条示例短片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2b394d02bc25eacb67313e30177246c13ed6c4acab6e5413915dfad34d681b39/hassancs91/claude-faceless-shorts-creator",
+        "custom": false
+      }
     },
     {
       "id": "lemonface0309-charles-skills",
@@ -3667,6 +4232,11 @@
       "link_note": {
         "en": "Motion/video subset only; not the whole design monorepo.",
         "zh": "只收录动效/视频子集，不是整仓设计包。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1448945335/a9f3759e-3f38-4ba2-9b77-f6acee91eec2",
+        "custom": true
       }
     },
     {
@@ -3696,7 +4266,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that builds product films in Remotion from a product's components, design tokens, logo and voice: landing-page loops, launch videos, promos or demo reels.",
       "zh": "面向 Claude Code 的产品视频 skill：用 Remotion 和产品真实组件、设计 token、标志与配音，生成落地页循环片、发布片、宣传片或演示片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/338c9fd0ef44aa24a8f56ed9b43561397d4bbb2394f09a526a2fa30f53b48b8f/Rieranthony/product-film-skill",
+        "custom": false
+      }
     },
     {
       "id": "anil-matcha-vox-ai-motion-graphics-generator",
@@ -3728,6 +4303,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f71b7eee34d5e29772e4bfdab7002a158ee7256e2b2fb9cd60f65cbf0d81908a/Anil-matcha/vox-ai-motion-graphics-generator",
+        "custom": false
       }
     },
     {
@@ -3766,7 +4346,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Pack of AI agent skills for 2D and 3D creation work, aimed at coding agents rather than a standalone editor.",
       "zh": "面向编码 agent 的 2D 与 3D 创作 skill 包，用来处理二维与三维相关制作任务，不是独立桌面剪辑应用。面向编码 agent 安装，而不是单独的桌面时间线软件。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/94e61073d1577cca027594cf61dd9fff59534ac5c86d4f5837054a6d5298fe0c/codepawl/creator-generalist",
+        "custom": false
+      }
     },
     {
       "id": "aaitor-skill-video-studio",
@@ -3793,7 +4378,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for product videos: real browser capture, branded composition, and local mastering.",
       "zh": "面向 Claude Code 的产品视频 skill：从真实浏览器采集画面，再做品牌化合成，并在本地完成成片母带处理。浏览器实拍、品牌合成与本地母带是同一条产品视频链路。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dc3699549bda6f62b98e0bf719a5973da41c6620a5cb8cc6acc6d6a5b797fbea/aaitor/skill-video-studio",
+        "custom": false
+      }
     },
     {
       "id": "hassancs91-claude-youtube-editor",
@@ -3829,7 +4419,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for YouTube: talking-head recording plus cut, visuals, voice, sound effects, thumbnail and upload. Screen moments are built as Remotion TSX, not screen-recorded.",
       "zh": "面向 YouTube 的 Claude Code skill：口播拍摄后完成剪辑、画面、配音、音效、缩略图与上传。屏幕段落用 Remotion TSX 生成，不录屏。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/65c9b1278a7535f677e69b2ba051212d757915f345c91525fe3add87f5e0e7c0/hassancs91/claude-youtube-editor",
+        "custom": false
+      }
     },
     {
       "id": "mediastormdev-dream-to-video-skill",
@@ -3856,7 +4451,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that turns dream descriptions into videos: auto-generates prompts, submits them to Jimeng via browser automation, then downloads finished clips with post-processing effects.",
       "zh": "把梦境描述做成视频的 agent skill：自动写提示词，经浏览器自动化提交即梦（Jimeng），再下载成片并做后期特效处理。即梦提交靠浏览器自动化，成片下载后再加后期效果。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6acaadb9013f4e4e5e60beb094b7dea8ad5bf833e3047e43dec989abd923ceaf/mediastormDev/dream-to-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "tachikomared-character-animation-creator-skill",
@@ -3886,6 +4486,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3f7d215a4d0d1ff8df08b640e4d0015f69938ee8e2aa339398bcd88d56bbc5f5/tachikomared/character-animation-creator-skill",
+        "custom": false
       }
     },
     {
@@ -3915,7 +4520,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Coding-agent skills that rebuild a motion-design video as looping SVG plus GSAP code, then check the result frame by frame against the source.",
       "zh": "给编码 agent 用的 skill：把动态设计视频重写成可循环的 SVG 加 GSAP 代码，再按源片逐帧核对结果。重建结果要和源视频逐帧对照，而不是只看静态截图。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2baa1a902446bf3370bf20f6b2b385fda9e373d6433c21924d29c96c7c5cec6f/lovisdotio/motion2code",
+        "custom": false
+      }
     },
     {
       "id": "shuyicc-mathlens",
@@ -3946,6 +4556,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ef296f2fa077375b831f47c5616a566d125cb8f245fbab4c973bb0fb97839711/shuyicc/MathLens",
+        "custom": false
       }
     },
     {
@@ -3974,7 +4589,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "MiniMax H3 skill that reverse-engineers videos into real-camera, first-frame and motion prompts (AUTO/T2VA/I2V/DUAL). Includes a Chinese tutorial and verification tools.",
       "zh": "MiniMax H3 视频反推 skill：从成片反推真实镜头、首帧与动态提示词（AUTO/T2VA/I2V/DUAL），并附中文教程与验证工具。模式包括 AUTO、T2VA、I2V 与 DUAL，并附验证工具。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8db9107752653bfc1ed275077b66f32dd08c9c60ec3139c449f30be387f17d4e/gnipbao/minimax-h3-video-reverse-skill",
+        "custom": false
+      }
     },
     {
       "id": "gnipbao-codex-whiteboard-video-skill",
@@ -4001,7 +4621,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Codex skill adapter for whiteboard-video-engine: turn images, SVG, line art or scripts into whiteboard-style hand-drawn videos, with local engine wrappers and style recipes.",
       "zh": "whiteboard-video-engine 的 Codex skill 适配层：把图片、SVG、线稿或脚本做成白板手绘视频，含本地引擎封装与可选视觉风格配方。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/033b054d66b1165b51806618bbed19a7cf0e3326e25f5b7e61299a9ef7094692/gnipbao/codex-whiteboard-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "op7418-video-wrapper-skills",
@@ -4033,6 +4658,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/46c8528053c84ea9b4c10d23d117827fa05cf14a8a2240d27ed8ab628391903b/op7418/Video-Wrapper-Skills",
+        "custom": false
       }
     },
     {
@@ -4062,7 +4692,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Two agent skills: a team of agents builds a detailed Blender model from a file of numbers, then ports it to a live Three.js web page while keeping the look.",
       "zh": "两套 agent skill：多智能体根据数字文件搭建细致 Blender 模型，再把它迁到实时 Three.js 网页，并尽量保持原有外观。先从数字文件建 Blender 模型，再迁到 Three.js 网页。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7fbc7ae2c948b6fd9e87609f734d785d837bfc620466f1eaa69ae770bb7a12ef/cth9191/blender-to-web",
+        "custom": false
+      }
     },
     {
       "id": "kangarooking-director-skills",
@@ -4095,7 +4730,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source Director Skills pack: agent skills for AI video creation, covering directing-style workflows from idea to deliverable.",
       "zh": "开源导演 Skill 包：面向 AI 视频创作的 agent skills，按导演流程把创意、剧本到可交付结果组织起来。把创意、剧本与分镜组织成可执行的 AI 视频工作流。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bb52034f7f0e310aea640c4f0b735cd8a7483f9b7be983a92addc5ee0cbcea05/kangarooking/director-skills",
+        "custom": false
+      }
     },
     {
       "id": "oil-oil-oil-cover",
@@ -4126,6 +4766,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/395e1524215c21224cf92cca2c23eaf08d9b82e7b33d6b63cf9c11850229dfb5/oil-oil/oil-cover",
+        "custom": false
       }
     },
     {
@@ -4153,7 +4798,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Skill that prepares video, title and cover as checked multi-platform drafts, supports resume-able upload, and stops before the final publish step.",
       "zh": "将视频、标题和封面准备为经过核验的多平台草稿，支持中断后恢复上传，并停在最终发布步骤之前。把视频、标题和封面做成已核验的多平台草稿，上传可中断恢复，并停在最终发布前。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0ed4ce8ca94d3daad8508a6eee521e236d685e36c4fa3f4b4e922d81b7efb697/oil-oil/video-publisher-skill",
+        "custom": false
+      }
     },
     {
       "id": "luojiangyong-muse-video-skill",
@@ -4180,7 +4830,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Virtual film-crew skill: idea to script, storyboard, art direction and model-ready prompts. 38-case library and six roles (director, writer, DP, art, VFX, sound) with quality gates.",
       "zh": "视频创作虚拟剧组 skill：从创意到剧本、分镜、美术与模型调用指令。含 38 案例技法库，六角色协作（导演/编剧/摄影/美术/特效/声音）并带质量门。产出接到下游视频模型调用，六角色带全流程质量门。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5fd4d837e3c9a953b1827cff2f21e8b9204f53c1a77024f5420581ab2f5e85a7/LuoJiangYong/muse-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "mromidev-claude-blender-skills",
@@ -4210,7 +4865,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude skills for realistic Blender film workflows (car, forest, full film), shipping the real scripts used in the author's YouTube videos.",
       "zh": "面向写实 Blender 视频流程的 Claude skills（汽车、森林、完整短片），并附作者 YouTube 视频里用过的真实脚本。仓库里带作者 YouTube 成片对应的真实 Blender 脚本。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/83def93063a96846cc1d82b1594103199feaa85fa4f18b200e7ccdcc8dc5468f/mromidev/claude-blender-skills",
+        "custom": false
+      }
     },
     {
       "id": "0xs4n4tg-papercut-explainer",
@@ -4246,7 +4906,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Coding-agent skills for short vertical cut-paper explainer reels. Nine agent skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.",
       "zh": "用编码 agent 做竖版剪纸讲解短片的 skills：九套 agent skills 加 Remotion 库。可用于 Claude Code、OpenCode、Codex、Gemini CLI、Cursor、Copilot 等。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3ea7191372a6b5b11cc68c548364e2bb951c210fa63e6d7d8e8ddf966519dd47/0xS4N4TG/papercut-explainer",
+        "custom": false
+      }
     },
     {
       "id": "imlewc-video-to-subtitle-summary-skill",
@@ -4274,7 +4939,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Skill that converts short videos to subtitles with an AI summary. Supports Douyin, Xiaohongshu and Bilibili, local faster-whisper transcription, and YouTube caption fetch.",
       "zh": "短视频转字幕并做 AI 总结的 skill。支持抖音、小红书、B 站等平台，可本地用 faster-whisper 转写，也可抓取 YouTube 字幕。本地转写走 faster-whisper，YouTube 则可直接抓字幕。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3a86701bb9ba9d303bca85d80c73fcc5a0d5844b78231321f6785824e62bf0be/imlewc/video-to-subtitle-summary-skill",
+        "custom": false
+      }
     },
     {
       "id": "melvynx-video-agent-skills",
@@ -4312,7 +4982,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skills to script, research and edit short-form videos. Markdown-only pack with no separate binary.",
       "zh": "面向 Claude Code 的短视频撰稿、调研与剪辑 skills。整包只有 Markdown，没有单独二进制可执行文件。短视频的撰稿、调研与剪辑说明都写在 Markdown 里。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/534e99dccf285b730cd63f8c997b534272aa7fbae888ec5dda3dbfe7a2fb7201/Melvynx/video-agent-skills",
+        "custom": false
+      }
     },
     {
       "id": "azenyes-leaderai-media-toolkit",
@@ -4342,7 +5017,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "LeaderAI media toolkit: talking-head scripts and edits plus knowledge-animation skills. Extensible social-media agent skills from idea to spoken draft to finished video.",
       "zh": "LeaderAI 自媒体工具包：口播撰稿与剪辑，以及知识动画 skills。可扩展的自媒体 agent skills 集合，从想法到口播稿再到视频成片。覆盖口播稿、剪辑和知识动画，从想法做到成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/aada1e700f7d2353973b886474e768fc4b71a7f7892c7e9437c14a0c01513fd1/AzenYes/leaderai-media-toolkit",
+        "custom": false
+      }
     },
     {
       "id": "cuongyd196-remotion-cuongit-template",
@@ -4374,7 +5054,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill set for 9:16 short videos in Remotion: topic explainers, GitHub repo intros, and two-option comparisons.",
       "zh": "用 Remotion 做 9:16 短视频的 agent skill 套件：讲解一个主题、介绍 GitHub 仓库，或对比两个选项。三种成片形态：主题讲解、仓库介绍、二选一对比。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/19db1e46f917e9d2ec540099495bb766ce3ecc0f795c116bc62452604937074d/Cuongyd196/remotion-cuongit-template",
+        "custom": false
+      }
     },
     {
       "id": "erduo1998-cell-erduo-broll-loop-engineering",
@@ -4413,7 +5098,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "SRT-driven B-roll agent skill with dual backends: auto-routes HyperFrames or Remotion, and includes 152 Shotcraft shot cards.",
       "zh": "SRT 驱动的双后端 B-roll agent skill：自动路由 HyperFrames 或 Remotion，并集成 152 张 Shotcraft 镜头卡。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a387b661892545ad1385d4d02a5c374d6d822ac9dad3076791ba154778745f07/erduo1998-cell/erduo-broll-loop-engineering",
+        "custom": false
+      }
     },
     {
       "id": "petergyang-video-short",
@@ -4442,7 +5132,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that turns a raw recording into a short video with B-roll, motion graphics, captions and music.",
       "zh": "把原始录像做成短视频的 agent skill，可叠加 B-roll、动态图形、字幕与配乐，供常用编码 agent 调用。从原始录像补 B-roll、动态图形、字幕和配乐成短片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b5f8884af743b7bee15b2f53464cec0e0073831d19606c7232858584f73d9d04/petergyang/video-short",
+        "custom": false
+      }
     },
     {
       "id": "199-biotechnologies-motion-dev-animations-skill",
@@ -4469,7 +5164,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for Motion.dev: web animations with spring physics, scroll effects and gesture interactions.",
       "zh": "面向 Motion.dev 的 Claude Code skill：做网页动画，覆盖弹簧物理、滚动效果与手势交互。针对 Motion.dev 的网页动效，不是时间线剪辑器。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e723234a7d2adec76991367af5f9fecdccd8bc6e080814a869f1f1feccac2a31/199-biotechnologies/motion-dev-animations-skill",
+        "custom": false
+      }
     },
     {
       "id": "makevoid-motion-graphics-music-video-skill",
@@ -4497,7 +5197,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Opus 5.5 plugin skill that builds motion-graphics videos from a music track and a text prompt.",
       "zh": "Opus 5.5 插件形态的 skill：仅凭一条音轨和一段文字提示词制作动态图形视频。输入只要一条音轨加一段提示词，输出就是动态图形视频，不另接时间线工程文件。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/489d1a2612934a03d1587093f565c909b5fc6b9f7e02ca73ca3f050fe079fd1b/makevoid/motion-graphics-music-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "jane-xiaoer-claude-skill-video-transcribe",
@@ -4529,6 +5234,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/cb1495c18afabe0f375874e9e2726817abf38e8c95acbe58c30ae3e0a457c222/Jane-xiaoer/claude-skill-video-transcribe",
+        "custom": false
       }
     },
     {
@@ -4566,7 +5276,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Coding-agent plus Remotion pipeline for narrated vertical shorts (TikTok, YouTube Shorts, Reels). Nine-plus agent skills, 20-plus story flows, a fact ledger and CC0 SFX.",
       "zh": "用编码 agent 与 Remotion 做竖版解说短片（TikTok、YouTube Shorts、Reels）。九套以上 skills、二十余条故事流、事实台账与 CC0 音效。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1446119977/c2c296f4-5f03-4b1c-a085-e01722a58bbb",
+        "custom": true
+      }
     },
     {
       "id": "yusuke710-manim-skill",
@@ -4593,7 +5308,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "SKILL.md pack for creating Manim animations with Claude Code or Codex: narration, TTS, code, render and mux into a video.",
       "zh": "用 Claude Code 或 Codex 做 Manim 动画的 SKILL.md：写旁白、本地 TTS、写代码、渲染并混流成视频。流程是旁白、TTS、写 Manim 代码、渲染再混流成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1669aab4ed859cd422531a4d4b0d9a7119f1a43aa176ceec4333de836d7852df/Yusuke710/manim-skill",
+        "custom": false
+      }
     },
     {
       "id": "dean9703111-ai-agent-skill-for-video-workflow",
@@ -4629,6 +5349,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1c46114a11000926015d8d24534ed5b991842dd57980cd501e205d656fd6c1dc/dean9703111/ai-agent-skill-for-video-workflow",
+        "custom": false
       }
     },
     {
@@ -4658,7 +5383,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude skill and prompt cheat sheet for AI video models (Veo 3, Kling, Sora, Runway, Midjourney): camera angles, movement, lighting, composition and color grading. 700-plus terms with Vietnamese notes.",
       "zh": "面向 Veo 3、Kling、Sora、Runway、Midjourney 的 Claude skill 与提示词速查：镜头角度、运镜、灯光、构图与调色。700 余词条附越南语说明。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8090612c110e51a82d7406754894b8ea83fb389e8f0159b2c591c29ff5de35e9/Rylaispirit/cinematic-video-prompt-skill",
+        "custom": false
+      }
     },
     {
       "id": "cassette-editor-oh-my-cassette",
@@ -4685,7 +5415,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Pocket AI co-editor for video montage: an AI video-editing plugin and MCP server for Claude Code, Codex, Hermes and OpenCode.",
       "zh": "随身 AI 剪辑搭档：面向 Claude Code、Codex、Hermes 与 OpenCode 的视频蒙太奇剪辑插件与 MCP 服务器。形态是剪辑插件，同时也作为 MCP 服务器给这些 agent 用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1265161922/9e491913-94a5-4420-bca1-3167c2df2ca7",
+        "custom": true
+      }
     },
     {
       "id": "maxazure-video-editing-skill",
@@ -4717,6 +5452,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a4cb993584c76ae37eb91c625dc69ca69a0053579cdf078c415f9aa490940d88/maxazure/video-editing-skill",
+        "custom": false
       }
     },
     {
@@ -4748,7 +5488,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Explainer video skills for Claude Code: script, storyboard and render narrated explainers, year-in-review recaps and animated diagrams.",
       "zh": "面向 Claude Code 的讲解视频 skills：撰稿、分镜并渲染带旁白的讲解片、年度回顾以及动画示意图。可做旁白讲解片、年度回顾片和动画示意图三类成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/34570f7d2af924809f80d492a21752319e3d2005be7de4508f8e3bcd6742a7d6/iart-ai/explainer-video-skills",
+        "custom": false
+      }
     },
     {
       "id": "buildwithhanif-claude-animation-skill",
@@ -4775,7 +5520,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Hand-drawn 2D animation written as code: detail bible, ant rig, brush/watercolour pen, frame-matched recreation loop and synthesised sound. Uses Node canvas and FFmpeg.",
       "zh": "把手绘 2D 动画写成代码的 skill：细节规范、蚂蚁绑定、笔刷/水彩笔、逐帧对照重绘循环与合成音效。渲染侧使用 Node canvas 与 FFmpeg。手绘 2D 用 Node canvas 与 FFmpeg 写成可运行代码。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/473b25ffa23f2d1c46c9d3997bf363494aeb3c0723ea9c421bd38d69fe00f52f/buildwithhanif/claude-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "square-zero-labs-video-prompting-skill",
@@ -4802,7 +5552,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "AI agent skill for prompting video models: draft and refine text-to-video and image-to-video prompts, plus character-sheet prompts for consistent characters.",
       "zh": "给视频生成模型写提示词的 agent skill：起草并迭代文生视频与图生视频提示词，以及用于角色一致性的角色设定图提示词。同时覆盖文生视频、图生视频和角色设定图提示词。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e1e87a1b2e159caa3060b95e01074b4580d7d432fcb1741ce1626e5b0c366f5d/Square-Zero-Labs/video-prompting-skill",
+        "custom": false
+      }
     },
     {
       "id": "dojocodinglabs-remotion-superpowers",
@@ -4843,7 +5598,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Remotion video-production skills for Claude Code, Codex, Gemini CLI and other agents: captions, music, transitions, voice-over and footage analysis. Pack lists 15 skills and 5 MCP servers.",
       "zh": "面向 Claude Code、Codex、Gemini CLI 等的 Remotion 视频制作 skills：字幕、配乐、转场、旁白与素材分析。包内列出 15 个 skills 与 5 个 MCP 服务器。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9ab1b19dbcdf71e057e39eabbd34291e544ebb09bf9a97cde6836d8c4b00d44c/DojoCodingLabs/remotion-superpowers",
+        "custom": false
+      }
     },
     {
       "id": "tenfoldmarc-video-edit-skill",
@@ -4874,6 +5634,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清 SPDX。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ffb5a65f9e4f97549f9034fd247356bc02f06323304e7f9de95fb0047d423864/tenfoldmarc/video-edit-skill",
+        "custom": false
       }
     },
     {
@@ -4902,7 +5667,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "BrewReel skill for vertical promo videos. From a product brief it picks shots and writes copy, including with cheaper models such as DeepSeek. Ships three recipes, six industry packs, and an advertising-law check.",
       "zh": "BrewReel skill：用产品简报做竖版宣传片，可由 DeepSeek 等较便宜模型挑镜头、写文案。含 3 种配方、6 个行业模板与广告法校验。简报驱动选镜与文案，并带广告法校验。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4a2f44e1918b72bf4d65d43ec7b46be613a9ccfd08391fda7f284d28636ce3b6/Finderchangchang/brewreel",
+        "custom": false
+      }
     },
     {
       "id": "liamrjohnston-remotion-motion-graphics-skill",
@@ -4934,7 +5704,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Remotion motion-graphics skills for AI video workflows: kinetic text, diagrams, camera moves, terminal demos and editorial highlights for coding agents.",
       "zh": "面向 AI 视频流程的 Remotion 动态图形 skills：动能文字、示意图、运镜、终端演示与编辑高亮，供编码 agent 编写合成。动能文字、示意图、运镜、终端演示和编辑高亮都走 Remotion。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/56810a9dc557893fad42ed24b36b47309247dcf249356c7828b9125f9002a4f6/Liamrjohnston/remotion-motion-graphics-skill",
+        "custom": false
+      }
     },
     {
       "id": "znyupup-ai-video-editing-skill",
@@ -4963,7 +5738,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for automated vlog editing: feed raw footage and get a finished video. Uses FFmpeg, Whisper and a Vision API.",
       "zh": "自动 vlog 剪辑 agent skill：投入原始素材得到成片。流水线使用 FFmpeg、Whisper 与 Vision API。剪辑依赖 FFmpeg、Whisper 语音和 Vision API 看画面。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/620e7ea8198a5c575e116157628f50b3bed87cad204e38174caba71d937f24db/znyupup/ai-video-editing-skill",
+        "custom": false
+      }
     },
     {
       "id": "brenoepics-video-to-skill",
@@ -4990,7 +5770,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Turns a tutorial video into a verified, installable AI-agent skill. Reads the screen rather than the transcript, and runs locally. MIT-licensed.",
       "zh": "把教程视频做成可核验、可安装的 AI agent skill。读屏幕内容而不是逐字稿，在本地运行。MIT 许可。读屏幕不读逐字稿，本地做成可安装的 agent skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fa12fd8ce421a6b895f9bd3024564651302eb3f7097e172d864d43a337e7e983/brenoepics/video-to-skill",
+        "custom": false
+      }
     },
     {
       "id": "chrishkai-chrishkai-video",
@@ -5018,7 +5803,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code video skill: paste a creator's X link and get a short film starring them as a 3D vinyl toy, made entirely in code.",
       "zh": "Claude Code 视频 skill：粘贴创作者的 X 链接，得到以对方为 3D 乙烯玩具主角的短片，全程用代码生成，不走实拍。短片主角是该创作者的 3D 乙烯玩具形象，全程代码生成。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/43c2b5cb4f7c0baf65b38275a235c7774870eb388709575f67fd49482cbc53c4/ChrisHKAI/ChrisHKAI-Video",
+        "custom": false
+      }
     },
     {
       "id": "unclejobs-ai-motion-video-skill",
@@ -5047,7 +5837,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for 15-90 second motion graphics, promo and character videos. Includes reference analysis, seven stage gates, and Remotion plus HyperFrames engines.",
       "zh": "15-90 秒动态图形、宣传片与角色视频的 agent skill：含参考分析、七道阶段门，渲染引擎为 Remotion 与 HyperFrames。片长 15 到 90 秒，引擎可走 Remotion 或 HyperFrames。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2c87c6692cdda4f8e33aacfcdfb4d4364b691a6d2740decc45376446fe8b9fa1/unclejobs-ai/motion-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "davidalfasunarna-3d-engineering-video-claude-skills",
@@ -5083,6 +5878,11 @@
       "link_note": {
         "en": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
         "zh": "GPL-3.0 copyleft。与专有管线结合时需履行源码共享义务。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6b492c85d6ddccf3875c9b36bd81c0410dcbf6e846eb025ddb146cdef7ee806b/davidalfasunarna/3d-engineering-video-claude-skills",
+        "custom": false
       }
     },
     {
@@ -5124,7 +5924,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Video skills toolkit for Remotion talking-head, sketch-story and audio-to-subtitles workflows.",
       "zh": "视频 skills 工具包：覆盖 Remotion 口播成片、速写故事，以及音频转字幕等工作流。口播成片走 Remotion，另外还包含速写故事以及音频转字幕流程。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d1c6274b8430920611ac2388b1f04bd1d7772c14e08718a31ea9b1619b5330a1/bozhouDev/video-skills-toolkit",
+        "custom": false
+      }
     },
     {
       "id": "xianyu110-ecommerce-video-skills",
@@ -5163,7 +5968,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Twelve e-commerce short-video skills for Claude Code, Codex and Cursor: 3-second hooks, selling-point boards, image-to-video prompts, edge-tts, FFmpeg assembly, Douyin/TikTok Shop export and cover A/B.",
       "zh": "12 个电商短视频 agent skills，面向 Claude Code、Codex、Cursor：3 秒钩子、卖点分镜、图生视频提示词、edge-tts、FFmpeg 成片、抖音/TikTok Shop/视频号导出、直播切片、多语言配音与封面 A/B。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a569ed35ca8a185ce4be29cb88c106ee61d5b144aee75dc0e946eebde5bd1870/xianyu110/ecommerce-video-skills",
+        "custom": false
+      }
     },
     {
       "id": "bestagentkits-motion-video-skill",
@@ -5193,7 +6003,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that builds beat-synced 1080p motion-graphic videos in HyperFrames (HTML + GSAP) with AI voice-over, karaoke captions, SFX, and generated music. MIT.",
       "zh": "Agent skill：用 HyperFrames（HTML + GSAP）做节拍同步的 1080p 动态图形视频，含 AI 旁白、卡拉 OK 字幕、音效与生成配乐。MIT。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/174afd6e2c13c706b12137668b434abcc041307b81c55623d0da496101c7d905/bestagentkits/motion-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "cyberj0605-cinematic-video-prompt-engineer-skill",
@@ -5221,7 +6036,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Codex skill that turns plot summaries into cinematic AI video prompts covering story, emotion, structure, shot design, micro-expressions, sound, reference-image prompts, and continuation logic.",
       "zh": "Codex skill：把剧情概要写成电影感 AI 视频提示词，覆盖故事、情绪、结构、镜头设计、微表情、声音、参考图提示与续拍逻辑，并输出可粘贴用于短视频生成的提示。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d32da3ae4caa3bede0bd8dc2785f101acf6d42233031bb847530730c27eb7397/CyberJ0605/cinematic-video-prompt-engineer-skill",
+        "custom": false
+      }
     },
     {
       "id": "video-db-skills",
@@ -5253,7 +6073,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for server-side video workflows: ingest, understand, search, edit, and stream.",
       "zh": "给 agent 用的服务端视频工作流 skills：接入（ingest）、理解、检索、剪辑与推流。在服务端完成素材进入、内容理解、片段搜索、编辑与对外推流这几步。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e39f308f5d34bb84a57ceeabb004b9e640cdc7ee74ddc0d44601e3e8d58660c6/video-db/skills",
+        "custom": false
+      }
     },
     {
       "id": "chongdashu-vibejam-starter-pack",
@@ -5291,6 +6116,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fd4b1fd636f922346c7b213056dd63d5ec0e107c632e93313230931286a6b3fe/chongdashu/vibejam-starter-pack",
+        "custom": false
       }
     },
     {
@@ -5323,6 +6153,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c7ee750eab7bd319ec847c63b381867e7687b78b04bbbf7ddd5e83ddb7039c65/atmirrr/persian-motion-director",
+        "custom": false
       }
     },
     {
@@ -5354,6 +6189,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/93b2be76d266ffc49b9fc1136383d35d915c621dfc65227a5355a0ed37cc6d15/lhlGitHub/hand-drawn-storybook-animation-skill",
+        "custom": false
       }
     },
     {
@@ -5384,7 +6224,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill plus film engine for teardown-style educational videos: 3D replicas, product-film camera moves, pinned labels, one-take narration, music and SFX. Storyboard first; HTML, GSAP and three.js, frame by frame.",
       "zh": "Agent skill 加成片引擎，做拆解式教学视频：实物 3D 复制、产品片运镜、钉住标签、一镜旁白、配乐与音效。先分镜，再用 HTML、GSAP 与 three.js 逐帧渲染。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1457874531/abf7371c-d1c9-4b17-8fd1-2ea7ac762bc9",
+        "custom": true
+      }
     },
     {
       "id": "naive-kun-naive-video-skill",
@@ -5412,7 +6257,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Codex skill that turns talking-head videos into captioned, animated finished videos.",
       "zh": "Codex skill：把口播说话人头视频转成带字幕、带动画的成片。面向 Codex 等 coding agent，做后期包装与成片输出。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/00e160e361bdaf21e27b578bacfb1f643c1df955fd7aa5b01c6ff43bfd791e0a/naive-kun/naive-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "alisadiq-ai-favstash-ai-video-editing-skills",
@@ -5450,7 +6300,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "AI video-editing skills for Claude Code and Codex: Reels, TikToks, Shorts, and YouTube explainers in 99 film looks, previewed live in FavStash Studio.",
       "zh": "给 Claude Code 与 Codex 的 AI 视频剪辑 skills：Reels、TikTok、Shorts 与 YouTube 讲解片，99 种胶片观感，可在 FavStash Studio 实时预览。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7d3c881559024a9d2a993cce2c23609a49542530975417dfcc20a183c1add72d/alisadiq-ai/favstash-ai-video-editing-skills",
+        "custom": false
+      }
     },
     {
       "id": "kumarsashank-motiscope",
@@ -5486,7 +6341,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion-design plugin skill: analyzes timing, easing, stagger and loops from a screen recording, then rebuilds the motion as GSAP, CSS, Framer Motion or Lottie code.",
       "zh": "动效插件 skill：从屏幕录像分析时序、缓动、stagger 与循环，再把该动效重建为 GSAP、CSS、Framer Motion 或 Lottie 代码。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/be60342a675ff8bf5807de0a533527523a35790634dac9b8661307b45c36e385/KumarSashank/motiscope",
+        "custom": false
+      }
     },
     {
       "id": "iart-ai-web-animation-skills",
@@ -5522,7 +6382,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Web animation skills for Claude Code covering GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed into the agent.",
       "zh": "给 Claude Code 的网页动画 skills：覆盖 GSAP、SVG、Lottie、微交互、页面转场与 60fps 性能，直接安装进 agent 使用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c43ab30faa86534441c53dcf2a8893c2aad429faf68ec774210df997f094bb56/iart-ai/web-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "jakeschincariol-video-production-skills",
@@ -5564,6 +6429,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/382816c33f47c2e714e34dede17ad21df46d2c3190594565f2480e674a0ca299/Jakeschincariol/video-production-skills",
+        "custom": false
       }
     },
     {
@@ -5593,7 +6463,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill plus Remotion pipeline: brief or script to a review receipt, then a narrated 9:16 explainer. Includes a video-explainer skill.",
       "zh": "Agent skill 加 Remotion 管线：从简报或脚本到审阅回执，再做成带旁白的 9:16 讲解片。仓内含 video-explainer skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/429980df47f8ef9708f72c44dca5b83edeb10e2523ee130a4369409d94d47b2f/runesleo/claude-video-kit",
+        "custom": false
+      }
     },
     {
       "id": "mintdotgg-mint-threejs-skills",
@@ -5628,7 +6503,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for directing Three.js apps and games, including VFX, with guidance that uses Mint MCP.",
       "zh": "面向 Three.js 应用与游戏导演及 VFX 的 agent skills，按 Mint MCP 给出的指引来搭建场景与视觉特效。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b654161aecd37b968300c3b0b95b9d5bd0fa0b0d45b39b2eda4142f73ef16ab4/mintdotgg/mint-threejs-skills",
+        "custom": false
+      }
     },
     {
       "id": "qualsenweb-fight-video-create-skill",
@@ -5659,6 +6539,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/31427abd0e10ff097cd252b56fe1c74ccf33e9c585951e1c94184290113e9591/qualsenWeb/fight-video-create-skill",
+        "custom": false
       }
     },
     {
@@ -5702,6 +6587,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0b9e0d08fd0976847990247ad15a88b73f3105e737e05bc8c882abaeb02ef760/remotion-dev/claude-code-plugin",
+        "custom": false
       }
     },
     {
@@ -5729,7 +6619,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude skill that teaches an agent to watch videos in order to learn, absorb, copy, or give visual feedback.",
       "zh": "Claude skill：让 agent 观看视频，用来学习内容、吸收画面、临摹风格，或像对人一样给出视觉反馈。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7e55e9e46247d559bed653531245a5c392395e4cb3fb5c45ce787ecc130121a4/Newuxtreme/watch-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "anil-matcha-zack-d-films-ai-video-generator",
@@ -5764,6 +6659,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7232f1b6682c67f3823d10232547a0d43416389954ffc8b40103f00a5450eceb/Anil-matcha/zack-d-films-ai-video-generator",
+        "custom": false
       }
     },
     {
@@ -5793,7 +6693,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for Chinese-language video production: script, storyboard, spoken-audio cleanup, 148 HTML/GSAP effects, subtitles, and a publish package.",
       "zh": "中文视频内容创作 Skill：覆盖脚本、分镜、口播音频清理、148 个 HTML/GSAP 效果、字幕，以及发布包。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dd0aa92412c721801fb69cbed0b277a0e55e9d04ebdba880ba94b1964b602248/mileson/chaojifeng-video-content-creator",
+        "custom": false
+      }
     },
     {
       "id": "leosssvip-dot-remotion-ad-video-skill",
@@ -5822,7 +6727,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that creates Remotion ad-video projects from a URL using an AI coding agent; no video-generation AI required.",
       "zh": "Agent skill：用 AI coding agent 从 URL 生成 Remotion 广告视频项目，不需要视频生成 AI，也不依赖生成模型。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d088c3df59af78b3352401d939f00900a74d0871222568bc2fa1ed3a55d584ed/leosssvip-dot/remotion-ad-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "8533502-dev-deepseek-opus-motion-skill",
@@ -5851,7 +6761,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Skill for motion design on DeepSeek: reuse Claude Opus 5.5-style prompts to produce comparable Remotion motion videos.",
       "zh": "给 DeepSeek 用的 motion skill：沿用与 Claude Opus 5.5 同样的提示词，做出接近的 Remotion 动效视频。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/295f8bd455dc8810fe1350ac328cd55e0c420595f8b4d12b7d99a430a70ff921/8533502-dev/deepseek-opus-motion-skill",
+        "custom": false
+      }
     },
     {
       "id": "huangbai-ai-one-prompt-video-skills",
@@ -5884,6 +6799,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/67773d46dbad376f0b711cc1a425e3c49e30b1c7a8b9e36f475fee8619bd1a22/huangbai-AI/one-prompt-video-skills",
+        "custom": false
       }
     },
     {
@@ -5912,7 +6832,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Video-production skill used by the XiaShuo AI channel: an agent produces narrated educational videos with slides, TTS, ASR verification, and subtitles.",
       "zh": "虾说 AI 频道所用的视频制作 skill：agent 产出带旁白的教学视频，流程含幻灯片、TTS、ASR 校验与字幕。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2e18d9ee38dd441f18ffeef01e2c1a91d29462ce4f1520fc149b2f49472fe6f1/speechlab0210/video-production-skill",
+        "custom": false
+      }
     },
     {
       "id": "serenamugua-news-documentary-video-skill",
@@ -5943,6 +6868,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/20904bb40b9a8ddf7a2e71598a83cc0e9f4353d96789627eed9dc59c77b894aa/SerenaMugua/news-documentary-video-skill",
+        "custom": false
       }
     },
     {
@@ -5970,7 +6900,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for Opus 5.5-style animation drawn every frame in JavaScript: hand-drawn canvas, no image assets, code-synthesized soundtrack, and A/V sync check.",
       "zh": "把 Opus 5.5 式「每帧用 JavaScript 画」做成 agent skills：手绘 canvas 动画、零图片素材、代码合成配乐，以及音画同步检查。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9401f31af6b561dbab4c279ed491d5699ac4f30b5c02b10eb3dcd767db012cdc/iart-ai/javascript-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "musoyangrigor-scroll-video-website-skill",
@@ -5997,7 +6932,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Portable AI-agent skill that turns videos into scroll-controlled canvas experiences with optimized WebP frames, progressive loading, and responsive animation.",
       "zh": "便携 AI agent skill：把视频做成滚动控制的 canvas 网页体验，含优化 WebP 帧、渐进加载与响应式动画。视频拆成 WebP 帧随滚动播放。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d4204401afbf5d05240f2af2e797cb8c7aa4f7d541f51fbd41043bac07db1cd1/musoyangrigor/scroll-video-website-skill",
+        "custom": false
+      }
     },
     {
       "id": "akcodez-promo-video-skill",
@@ -6028,6 +6968,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6236b2c279216b24cb30ad744b21c0db671a9e98bd5b0675ab011d1d2d7116bd/AKCodez/promo-video-skill",
+        "custom": false
       }
     },
     {
@@ -6060,6 +7005,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b8630f40d0cfffda0852cdb8d568de4df54da806f27b84a48b3550d14011290c/emalorenzo/three-agent-skills",
+        "custom": false
       }
     },
     {
@@ -6100,6 +7050,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/32d989e3bb648e96728cba991e9afe435ff2c11e2172c0a638ec356f03d14486/remi-kailli/blender-procedural-animation-skill",
+        "custom": false
       }
     },
     {
@@ -6132,7 +7087,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "3D motion and WebGL skills for Claude Code: Three.js, GLSL shaders, particle systems, GPU render troubleshooting, and AI video direction, off the core 2D/Lottie path.",
       "zh": "给 Claude Code 的 3D 动效与 WebGL skills：Three.js、GLSL 着色器、粒子系统、GPU 渲染排障与 AI 视频导演，走 2D/Lottie 主路径之外。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1ca990dfc40628f3b197cfae39eb1ec5b0f19a0f3233bf44a6796d165df74705/iart-ai/webgl-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "dev-isaacmello-extreme-motion-design",
@@ -6160,7 +7120,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Code-based motion-design skill on Remotion with soundtrack, narration, and automatic QA. For Claude, Claude Code, and Codex.",
       "zh": "用代码做 motion design 的 skill（Remotion），含配乐、旁白与自动 QA。面向 Claude、Claude Code 与 Codex。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/949bcc4e22e8b683bd1b2b94196a949cbb31db85b125eb08ff7da55d28735d01/dev-isaacmello/extreme-motion-design",
+        "custom": false
+      }
     },
     {
       "id": "yangagent-whiteboard-animation-skill",
@@ -6192,6 +7157,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ecaed24a9e3b658322aadf545dae5ef7c8225be49d2da7a7935bb0e43493f39e/YangAgent/whiteboard-animation-skill",
+        "custom": false
       }
     },
     {
@@ -6222,7 +7192,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion starter kit: build Remotion motion-graphics videos from a reference video. Same rules for Claude Code, Codex, and Antigravity.",
       "zh": "Motion 起步套件：从参考视频用 Remotion 做动态图形片。Claude Code、Codex 与 Antigravity 共用同一套规则。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/254e7e306bc2eb672082881b254580adc5d32c1b24a7398c30687c8561734888/motalim-ai/motion-starter-kit",
+        "custom": false
+      }
     },
     {
       "id": "qqtangba-cangshu-koubo-video-skills",
@@ -6251,7 +7226,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Two Claude Code talking-head edit skills for macOS: clean 9:16 cuts without motion after trimming stumbles, or 3:4 cuts with motion.",
       "zh": "两个 Claude Code 口播剪辑 skill（macOS）：剪掉口误与停顿后，输出 9:16 无动效成片，或 3:4 带动效成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4dc7d389f1b0de5a0c875f2c94790fbcfe3218faf09bbbe5cf665e92da55d674/QQTangBa/cangshu-koubo-video-skills",
+        "custom": false
+      }
     },
     {
       "id": "changroro-code-video",
@@ -6278,7 +7258,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that researches a topic and renders a hand-drawn plus 8-bit promo video as MP4.",
       "zh": "Agent skill：先调研一个主题，再渲染手绘加 8-bit 风格的宣传视频，最终输出 MP4 成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d24732473178019f81de40c2bff1e2ba05ee9cb15366f3180ded8ac6961dd2a5/Changroro/code-video",
+        "custom": false
+      }
     },
     {
       "id": "audrey-560-hyperframes-cinematic-caption",
@@ -6306,7 +7291,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Portable HyperFrames skill for spatial editorial captions, animated translucent hero text, and subject-aware video editing.",
       "zh": "便携 HyperFrames skill：做空间编辑式字幕、半透明主标题动画，以及按主体走的视频剪辑。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d7f67c1599a89fc9d98803260e52fbb2b9b0e28736cd4ad25aa9a56f033f3f67/audrey-560/hyperframes-cinematic-caption",
+        "custom": false
+      }
     },
     {
       "id": "amitsubhash-3brown1blue",
@@ -6332,7 +7322,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "First-principles Manim skill for Claude Code: mathematical animation from scratch, paper-explainer patterns, and 21 rule files.",
       "zh": "给 Claude Code 的第一性原理 Manim skill：从零做数学动画与论文讲解模式，仓内附 21 个规则文件。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/34f2890b5346a01bd9cad8d89ed3147d0146aaf0cbbbc014580b322e71587e84/AmitSubhash/3brown1blue",
+        "custom": false
+      }
     },
     {
       "id": "hughminhphan-motion-kit",
@@ -6360,7 +7355,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that keys HyperFrames/GSAP motion with curves per move, timing from distance, and reactions instead of staggers. Built for HyperFrames; works on any GSAP timeline.",
       "zh": "Claude Code skill：让 HyperFrames/GSAP 动效按每段曲线、按距离定时、用反应而非 stagger。为 HyperFrames 而写，也适用于任意 GSAP 时间线。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/44eacbe276ec1d77e171af64c683707f5871871246adac30eb8d20af0de8e588/hughminhphan/motion-kit",
+        "custom": false
+      }
     },
     {
       "id": "trunghaiy-appshot",
@@ -6392,7 +7392,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for Claude Code that generate App Store and Google Play preview videos and screenshots from TypeScript config, on Remotion, React, and Tailwind; scan the app, direct the creative, render MP4.",
       "zh": "给 Claude Code 的 agent skills：用 TypeScript 配置生成 App Store 与 Google Play 预览视频和截图，基于 Remotion、React、Tailwind；可扫描应用、指导创意并渲染 MP4。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1243370935/8ba02130-9588-44c6-b894-91484ea30553",
+        "custom": true
+      }
     },
     {
       "id": "weibo-job-guagua-animation-skills",
@@ -6427,7 +7432,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Nine Codex / agent skills for dialogue-free AI animation: character design, visual storytelling, storyboards, image-to-video, sound, and editing.",
       "zh": "9 个 Codex / Agent Skills，走无对白动画创作工作流：角色设计、视觉编剧、分镜、图生视频、音效与剪辑。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/848d250007a138ebf9c23642b4e9d72386fd08c65b741e82fedd31bf877047d6/weibo-job/guagua-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "viprasol-tech-claude-video-editing-skills",
@@ -6467,7 +7477,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Local AI video-editor skills for Claude Code: 95 skills turn footage into Reels, Shorts and YouTube edits with auto cuts, captions (including Hindi/Devanagari), motion graphics, scene sequences, colour, sound mix and QC.",
       "zh": "给 Claude Code 的本地 AI 视频剪辑 skills：95 套 skill 把素材做成 Reels、Shorts 与 YouTube 成片，含自动剪、字幕（含印地语/天城文）、动效、场次、调色、混音与质检。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1460718377/897f7ae3-a504-4f78-8cf5-cb6620436f03",
+        "custom": true
+      }
     },
     {
       "id": "farhan-syah-motion-video-skill",
@@ -6496,7 +7511,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that turns a short brief, screenshots or a repo into a directed motion-graphics MP4: HTML/CSS scenes rendered frame-exact with Chromium and FFmpeg, plus synthesized SFX synced to the motion.",
       "zh": "Agent skill：把短简报、截图或代码仓做成有导演意图的动态图形 MP4；用 HTML/CSS 搭场景，经 Chromium 与 FFmpeg 精确逐帧渲染，并合成与动作同步的音效。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9ceb59b53ddd605deb36b6fcfeefbfae500d44029c588bf5f5f99b3cb1058c30/farhan-syah/motion-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "bayramannakov-remotion-video-director",
@@ -6529,6 +7549,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得当作已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7997e0dc4d63bb5778cc4b061ad985415445382a16767bf965162f51c8a9fe5b/BayramAnnakov/remotion-video-director",
+        "custom": false
       }
     },
     {
@@ -6560,7 +7585,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code and ChatGPT skills for motion designers working in Blender and After Effects.",
       "zh": "给在 Blender 与 After Effects 里做动态设计的人用的 Claude Code 与 ChatGPT skills，覆盖这两套工具。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/68a48d889f96c5524e728077f2020593fe7a4e0396af5574454f6e31215304b3/LobzyJay/motion-design-with-claude-and-codex",
+        "custom": false
+      }
     },
     {
       "id": "mathruffian-dot-claude-motion-explainer",
@@ -6591,7 +7621,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for narrated explainer animations: one prompt to a coding agent yields HyperFrames motion with Chinese voice-over, subtitles, and a three-color theme.",
       "zh": "用一句话让 coding agent 做出原理解说动画：HyperFrames 动效，加上中文旁白、字幕与三色主题。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/97baa25efae3e7c997a56a42c8dc2ad241f1a45f170bb724cd0c9871c4698481/mathruffian-dot/claude-motion-explainer",
+        "custom": false
+      }
     },
     {
       "id": "busybee3333-animated-explainer-skills",
@@ -6622,7 +7657,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skills plus standalone tools to build animated explainer videos as one self-contained HTML file: GSAP choreography patterns, YouTube-retention method, overlap auditor, ElevenLabs VO pipeline. MIT.",
       "zh": "Claude Code skills 加独立工具：把讲解动画做成单文件 HTML；含 GSAP 编排模式、YouTube 留存方法、重叠检查与 ElevenLabs 旁白管线。MIT。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1f989c4314c52076c68b02c488aaf344c823285a655400606d5c2a5660061325/BusyBee3333/animated-explainer-skills",
+        "custom": false
+      }
     },
     {
       "id": "nurmohammadduari-ricksclips-animation-skill",
@@ -6651,7 +7691,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "RicksClips V1.1 agent skill: animated true-story Shorts pipeline on three.js with 42 measured gates, including the Bangla Law 11 episode. CC BY 4.0.",
       "zh": "RicksClips V1.1：用 three.js 做真实故事 Shorts 的动画管线（42 个可测门控），含 Bangla Law 11 一集。CC BY 4.0。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7da3a96a835bcd85762d3dc407c767b5a5151c4bad167f551732c0740221141f/NurMohammadDuari/ricksclips-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "alucard0x1-pulupulu-motion",
@@ -6680,7 +7725,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for motion-graphics films, explainers and data stories: HTML+GSAP render, 57 art-style recipes, 9 explainer grammars, timing/easing library, and measured narration (TTS intonation, spoken vs display numbers).",
       "zh": "Agent skill：动态图形片、讲解与数据叙事；HTML+GSAP 渲染管线、57 种美术配方、9 套讲解语法、时序/缓动库，以及可测旁白管线（TTS 语调、口播数字与画面数字对照）。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/00b36ca2e2cfe21b9045ad943915b232a4a8b77c3c3e38331301ae871369ebbf/Alucard0x1/pulupulu-motion",
+        "custom": false
+      }
     },
     {
       "id": "archerzjp-dev-lyric-mv-kit",
@@ -6707,7 +7757,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill kit for lyric music videos: Suno v6 writes the song, HyperFrames builds a word-timed lyric MV. Includes a starter project, tools, a Claude Code director skill, and tutorials.",
       "zh": "歌词 MV 创作 skill 包：用 Suno v6 写歌，用 HyperFrames 做逐字踩拍的歌词 MV。含起步工程、工具、Claude Code 导演技能和教程。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a428bf146d3c7afe9d76cabe04f92b6d4d34bea658d6d21cd6d0560edec6706b/archerzjp-dev/lyric-mv-kit",
+        "custom": false
+      }
     },
     {
       "id": "ssuixinsuoyu-derive-math-animations-skill",
@@ -6738,6 +7793,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得视为已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/cdea7239e36b29cb2b35dc725a72c3b6025a783ba5e398a7d7d1ad3983c685ba/ssuixinsuoyu/derive-math-animations-skill",
+        "custom": false
       }
     },
     {
@@ -6767,7 +7827,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that draws explainer frames from a storyboard in code, timed to each spoken syllable, then frame-renders, mixes voiceover and adds captions. Also ships 16 code-video styles (formerly chengfeng-video-styles).",
       "zh": "成峰出画面 skill：按分镜稿用代码画讲解视频画面，按配音每个字的时间卡点，逐帧出片、混口播、带字幕。另含 16 种代码视频风格（原 chengfeng-video-styles）。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dd6d571c718316cb3293783b6f883aa20f4f7ea6de331e13576feee3e29a32da/Agentchengfeng/chengfeng-video-huamian",
+        "custom": false
+      }
     },
     {
       "id": "allenai2014-remotion-guofeng-starter",
@@ -6799,6 +7864,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得视为已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/08ebd41e4c3ae94c36dbaff5ea5babe69c50b84e396aadf2f8fb08197fc47de8/AllenAI2014/remotion-guofeng-starter",
+        "custom": false
       }
     },
     {
@@ -6828,7 +7898,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for Claude Code, Cursor, HyperFrames and Remotion that reverse-engineers a reference video's camera language, cuts, focus and audio into measured numbers and a recreation brief.",
       "zh": "给 Claude Code、Cursor、HyperFrames 和 Remotion 的 agent skill：把参考片的运镜、剪辑、对焦和音频拆成可测数值与复刻简报。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f76ef5f564209a4a64d22154f4fe83efcfc1fa5c645cc36c8fe566c0c789d2c6/nikolasfaria/video-sharingan",
+        "custom": false
+      }
     },
     {
       "id": "sallyrs-video-director",
@@ -6856,7 +7931,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that directs short videos from brief to HyperFrames render: design options, storyboard, motion spec and render checks. Rules measured from 59 films; 8 video types and 57 animation styles.",
       "zh": "Claude Code skill：从 brief 到 HyperFrames 成片，含设计选项、分镜、运动规格和渲染检查。规则来自 59 部片子的测量；8 种视频类型、57 种动画风格。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1447731805/ac0c5dde-74a2-44c1-9196-98b83781e875",
+        "custom": true
+      }
     },
     {
       "id": "hyant4-roblox-blender-animation-skill",
@@ -6887,6 +7967,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得视为已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dc71328b8e591857624d6639d327becfd892cd39c19048f4f1bbb3ea02377f20/Hyant4/Roblox-Blender-Animation-Skill",
+        "custom": false
       }
     },
     {
@@ -6915,7 +8000,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Animated-map skills for AI coding agents: draw routes, zoom to a location, and render data-driven map motion to video.",
       "zh": "给 AI coding agent 的动态地图 skills：画路线、缩放到地点，并把数据驱动的地图动画渲成视频，而不是停在静态地图。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/60905087dc6d4ba9f2e862c756a299e3216b8b50b1b77301db223f61f5197450/iart-ai/map-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "matteoikarieth96-cartoon-shorts-skill",
@@ -6942,7 +8032,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for interview-first animated cartoon shorts (9:16) aimed at YouTube Shorts, TikTok and Reels, rendered locally with SVG, headless Chrome and FFmpeg.",
       "zh": "Claude Code skill：先采访再做 9:16 动画卡通短片，面向 YouTube Shorts、TikTok 和 Reels，用 SVG、无头 Chrome 和 FFmpeg 本地渲染。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/91f6fcc238bd2dcf708c2878d3f7db12916d9e13ac2c6b135642125910152dad/Matteoikarieth96/cartoon-shorts-skill",
+        "custom": false
+      }
     },
     {
       "id": "ultrademo-hq-ultrademo",
@@ -6969,7 +8064,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that uses a coding agent to make product demo videos from the real product.",
       "zh": "Ultrademo 是面向 coding agent 的公开 skill：由 coding agent 基于真实产品来制作产品演示视频。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6611865b0f8ff557f4df26560d58207867ef7bc480c88dea75c33debe8fd202f/ultrademo-hq/ultrademo",
+        "custom": false
+      }
     },
     {
       "id": "avenoxai-avenox-video-kurgu-notlari",
@@ -6996,7 +8096,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code and Codex skill plus templates, section notes and a transcript for editing long-form video while avoiding generic slop. Notes from the talk on making video with Claude.",
       "zh": "给 Claude Code 与 Codex 的视频剪辑 skill，含模板、分节笔记和逐字稿，用于少 slop 地剪长视频。配套「用 Claude 做视频」那期的笔记与抄本。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9d72520974e7f39293102f0011e0ed234af68e352effa7ee36ac782188fcd551/avenoxai/avenox-video-kurgu-notlari",
+        "custom": false
+      }
     },
     {
       "id": "bruce-7-douyin-science-video",
@@ -7023,7 +8128,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Codex skill that turns fact-checked Chinese knowledge stories into verifiable, stroke-by-stroke Douyin whiteboard videos, with a narrated demo.",
       "zh": "Codex skill：把有事实依据的中文知识故事做成可核验、逐笔绘制的抖音白板视频，并附带旁白演示，方便对照流程。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dea16d2cd5afddffc633b656a5c3ac7d21b241b6d04764792c096c99a691a8cc/Bruce-7/douyin-science-video",
+        "custom": false
+      }
     },
     {
       "id": "famao-learning-textbook-animation-skill",
@@ -7054,6 +8164,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得视为已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e66df37513de02530cd40a3a52d6caccbca6d872b225bf4c5c2961fd0e1fa4e4/famao-learning/textbook-animation-skill",
+        "custom": false
       }
     },
     {
@@ -7092,7 +8207,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Eleven Claude skills that make motion-graphics videos (launch films, explainers, social ads, data stories) as HTML plus MP4. Works with Claude and Claude Code.",
       "zh": "11 个 Claude skills，把发布片、讲解片、社交广告和数据故事做成 HTML 再导出 MP4。可用于 Claude 与 Claude Code 两套环境。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1402264137/31857742-594e-4f23-b5b9-2e84b5507517",
+        "custom": true
+      }
     },
     {
       "id": "phantomtonyt-motion-design-skills",
@@ -7124,7 +8244,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Five Claude skills for animation styles: 3D toy, kinetic type, hand-drawn cartoon, system diagrams and data charts. Describe an idea and render an MP4.",
       "zh": "五个 Claude skills，对应 3D 玩具、动态字、手绘卡通、系统图和数据图五种动画风格。描述想法后渲染成 MP4。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7b13cdc3ccdc7db6922f4010475bbfc08079b20dec4f0a346b77c6a7ac01f904/PHANTOMTONYT/motion-design-skills",
+        "custom": false
+      }
     },
     {
       "id": "asadmoulvidev-reel-video",
@@ -7151,7 +8276,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Skill for making AI videos with Claude Code, Codex, Cursor and Grok Build. The project says there are no extra generation fees beyond plans already paid for.",
       "zh": "用 Claude Code、Codex、Cursor 和 Grok Build 制作 AI 视频的 skill。项目说明除已付套餐外不另收生成费。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/347ac1e1234e17eb9c4f2f027f7862edded32ff27d6013db437a59415a8ec13b/AsadMoulviDev/reel-video",
+        "custom": false
+      }
     },
     {
       "id": "cesartevisual-threejs-skills",
@@ -7190,7 +8320,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "24 Three.js agent skills for Claude Code, Cursor and Codex covering animation, assets, audio and debugging, plus R3F, WebGPU, shaders and production workflows for 3D sites.",
       "zh": "24 个 Three.js agent skills，面向 Claude Code、Cursor 和 Codex，覆盖动画、资产、音频与调试，以及 R3F、WebGPU、着色器和 3D 站点生产流程。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fc2ebce30bfef8bf5092a7ad44cffe80ea795d34ee6c80d1f37bc4a2a77276c7/cesartevisual/threejs-skills",
+        "custom": false
+      }
     },
     {
       "id": "matteoikarieth96-whiteboard-video-skill",
@@ -7218,7 +8353,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that turns a topic into a hand-drawn whiteboard explainer video with voice-over and captions.",
       "zh": "Claude Code skill：把任意主题做成手绘白板讲解视频，并配旁白与字幕，用来把题目讲清楚。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/296251bc1c288b180f17a60eaae813bb29d86dd00361c46df90cb673cdfe5332/Matteoikarieth96/whiteboard-video-skill",
+        "custom": false
+      }
     },
     {
       "id": "social-media-skills-remotion-shorts-skill",
@@ -7246,7 +8386,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Remotion skill for Claude Code, Codex, Cursor and OpenClaw: turn a topic, data or changelog into kinetic-text shorts for TikTok, Reels and YouTube Shorts, rendered locally on Mac, Windows or Linux.",
       "zh": "Remotion skill，给 Claude Code、Codex、Cursor 和 OpenClaw：把主题、数据或 changelog 做成 TikTok、Reels、YouTube Shorts 用的动态字短片，在 Mac、Windows 或 Linux 本地渲染。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/86f76e9b291f8603e1e01a542af90a502097d4197be360e2eac76dbbd929aadf/social-media-skills/remotion-shorts-skill",
+        "custom": false
+      }
     },
     {
       "id": "124zhe-xigua-msvideo-skill",
@@ -7275,7 +8420,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Codex skills for YouTube curiosity stories, MS Paint storyboards, narration and video assembly.",
       "zh": "Codex skills：做 YouTube 猎奇故事，含 MS Paint 分镜、旁白撰写和成片拼接，把几段工序串成一条视频。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/86a8ffe6b0c3abcadfcc49c941100b937b30ae04625aa414d5af295863ed616f/124zhe/xigua-msvideo-skill",
+        "custom": false
+      }
     },
     {
       "id": "iart-ai-data-animation-skills",
@@ -7304,7 +8454,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Data-video and animated-infographic skills for Claude Code: turn a CSV into a moving chart with exact numbers on every frame.",
       "zh": "给 Claude Code 的数据视频与动态信息图 skills：把 CSV 做成会动的图表，并要求每一帧数字准确可对。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5e91a934f751b6c411c804608e6a0d1e08aa0b7d1695d25d00ac8705bca96958/iart-ai/data-animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "majiabin2020-paper-cutout-layered-animation-skill",
@@ -7331,7 +8486,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for a general paper-cutout layered-animation workflow that generates those videos.",
       "zh": "纸片分层动画 skill：一套通用的纸片分层动画视频生成工作流，按分层纸片方式把动画做成可渲染视频。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1060a2ea7552ff71e6592c924ea316166ceb2ddbbd47abe71603e974a6c82140/majiabin2020/paper-cutout-layered-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "iskakovdamir-apple-motion",
@@ -7360,7 +8520,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude skill for Apple-style kinetic-typography recaps in Remotion, built from frame-accurate measurements of Apple recap videos.",
       "zh": "Claude skill：在 Remotion 里做 Apple 风动态字 recap，规则来自对 Apple recap 视频的逐帧测量，而不是凭印象临摹。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bdd5f62cce4f1b39500c1d78be3cac157c1a630997bc3a675e0511f2d54845e2/IskakovDamir/apple-motion",
+        "custom": false
+      }
     },
     {
       "id": "aipmandy-andy-video-skill",
@@ -7398,7 +8563,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Curated catalog of 12 video-generation skills for Claude Code, including Manim, React Video and screencast-to-video workflows.",
       "zh": "Claude Code 视频生成 skills 精选目录，共 12 项，含 Manim、React Video、录屏转视频等，是目录而不是单一引擎。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1334173734/d551bb0e-5757-4620-8050-2ac350d75f6c",
+        "custom": true
+      }
     },
     {
       "id": "xiaopu-ai-xiaopu-motion-generator",
@@ -7427,7 +8597,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Given a topic, build a knowledge explainer with script, TTS voice, Remotion code animation, music, SFX and captions. Eleven human-gated steps. Works with CLI agents.",
       "zh": "只给主题即可做知识讲解视频：口播稿、人声、Remotion 代码动画、配乐音效、字幕。十一个环节由人拍板。能跑命令行的 Agent 都可用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/de516b4cd1a6040d36b1323cb8b3a86dea04fb6ccdb6d0bb557165c0f0614d14/xiaopu-ai/xiaopu-motion-generator",
+        "custom": false
+      }
     },
     {
       "id": "cblain100-prog-motion-design-claude-code",
@@ -7465,7 +8640,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code plus HyperFrames (HeyGen) skill for launch motion design: a method, patterns from 56 films, templates and three examples. Aimed at users who do not write the motion code themselves.",
       "zh": "Claude Code 加 HyperFrames（HeyGen）的发布动效 skill：方法、56 部片子的模式、模板和 3 个示例。面向不必自己写动效代码的用法。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/54f7ce2b1986ff8ca5ea94b8f762cec5011c62cbad196836d2f2af8cc50613c2/cblain100-prog/motion-design-claude-code",
+        "custom": false
+      }
     },
     {
       "id": "aaryan-kapoor-video-production-skill",
@@ -7492,7 +8672,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that runs an educational video pipeline: research, storyboard, narration, animated visuals, render, QC, archive and delivery.",
       "zh": "把 AI agent 做成教育视频制片流程的 skill：调研、分镜、旁白、动画画面、渲染、质检、归档与交付，按工序走完。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0ab85186157b65c7195cb51c77579bac36595c6804849a1be3076d19813e8a8e/Aaryan-Kapoor/video-production-skill",
+        "custom": false
+      }
     },
     {
       "id": "amazingang-ccvideo",
@@ -7521,7 +8706,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill (Remotion) that builds Claude-style promo videos from ground-truth captures.",
       "zh": "Claude Code 的 Remotion skill：用真实采集画面做 Claude 风格宣传视频，而不是凭空生成画面。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c68c4671d1469e3c05ecbcf1af5be11ace8b5f29615dc640ae22c56b21b3baa6/AmazingAng/ccvideo",
+        "custom": false
+      }
     },
     {
       "id": "boriwatopal-agent-skill-remotion-motion-graphics",
@@ -7549,7 +8739,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude agent skill that builds kinetic-typography, logo and brand-promo motion graphics in Remotion (React) and exports MP4, 9:16 and 16:9 from one codebase.",
       "zh": "Claude agent skill：用 Remotion（React）写动态字、logo 和品牌宣传动效并导出 MP4，同一套代码出 9:16 与 16:9。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/828a2636831a89941e781522a38bbf2180065232bf063b927b4bc86c8fe53cc0/Boriwatopal/agent-skill-remotion-motion-graphics",
+        "custom": false
+      }
     },
     {
       "id": "rajaskajanuardani-motion-craft",
@@ -7578,7 +8773,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Remotion skill for motion graphics and video editing: 43 styles, C1 spline camera, transitions and 48 kHz procedural audio.",
       "zh": "Remotion 的动态图形与剪辑 skill：43 种风格、C1 样条相机、转场和 48 kHz 程序化音频，在 Remotion 里完成包装。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9f634ea4e4a9c629e3b95d05c7332d87aca304c31d0c1bcc1a34e6762ff499cf/RajaskaJanuardani/motion-craft",
+        "custom": false
+      }
     },
     {
       "id": "022512db-netizen-rhythm-dancer-video",
@@ -7605,7 +8805,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill: from one character image, make a green-screen dance clip plus a code-built beat-synced stage and music, then render MP4.",
       "zh": "Agent skill：一张角色图生成绿幕跳舞视频，再用代码搭建踩点舞台与配乐，最后渲染成 MP4 成片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f79a3ab01e467bd2bfa366084432bc25352a2b0f8e9a042a558d496bd31e60f6/022512db-netizen/rhythm-dancer-video",
+        "custom": false
+      }
     },
     {
       "id": "garycaogan-gary-hf-cloud-render",
@@ -7632,7 +8837,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that renders HyperFrames videos on your own Google Cloud Run and estimates how many films an AI Ultra $100 per month quota can produce.",
       "zh": "把 HyperFrames 视频放到自己的 Google Cloud Run 上渲染的 skill，并估算 AI Ultra 每月 100 美元额度能出多少片。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/076377ddbc156cf0109f92e2a3d01a98fc65dd0772bab826370f2eae21eb1ef8/garycaogan/gary-hf-cloud-render",
+        "custom": false
+      }
     },
     {
       "id": "jincheng2026-jc-remotion-skills",
@@ -7669,6 +8879,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得视为已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/31e7fc9162277ec9c0d437d8917e5dac353f48f2b037bd23c57e8f94cff1b199/jincheng2026/jc-remotion-skills",
+        "custom": false
       }
     },
     {
@@ -7695,7 +8910,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that generates self-contained HTML/CSS animations of app features for walkthroughs, demos and onboarding.",
       "zh": "Claude Code skill：为功能演示、demo 和 onboarding 生成独立的 HTML/CSS 动画，不依赖外部时间线工程。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/af2bde3cfcc1cd2efe3c9a0d91cd54101eeea101babb888a355ad40d87422bac/neonwatty/css-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "madhavsomani-animation-skills",
@@ -7735,7 +8955,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Animation and video-style skills for Claude Code and Codex: storyboards, styles and working Remotion/HyperFrames templates, collected during Madhav Somani's content-creation work.",
       "zh": "给 Claude Code / Codex 的动画与视频风格 skills：分镜、风格和可用的 Remotion/HyperFrames 模板，来自 Madhav Somani 的内容制作实践。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/68a9759af25a4c4dfdef93bf9a3af62b621ff0e0c12c648d41dc3a1993251d13/madhavsomani/animation-skills",
+        "custom": false
+      }
     },
     {
       "id": "youxichuhai-character-animation-skill",
@@ -7763,7 +8988,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Local agent skill that turns a character reference image into a short action video, PNG frames and a sprite sheet via a pluggable image-to-video API adapter and FFmpeg.",
       "zh": "本地 agent skill：把角色参考图做成短动作视频、PNG 帧序列和精灵表，经可插拔的图生视频 API 适配器与 FFmpeg 抽出对齐。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/254304ac76d77523ac2f0c2ce86d83cbe91ba2a01de6a29be44b7af55b0eb535/youxichuhai/character-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "devmartinese-awwwards-animations-skill",
@@ -7796,6 +9026,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。不得视为已核清的 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3d844fa21ea5339ab88708e57f5f89afefe89bbd1f3c7b3c3ef08dfd5a965a48/DevMartinese/awwwards-animations-skill",
+        "custom": false
       }
     },
     {
@@ -7822,7 +9057,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that turns a character image into a looping animated sprite (moving SVG, WebP and GIF) with Google Nano Banana 2 (gemini-3.1-flash-image).",
       "zh": "Claude Code skill：用 Google Nano Banana 2（gemini-3.1-flash-image）把角色图做成循环动画精灵（动态 SVG、WebP 和 GIF）。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8e1fb57d9292e454e9fccb22d0372fa24affbc0b1cd03eaccd8887665b98bf18/karem505/character-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "sultanalfaifi-mashhad-video",
@@ -7850,7 +9090,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Mashhad motion-design skill for Codex and Claude Code, with Arabic typography and music-free sound.",
       "zh": "Mashhad 动效 skill，面向 Codex 与 Claude Code，含阿拉伯文排版和无配乐音效，不靠配乐撑场。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c79e7c84c292475cd91df432f6785b74b6a9f0977f11c19ff571891dc4609255/SultanAlfaifi/mashhad-video",
+        "custom": false
+      }
     },
     {
       "id": "disturbedmediagroup-claude-animation-skill",
@@ -7878,7 +9123,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for directing 3D animation in Blender: product and hero shots, camera, lens and forced-perspective math, F-curve timing and 12 principles for hard-surface objects, plus a verified bpy library.",
       "zh": "在 Blender 里导演 3D 动画的 Claude Code skill：产品与英雄镜头、运镜、镜头与强制透视计算、F-curve 时间，以及硬表面物体的 12 原则。含已核 bpy 库。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d924d84ab94549ca5bbdd0993ac1184a2ce57906cf57675e64865bfce473c952/DisturbedMediaGroup/claude-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "lgarbayo-product-walkthrough-video",
@@ -7905,7 +9155,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill that turns a product repo and running app into a 2-5 minute explainer: records the real app, covers what happens behind each screen, ElevenLabs voice-over, HyperFrames render.",
       "zh": "Claude Code skill：把产品仓库和正在运行的应用做成 2-5 分钟讲解视频。录真实界面、讲每屏背后发生什么，ElevenLabs 旁白，HyperFrames 渲染。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/8492b0d8781af11e194656b61fc04a9efec0d8a382cb72a5105ce6f4e663b792/lgarbayo/product-walkthrough-video",
+        "custom": false
+      }
     },
     {
       "id": "imaginative-prompting-claude-video-skills",
@@ -7940,7 +9195,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skills for making music videos in code, covering animation principles, blocking, look/light and render checks, drawn from the author's prompting and research.",
       "zh": "用代码做 MV 的 Claude Code skills，覆盖动画原则、blocking、造型与灯光和渲染检查，来自作者做片时的提示词与研究笔记。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1509b76b3b50a169b8435b56475c25eb97ad11f4329f8c71c9471e99b2705b48/Imaginative-Prompting/claude-video-skills",
+        "custom": false
+      }
     },
     {
       "id": "matt-j-penny-ai-video-marketing",
@@ -7978,7 +9238,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Video-marketing skills for AI agents: hooks, UGC ad scripts, AI video generation, YouTube SEO, repurposing and creative testing.",
       "zh": "给 AI agent 的视频营销 skills：钩子、UGC 广告脚本、AI 视频生成、YouTube SEO、二次利用和创意测试，覆盖投放前的文案与验证。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c8d8c8d05b6688d66800e54e3bbcce88438202d38fcc5d671b532331dc6873ad/matt-j-penny/ai-video-marketing",
+        "custom": false
+      }
     },
     {
       "id": "rocksstarcode-hyperframes-video-polish",
@@ -8005,7 +9270,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill by AdiCoSto to polish HyperFrames videos and verify the exported MP4.",
       "zh": "AdiCoSto 的 agent skill：打磨 HyperFrames 视频，并核验导出的 MP4 是否可播、是否按预期导出。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2c9a9c2f19b1e00545d74861a8571aab472a47f72fd5a532272fa8b6cde8fbde/rocksstarcode/hyperframes-video-polish",
+        "custom": false
+      }
     },
     {
       "id": "sepi2p-research-explainer-skill",
@@ -8036,7 +9306,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Claude Code skill for 3Blue1Brown-style research explainer videos and slides in English and Persian (Farsi), with claim checks, real-data figures and Manim practice notes.",
       "zh": "Claude Code skill：做 3Blue1Brown 风格的研究讲解视频与幻灯片（英文与波斯语），含论点核验、真实数据图和 Manim 实践要点。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f17c98723753ef7bf836c66089808875f87ca3fa83cee9c2fc0cdd01a093d552/sepi2p/research-explainer-skill",
+        "custom": false
+      }
     },
     {
       "id": "vumichien-manim-skill",
@@ -8062,7 +9337,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Turn ideas, papers and math into Manim animations via a four-role Claude Code agent pipeline.",
       "zh": "面向 Claude Code 的 Manim skill：用四个角色分工的 agent 流水线，把想法、论文和数学做成 Manim 动画。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ee107c400aa84ffddb3044fa30d3d139799455bcf5da1706a43b1a8afd871ab9/vumichien/manim-skill",
+        "custom": false
+      }
     },
     {
       "id": "iart-ai-youtube-video-skills",
@@ -8091,7 +9371,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Audiogram and YouTube intro/outro skills for Claude Code, to brand a channel and turn episodes into motion graphics.",
       "zh": "给 Claude Code 的 audiogram 与 YouTube 片头/片尾 skills：给频道做品牌包装，并把各集再做成动态图形。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/cb8cdf17fb77752bfde13c6f12ef9ffa27958644647b2ae0e8cc5f64be7904bb/iart-ai/youtube-video-skills",
+        "custom": false
+      }
     },
     {
       "id": "lookbk-skills",
@@ -8129,7 +9414,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "38 agent skills (SKILL.md) for Claude Code, Codex and Cursor that render videos, slide decks, link-preview images, diagrams, landing pages and animated hero sections. MIT licensed.",
       "zh": "38 个 agent skills（SKILL.md），面向 Claude Code、Codex 和 Cursor，可渲视频、幻灯片、链接预览图、图表、落地页和动画首屏。MIT 许可。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b3ec637f2b5ec4ebd323abb5ab2ec551ade61acbe30e64b5427cbc96a761fbb8/lookbkdev/lookbk-skills",
+        "custom": false
+      }
     },
     {
       "id": "aminghaseminia-blender-animation-skill",
@@ -8165,7 +9455,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skills for Blender 3D animation, motion graphics, Remotion, Manim, and FFmpeg. Intended for Claude Code, Codex, Cursor, or OpenCode.",
       "zh": "面向 Claude Code、Codex、Cursor 或 OpenCode 的 agent skills：覆盖 Blender 三维动画、动态图形、Remotion、Manim 与 FFmpeg。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9705c8213739b6856a68a6569ef83e9983492628b2f7af008b5a10f1cd89dec9/aminghaseminia/blender-animation-skill",
+        "custom": false
+      }
     },
     {
       "id": "tech-to-motion",
@@ -8192,7 +9487,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill for Claude Code, Codex, and Cursor: turn a real stack (repo, docker-compose, Terraform, k8s, CI, postmortem) into a motion explainer with architecture diagrams, request flows, and synced sound.",
       "zh": "给 Claude Code、Codex、Cursor 用的 agent skill：把真实技术栈（仓库、docker-compose、Terraform、k8s、CI、故障复盘）做成动态图形讲解片，含架构图、请求流与同步声。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/94aa480eaafa43e72756ee9da733115fc9c535d777076805c587877e06ca5705/georgesmomo/tech-to-motion",
+        "custom": false
+      }
     },
     {
       "id": "iart-ai-lower-thirds-skills",
@@ -8218,7 +9518,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill that draws animated lower thirds in JavaScript with a real transparent background, then renders WebM alpha for OBS or ProRes 4444 for Premiere, Resolve, and Final Cut.",
       "zh": "用 JavaScript 绘制带动画的下部字幕条，背景为真实透明；可渲染 WebM alpha（OBS）或 ProRes 4444（Premiere、Resolve、Final Cut）。是 agent skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/17ef10e61d65edddebdfadc43e3235f0d00d254e942b9f4c708f6cafd501eb4d/iart-ai/lower-thirds-skills",
+        "custom": false
+      }
     },
     {
       "id": "splinetool-spline-skills",
@@ -8244,7 +9549,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Ready-to-use Spline agent skills that improve creative workflows via the Spline Connector.",
       "zh": "可直接安装使用的 Spline agent skills，通过 Spline Connector 改善创意工作流。本行收录的是 Spline 技能包，不是独立应用或 MCP。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d248a9a9092500d44350a453b75ba9caa168547c8c249356e3d66ab651e144ce/splinetool/spline-skills",
+        "custom": false
+      }
     },
     {
       "id": "misbahsy-24fps-skills",
@@ -8274,7 +9584,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Agent skill plus MCP for 24fps: find AI motion graphics, prompts, and video-editor presets before writing from scratch. Uses HyperFrames and Remotion.",
       "zh": "面向 24fps 的 agent skill 与 MCP：先检索 AI 动态图形、提示词和视频编辑器预设，再从头写。使用 HyperFrames 与 Remotion。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c1e3c16523ced34fd18d864e2f6bd98191359e56dc75556d6ae177d18885e7fc/misbahsy/24fps-skills",
+        "custom": false
+      }
     },
     {
       "id": "16miku-auto-remotion",
@@ -8306,6 +9621,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4bd6f0a27d2c2a9973927372dbddb087b19f5210a9bcf5d77d5ea8e76070f0d6/16Miku/auto-remotion",
+        "custom": false
       }
     },
     {
@@ -8342,7 +9662,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Installable Claude Code skills for motion-design fundamentals, engines, and brand elements: timing, typography, color, composition, After Effects, Remotion, logos, and backgrounds.",
       "zh": "可安装的 Claude Code skills，覆盖动态设计基础、引擎与品牌元素：节奏、字体、色彩、构图、After Effects、Remotion、标志与背景。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bb52801dfd632533772e4644769328108d9bfb84ae9b09df0564204999a67be6/iart-ai/motion-design-skills",
+        "custom": false
+      }
     },
     {
       "id": "chatcut-inc-agent-plugin",
@@ -8381,7 +9706,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "ChatCut plugin and MCP server for agents (Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, and others): edit footage by chat, add captions, remove silences, make motion graphics. An MCP server, not a skill.",
       "zh": "给 Codex、ChatGPT、Claude Code、Cursor、Grok、Gemini CLI 等用的 ChatCut 插件与 MCP 服务器：对话剪辑、字幕、去静音、动态图形。是 MCP 服务器，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1280129499/8295eced-cfcc-4b43-85f4-58905fc38624",
+        "custom": true
+      }
     },
     {
       "id": "artokun-comfyui-mcp",
@@ -8419,7 +9749,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "ComfyUI MCP server and sidebar agent: generate images, video and audio, author and run workflows, and edit the live graph in natural language. Works with Claude, ChatGPT, Gemini or Ollama. An MCP server, not a skill.",
       "zh": "本地优先的 ComfyUI MCP 服务器与侧栏代理：用自然语言生成图像/视频/音频、编写并运行工作流、编辑实时图。可用 Claude、ChatGPT、Gemini、Ollama 等。是 MCP 服务器，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1158621117/fe0cce2b-57e4-4950-96ca-fc3c22fe114d",
+        "custom": true
+      }
     },
     {
       "id": "blenderwright",
@@ -8444,7 +9779,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "MCP server for Blender: modeling, materials, and rendering over a signed local socket (raw Python off by default). Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client. Not a skill.",
       "zh": "Blender 的 MCP 服务器：经签名的本地套接字做建模、材质、渲染等，默认关闭原始 Python。可用于 Claude、Cursor、Codex、Ollama、llama.cpp 或任意 MCP 客户端。是 MCP 服务器，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a1ee2dff731e4394189e7abbb6f7cad8ab8272926bbbfdfb5005c5e12e158d0c/HoldMyBeer-gg/blenderwright",
+        "custom": false
+      }
     },
     {
       "id": "aiseo-virtualabdigital-mcp-video-editor",
@@ -8475,6 +9815,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/212c53530b8951351fa6726d31902c329504fc5c7e2bf2cc3bd253d3d41d8139/AISEO-VirtualabDigital/mcp-video-editor",
+        "custom": false
       }
     },
     {
@@ -8511,6 +9856,11 @@
       "link_note": {
         "en": "A paid Valmera editing account may be required. MIT covers the skills and MCP wrapper only.",
         "zh": "可能需要付费 Valmera 剪辑账号。MIT 仅覆盖 skills 与 MCP 封装。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e70ead019ab981699a09b0f96ed2633a4852c611f84bb5bff9d43b285a867656/ABO3SKRALMASAOODI/valmera-mcp",
+        "custom": false
       }
     },
     {
@@ -8550,7 +9900,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source agentic video studio: turn a reference video into editable motion graphics with a brand kit and export MP4s. Ships Motion.md guides and multi-agent support. An app, not a skill.",
       "zh": "开源代理式视频工作室：把参考视频做成可编辑动态图形并套品牌套件，导出 YouTube、Shorts、Reels、TikTok 用 MP4。含 Motion.md 指南与多代理支持。是应用，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1235403234/a762853e-11a4-48c1-96a7-12c8e082f031",
+        "custom": true
+      }
     },
     {
       "id": "mutonby-openshorts",
@@ -8579,7 +9934,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "AI clip generator that turns long videos into 9:16 shorts with moment detection, face tracking, subtitles and dubbing. Self-host with Docker or use a paid cloud GPU. Ships MCP and API. An app, not a skill.",
       "zh": "开源 AI 切片生成器：把长视频做成 9:16 短片，含高光检测、人脸跟踪、字幕与配音。可用 Docker 自托管（MIT），或付费云 GPU。附 MCP 服务器与 API。是应用，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5cdcfde14cabcb8c8820ae8925ea226bd4787d464265660f81186961399c00c3/mutonby/openshorts",
+        "custom": false
+      }
     },
     {
       "id": "0xsline-openchatcut",
@@ -8623,6 +9983,11 @@
       "link_note": {
         "en": "AGPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
         "zh": "AGPL-3.0 copyleft。与专有管线结合时需履行源码共享义务。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/aabb4a7b4a711afa30e17ffc5abe0d21f15de183b643c2b96010dc37a6e2838e/0xsline/OpenChatCut",
+        "custom": false
       }
     },
     {
@@ -8652,7 +10017,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source, local-first video editor where creators and AI agents edit the same real timeline. An app, not a skill.",
       "zh": "开源、本地优先的视频编辑器：创作者与 AI 代理在同一条真实时间线上剪辑。本行收录的是应用，不是 agent skill 包。本行类型是应用，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1294637523/8a4687b2-1f84-493a-abaf-7c952903681e",
+        "custom": true
+      }
     },
     {
       "id": "openmontageinc-openmontage",
@@ -8694,6 +10064,11 @@
       "link_note": {
         "en": "AGPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
         "zh": "AGPL-3.0 copyleft。与专有管线结合时需履行源码共享义务。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1195360525/645f0bc1-450d-4791-99b8-6102b4bb9f3d",
+        "custom": true
       }
     },
     {
@@ -8729,7 +10104,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source AI workspace for creators (formerly KrillinAI), powered by Codex: download, translate and dub video in 120+ languages, plus generate and edit video, images, and audio. A tool, not a skill.",
       "zh": "面向创作者的开源 AI 工作区（原 KrillinAI），由 Codex 驱动：视频下载、120 余种语言翻译与配音，以及视频、图像、音频生成与剪辑。是工具，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9807233ec50440e4d70fc0111f2771e4b7e101674fd273c322441ada8397ca8e/krillinai/OpenCreator",
+        "custom": false
+      }
     },
     {
       "id": "wyattblue-auto-editor",
@@ -8760,7 +10140,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Video-editing CLI with agent skills for effects, export, and transcription. A tool, not a skill.",
       "zh": "视频剪辑命令行工具，附带效果、导出与转写等 agent skills。仓内可带 skill 文档，但本行类型是 tool，不是 skill。本行类型是工具，不是 skill，供剪辑或动效流水线使用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/260117248/8e873ebb-fe50-48f2-8e62-e9ad9f85b3aa",
+        "custom": true
+      }
     },
     {
       "id": "guanyixuan-pyjianyingdraft",
@@ -8784,7 +10169,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Python tool that generates CapCut/Jianying drafts for automated edit and mix pipelines. A CapCut variant is developed in pyCapCut. A tool, not a skill.",
       "zh": "轻量 Python 工具：生成剪映/CapCut 草稿，用于自动化剪辑与混剪流水线。CapCut 变体在 pyCapCut 仓库开发。是工具，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5cb653917261c0373775662cb3ea79af959d4afd362e684589f3fdb0d0187029/GuanYixuan/pyJianYingDraft",
+        "custom": false
+      }
     },
     {
       "id": "fannovel16-comfyui-frame-interpolation",
@@ -8809,7 +10199,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "ComfyUI custom node set for video frame interpolation. This catalog row is a tool, not an agent skill.",
       "zh": "用于视频帧插值的 ComfyUI 自定义节点集，给生成视频流水线补帧。本行是工具，不是 agent skill。本行类型是工具，不是 skill，供剪辑或动效流水线使用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a4d5c1046d51b60789950284d82516c63e493b79b68dd926275cd3915a4ca15a/Fannovel16/ComfyUI-Frame-Interpolation",
+        "custom": false
+      }
     },
     {
       "id": "banodoco-steerable-motion",
@@ -8835,7 +10230,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "ComfyUI node that drives videos from batches of images. This catalog row is a tool, not an agent skill.",
       "zh": "用图像批次驱动视频的 ComfyUI 自定义节点，把静帧序列变成连续运动画面。本行是工具，不是 agent skill。本行类型是工具，不是 skill，供剪辑或动效流水线使用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c268e2d200b566dda101e2c5204cb2dde085fdfc32fb165af4648e360d816533/banodoco/Steerable-Motion",
+        "custom": false
+      }
     },
     {
       "id": "shmuelronen-comfyui-latentsyncwrapper",
@@ -8864,6 +10264,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/745fd93fd443d508d1d86b7e6a76ec1350e22afbee95540897148ec0e1c7cdde/ShmuelRonen/ComfyUI-LatentSyncWrapper",
+        "custom": false
       }
     },
     {
@@ -8904,7 +10309,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "AI video editor for coding agents: Claude Code, Codex, or Cursor edits footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Also built into the Orkas desktop app. A tool, not a skill.",
       "zh": "给 coding agent 用的 AI 视频编辑器：Claude Code、Codex 或 Cursor 剪素材、做动态图形、加旁白与字幕，并渲染经检查的 MP4。也内置于 Orkas 桌面应用。是工具，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1285161033/aace37d7-4953-45d5-9357-8c93585c9dc3",
+        "custom": true
+      }
     },
     {
       "id": "cth9191-motion-design",
@@ -8933,6 +10343,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d03a94ed90800113000651fa01fc4c65e4c992ce0f5a5367da7073fe03d43eaf/cth9191/motion-design",
+        "custom": false
       }
     },
     {
@@ -8965,6 +10380,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/425026ced023a6583a05d77725edd0237bd2b1ffc1342d05dac9c790ae5d83cf/wilwaldon/Claude-Code-Video-Toolkit",
+        "custom": false
       }
     },
     {
@@ -8998,7 +10418,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source HTML-to-video framework for coding agents such as Claude Code and Codex: write one HTML page and get an MP4. A tool, not a skill.",
       "zh": "开源 HTML 转视频框架，面向 Claude Code、Codex 等 coding agent：写一个 HTML 页面得到 MP4。是工具，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/68626285f674a7cabbe8f3cb8979623d4bdded8ba34af6e885f6fa11442d3ad3/vawe-hq/vawe",
+        "custom": false
+      }
     },
     {
       "id": "ultrafast",
@@ -9026,7 +10451,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Open-source GPU renderer: agents write shaders, 3D, motion type, and camera optics, then render on the GPU. A tool, not a skill.",
       "zh": "开源 GPU 渲染器：由代理编写着色器、三维、动态字体与镜头光学，再在 GPU 上渲染成片。本行是工具，不是 skill。本行类型是工具，不是 skill，供剪辑或动效流水线使用。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/1466833909/ba14a327-5ec9-4d5c-8099-c99da05ce696",
+        "custom": true
+      }
     },
     {
       "id": "mome-flow",
@@ -9063,7 +10493,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "AI agent workflow for Adobe After Effects: Claude Code / Codex drive AE through a local bridge to build rigs, keyframes and expressions, then verify on rendered frames. A tool, not a skill.",
       "zh": "Adobe After Effects 的 AI 代理流程：Claude Code / Codex 经本地桥接驱动 AE，搭建绑定、关键帧与表达式，再在渲染帧上核对。是工具，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/585445a3db829de39540744148d1a67733466f914ea824fcab1bc8ca01201434/itswenxin/mome-flow",
+        "custom": false
+      }
     },
     {
       "id": "animejs",
@@ -9087,7 +10522,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Anime.js is a JavaScript animation engine for the web. This catalog row is a library, not an agent skill.",
       "zh": "Anime.js 是面向网页的 JavaScript 动画引擎，供页面与图形动效用。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/53809090/dbff3ffc-8459-43db-8a05-b6fdca5c9ed9",
+        "custom": true
+      }
     },
     {
       "id": "manim",
@@ -9111,7 +10551,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Manim Community is a community-maintained Python framework for creating mathematical animations. A library, not an agent skill.",
       "zh": "Manim Community 是社区维护的 Python 框架，用于制作数学动画。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/11ada139f4380bc574058b8dd714fb69ac59dcd8222bc9d0eb2cc709d2a73f3a/ManimCommunity/manim",
+        "custom": false
+      }
     },
     {
       "id": "motion-js",
@@ -9136,7 +10581,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion is an animation library for React and JavaScript. This catalog row is a library, not an agent skill.",
       "zh": "Motion 是面向 React 与 JavaScript 的动画库，用于界面与网页动效。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/157846876/2a38d0a3-269e-45b1-bd76-d95cdc971579",
+        "custom": true
+      }
     },
     {
       "id": "react-three-fiber",
@@ -9161,7 +10611,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "React Three Fiber is a React renderer for Three.js. This catalog row is a library, not an agent skill.",
       "zh": "React Three Fiber 是 Three.js 的 React 渲染器，用于在 React 里搭三维场景。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a9b807c46cce4901b16ca117bd05ad1da3a710b43b5fbe5123c3b3ff4e7b4900/pmndrs/react-three-fiber",
+        "custom": false
+      }
     },
     {
       "id": "airbnb-lottie-web",
@@ -9186,7 +10641,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Web runtime that renders After Effects / Lottie animations natively on Web, Android, iOS, and React Native. A library, not an agent skill.",
       "zh": "在 Web、Android、iOS 与 React Native 上原生渲染 After Effects / Lottie 动画的运行时。是库，不是 agent skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/667f76494add128d27a405ab368f0dc6167d321161dad8e059eee9e782f6240b/airbnb/lottie-web",
+        "custom": false
+      }
     },
     {
       "id": "greensock-gsap",
@@ -9215,6 +10675,11 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/5905330/66842710-8c21-41ec-b6f7-c83e57830821",
+        "custom": true
       }
     },
     {
@@ -9240,7 +10705,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Motion Canvas is a programmatic animation library for visualizing ideas with code. A library, not an agent skill.",
       "zh": "Motion Canvas 是用代码可视化想法的程序化动画库（programmatic animation）。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/520955562/cc460c06-142c-4559-bd70-5ed5a5a797e3",
+        "custom": true
+      }
     },
     {
       "id": "ffmpegwasm-ffmpeg-wasm",
@@ -9266,7 +10736,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "FFmpeg compiled to WebAssembly for in-browser video processing. This is a wrapper library, not the ffmpeg.org upstream tree and not a skill.",
       "zh": "编译到 WebAssembly 的 FFmpeg，用于浏览器内视频处理。本行是封装库，不是 ffmpeg.org 上游树，也不是 skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://repository-images.githubusercontent.com/215530281/cf386900-ec79-11ea-8c4b-d0d48e264fe7",
+        "custom": true
+      }
     },
     {
       "id": "zulko-moviepy",
@@ -9295,6 +10770,11 @@
       "link_note": {
         "en": "An API or paid account may be required depending on the pipeline. Do not treat this library as a skill.",
         "zh": "部分流程可能需要 API 或付费账号。这是库，不是 skill。"
+      },
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/e3acc0f6fdda3f2c0b772e1a2ba3bc2b32dc4870952f1e64bedcd2e7cc674601/Zulko/moviepy",
+        "custom": false
       }
     },
     {
@@ -9320,7 +10800,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Python bindings for FFmpeg with support for complex filters. A library, not an agent skill.",
       "zh": "ffmpeg-python 为 FFmpeg complex filters 提供 Python bindings。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/53b5358b352976c2e320dcb1254a786da1695e0b898798df1e91cc14c324a094/kkroening/ffmpeg-python",
+        "custom": false
+      }
     },
     {
       "id": "jiaaro-pydub",
@@ -9345,7 +10830,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "High-level Python library for audio manipulation, often used in video post-production. A library, not an agent skill.",
       "zh": "pydub 是高层 Python 音频处理库（high-level audio），常用于视频后期。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4f5c59cb89f6b04f8940d2b8a5b47e8d464b36251a3aaec38168aa9ca83fb149/jiaaro/pydub",
+        "custom": false
+      }
     },
     {
       "id": "rive-app-rive-react",
@@ -9370,7 +10860,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "React runtime for Rive, an agent-native 2D and 3D engine for games, apps, and interactive UI. A library, not a skill.",
       "zh": "Rive 的 React 运行时。Rive 是面向游戏、应用与交互界面的 agent-native 二维/三维引擎。本行是库，不是 skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/632170f25408d6a0b266d46608b8de37253f06f9817c78bb5254256b0b99bac6/rive-app/rive-react",
+        "custom": false
+      }
     },
     {
       "id": "rive-wasm",
@@ -9395,7 +10890,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Web runtime (JS/WASM) for Rive, an agent-native 2D and 3D engine for games, apps, and interactive UI. A library, not a skill.",
       "zh": "Rive 的 Web 运行时（JS/WASM）。Rive 是面向游戏、应用与交互界面的 agent-native 二维/三维引擎。本行是库，不是 skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6300802c1bdf72cf388c3e32cc11532e8efde29d5da606499ea417393dbd9e7f/rive-app/rive-wasm",
+        "custom": false
+      }
     },
     {
       "id": "dotlottie-web",
@@ -9420,7 +10920,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Lottie and dotLottie web player powered by Rust and WASM, with React, Vue, Svelte, Solid, and Web Components. A library, not a skill.",
       "zh": "用 Rust 与 WASM 驱动的 Lottie / dotLottie 网页播放器，提供 React、Vue、Svelte、Solid 与 Web Components。是库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7706ed29440f3acef309f648d22f73ab4b9dd1523c2f505d39e497815b49ab2a/LottieFiles/dotlottie-web",
+        "custom": false
+      }
     },
     {
       "id": "imageio-imageio-ffmpeg",
@@ -9445,7 +10950,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Python FFmpeg binary wrapper used in imageio pipelines. A library, not an agent skill.",
       "zh": "给 Python imageio 流水线调用的 FFmpeg 二进制封装。本行是库，不是 agent skill。本行类型是动画或视频相关库，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/da0c3c86efd559b1231164dc91bce699e6613c576e191a887a8b37a9e2253773/imageio/imageio-ffmpeg",
+        "custom": false
+      }
     },
     {
       "id": "openai-whisper",
@@ -9471,7 +10981,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "OpenAI Whisper speech-recognition model, widely used for video captions and subtitles. A model, not an agent skill.",
       "zh": "OpenAI Whisper 语音识别模型，常用于视频字幕与后期转写。本行是模型，不是 agent skill。本行类型是模型，用于字幕或后期，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/34b8baeafbcf0581005d1256ae671389141c17d4b1071acae8111140170847f8/openai/whisper",
+        "custom": false
+      }
     },
     {
       "id": "systran-faster-whisper",
@@ -9496,7 +11011,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "Faster Whisper transcription via CTranslate2, used in caption pipelines. A model, not an agent skill.",
       "zh": "基于 CTranslate2 的 Faster Whisper 转写，用于字幕流水线。本行是模型，不是 agent skill。本行类型是模型，用于字幕或后期，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7956eb7ef344a005740f663f7e41fa0816992a5cce388a5951931da6cf0b1178/SYSTRAN/faster-whisper",
+        "custom": false
+      }
     },
     {
       "id": "m-bain-whisperx",
@@ -9521,7 +11041,12 @@
       "source": "pr-ready-2026-12-07",
       "en": "WhisperX automatic speech recognition with word-level timestamps and diarization, for subtitles. A model, not an agent skill.",
       "zh": "WhisperX 自动语音识别，带词级时间戳与说话人分离，用于字幕。本行是模型，不是 agent skill。本行类型是模型，用于字幕或后期，不是 skill。",
-      "notes": ""
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7223acf824cdb313b484cf87937f39ae4b2abc46c819cfe60e4302d07b8cc856/m-bain/whisperX",
+        "custom": false
+      }
     }
   ],
   "discovery": {

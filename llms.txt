@@ -39,4 +39,4 @@ CC0 applies to this catalog's text, tables, docs and tools. It does not relicens
 
 ## Interpretation limits
 
-GitHub stars are a dated cumulative snapshot, not recent growth. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.
+GitHub stars are a dated cumulative snapshot, not recent growth. The Preview column hotlinks official GitHub social/OG cards; display is not a media reuse grant. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.

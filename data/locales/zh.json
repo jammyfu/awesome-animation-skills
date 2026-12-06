@@ -9,9 +9,9 @@
     "contribute_label": "参与贡献",
     "contents": "## 目录",
     "sort_note": "每张表内，公开 GitHub 条目按总星数排序（快照 {date}）。星数是有日期的累计值，不是近期增长或质量。私有或非 GitHub 来源没有可比较的公开指标。",
-    "mobile": "手机上可横向滑动表格，对比项目、许可和类型。",
+    "mobile": "手机上可横向滑动表格，对比封面、项目、许可和类型。",
     "rules_h": "## 收录规则",
-    "cols": "| 项目 | 许可证 | 是什么 |",
+    "cols": "| 封面 | 项目 | 许可证 | 是什么 |",
     "status_unknown": "存疑 / unknown",
     "status_restrictive": "限制性许可",
     "status_api_only": "可能需 API / 账号",
@@ -20,7 +20,11 @@
     "status_clear": "已核 SPDX",
     "no_skill": "无 SKILL.md（不是 skill 包）",
     "skill_paths": "Skill 路径",
-    "source_link": "只链源页（此处不复制预览）",
+    "source_link": "源页",
+    "preview_credit_github_og": "GitHub 官方 social 预览（热链，未复制进本仓）",
+    "preview_credit_github_custom": "GitHub 官方 social 预览图（热链，未复制进本仓）",
+    "preview_private": "**来源仓私有，无公开预览**",
+    "preview_missing": "无公开官方预览",
     "stars": "GitHub ★ {n}",
     "unknown_heat": "无比较用的公开星数",
     "faq_heading": "## 常见问题",
@@ -39,7 +43,7 @@
     "missing": "此处不复制预览 · 打开项目",
     "list_scope": "",
     "back": "返回总览",
-    "warn_line": "禁止把未授权商业成片、原片或对照 MP4 放进本仓。只链源页。`license_status=unknown` 必须保持 **存疑 / unknown**，verify 不得把它当成已核清 SPDX。",
+    "warn_line": "禁止把未授权商业成片、原片或对照 MP4 放进本仓。封面列热链各公开 GitHub 仓的官方 social/OG 卡，展示不等于再分发许可。`license_status=unknown` 必须保持 **存疑 / unknown**，verify 不得把它当成已核清 SPDX。",
     "catalog_title": "# 目录：Awesome Animation Skills"
   },
   "rules": [
@@ -48,6 +52,7 @@
     "许可 unknown 必须保持存疑 / unknown。verify.py 不得把它当成 clear。",
     "除点名的 CoderSkills 子集行（标明私有、不是公开安装源）外，不收私有仓。punchbox-video-studio 不进表。",
     "不 vendor Three.js、FFmpeg、Remotion 或其他上游整树。不粘贴第三方 SKILL.md 正文。",
+    "封面列热链 GitHub 官方 social/OG 卡。表内图片不是媒体再分发许可。私有行无公开预览。禁止把商业演示成片拷进本仓。",
     "许可与存在性于 {date} 用 GitHub API 复核。条款会变，以源页为准。"
   ],
   "faq": [
@@ -66,6 +71,10 @@
     [
       "CoderSkills 是私有仓为什么还出现？",
       "清单要求点名视频/动效子集。该行列出路径并标明源仓私有，不是公开克隆入口。punchbox-video-studio 不收录。"
+    ],
+    [
+      "表里的封面图等于可以转载该项目的媒体吗？",
+      "不等于。公开行热链的是该仓官方 GitHub social/OG 卡，只署名、不是再分发许可。禁止拷贝商业演示 MP4，包括 guiji-renoise-remake。CoderSkills 为私有，该格标明无公开预览。"
     ]
   ],
   "tables": {

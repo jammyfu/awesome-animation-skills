@@ -9,9 +9,9 @@
     "contribute_label": "貢献する",
     "contents": "## 目次",
     "sort_note": "各表内の公開 GitHub 行はスター総数で並べます（スナップショット {date}）。スターは日付付きの累計であり、直近成長や品質ではありません。プライベートまたは非 GitHub 源には比較可能な公開指標がありません。",
-    "mobile": "スマートフォンでは表を横にスワイプして、プロジェクト、ライセンス、種類を比較できます。",
+    "mobile": "スマートフォンでは表を横にスワイプして、プレビュー、プロジェクト、ライセンス、種類を比較できます。",
     "rules_h": "## 収録ルール",
-    "cols": "| プロジェクト | ライセンス | 何か |",
+    "cols": "| プレビュー | プロジェクト | ライセンス | 何か |",
     "status_unknown": "ライセンス不明 / unknown / 存疑",
     "status_restrictive": "制限的",
     "status_api_only": "API／アカウントが必要な場合あり",
@@ -20,7 +20,11 @@
     "status_clear": "SPDX 確認済",
     "no_skill": "SKILL.md なし（スキルパッケージではない）",
     "skill_paths": "スキルパス",
-    "source_link": "ソースページへ（プレビューは複製しない）",
+    "source_link": "ソースページ",
+    "preview_credit_github_og": "GitHub 公式ソーシャルプレビュー（ホットリンク。ここへ複製しない）",
+    "preview_credit_github_custom": "GitHub 公式ソーシャルプレビュー画像（ホットリンク。ここへ複製しない）",
+    "preview_private": "**ソースはプライベート。公開プレビューなし**",
+    "preview_missing": "公開の公式プレビューなし",
     "stars": "GitHub ★ {n}",
     "unknown_heat": "比較可能な公開スター指標なし",
     "faq_heading": "## 質問",
@@ -39,7 +43,7 @@
     "missing": "プレビューは複製しない · プロジェクトを開く",
     "list_scope": "",
     "back": "概要に戻る",
-    "warn_line": "未許可の商用フッテージ、元広告、比較 MP4 をこのリポジトリに入れないでください。ソースへリンクします。`license_status=unknown` は **不明 / 存疑** のままにし、clear な SPDX としては扱いません。",
+    "warn_line": "未許可の商用フッテージ、元広告、比較 MP4 をこのリポジトリに入れないでください。プレビュー列は公開 GitHub リポジトリの公式ソーシャル／OG カードをホットリンクします。表示は再配布許諾ではありません。`license_status=unknown` は **不明 / 存疑** のままにし、clear な SPDX としては扱いません。",
     "catalog_title": "# カタログ: Awesome Animation Skills"
   },
   "rules": [
@@ -48,6 +52,7 @@
     "不明ライセンスは unknown／存疑のまま。verify.py は clear として扱ってはならない。",
     "名前付き CoderSkills 部分集合行（プライベート表示、公開インストール先ではない）以外のプライベートリポジトリは収録しない。punchbox-video-studio は入れない。",
     "Three.js、FFmpeg、Remotion などの上流ツリーをベンダーしない。第三者の SKILL.md 本文を貼らない。",
+    "プレビュー列は GitHub 公式ソーシャル／OG カードをホットリンクする。表の画像はメディア再配布許諾ではない。プライベート行に公開プレビューはない。商用デモ映像をこのリポジトリに入れない。",
     "ライセンスと存在は {date} に GitHub API で再確認。条項は変わり得るのでリンク先に従う。"
   ],
   "faq": [
@@ -66,6 +71,10 @@
     [
       "CoderSkills がプライベートなのに載っている理由は？",
       "インベントリが動画／モーション部分集合の名前を求めたためです。パスを列挙しプライベートと明示します。公開クローン先ではありません。punchbox-video-studio は除外です。"
+    ],
+    [
+      "表のプレビューはそのプロジェクトのメディア再利用を許しますか？",
+      "いいえ。公開行は公式の GitHub ソーシャル／OG カードをホットリンクするだけです。出典明示であり再配布ライセンスではありません。商用デモ MP4（guiji-renoise-remake を含む）をコピーしないでください。CoderSkills はプライベートなので、公開プレビューなしと表示します。"
     ]
   ],
   "tables": {
@@ -482,5 +491,5 @@
     "BSD-2-Clause": "商用・改変できる。必要な表示を残す。",
     "Unlicense": "パブリックドメイン奉献（Unlicense）"
   },
-  "source_sha256": "4568dd19038721f5b12ea55a8aa888081ec1e20e4d71af9968d71003e672e497"
+  "source_sha256": "d7d3c35f3965e04b40b3922ad5500f1d5df665dd2b0a5b08ffd6099dec3564a5"
 }

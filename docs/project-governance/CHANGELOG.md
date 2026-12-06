@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## 2026-12-07 (preview column)
+
+- Added a Preview / 封面 first column to every include table. Public rows hotlink the official GitHub social/OG card; CoderSkills uses a labeled private empty cell. Third-party preview files are not stored in this repo. Display is not a redistribution grant.
+
 ## 2026-12-07
 
 - Catalog expansion from the parent-merged pr-ready list (Beijing verification date 2026-12-07): original 18 include rows kept unchanged; 287 new public rows added; 1 candidate dropped (GitHub 404).

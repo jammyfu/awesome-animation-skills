@@ -46,6 +46,8 @@ REQUIRED = [
     "repo_visibility",
 ]
 CLEAR_LOOKING = re.compile(r"^(MIT|Apache-2\.0|BSD-3-Clause|CC-BY-4\.0|GPL-3\.0|CC0-1\.0)$")
+PREVIEW_HOSTS = {"opengraph.githubassets.com", "repository-images.githubusercontent.com"}
+PREVIEW_KINDS = {"github-og", "private-none"}
 
 
 def check_entries(data: dict, errors: list[str]) -> None:
@@ -116,6 +118,37 @@ def check_entries(data: dict, errors: list[str]) -> None:
             errors.append("remotion must stay license_status=restrictive")
         if eid == "mcp-for-blender" and not e.get("copyleft"):
             errors.append("mcp-for-blender must be labeled copyleft")
+        preview = e.get("preview")
+        if not isinstance(preview, dict):
+            errors.append(f"{eid}: missing preview object")
+        else:
+            kind = preview.get("kind")
+            url = preview.get("url")
+            if kind not in PREVIEW_KINDS:
+                errors.append(f"{eid}: bad preview.kind {kind}")
+            if e.get("repo_visibility") == "private" or eid == "coderskills-video-bundle":
+                if kind != "private-none":
+                    errors.append(f"{eid}: private row must use preview.kind=private-none")
+                if url:
+                    errors.append(f"{eid}: private row must not hotlink a preview URL")
+            else:
+                if kind != "github-og":
+                    errors.append(f"{eid}: public row must use GitHub social/OG preview")
+                if not str(url or "").startswith("https://"):
+                    errors.append(f"{eid}: public preview.url must be https")
+                else:
+                    host = str(url).split("/")[2]
+                    if host not in PREVIEW_HOSTS:
+                        errors.append(f"{eid}: preview host {host} is not an official GitHub social/OG host")
+                if any(s in str(url or "").lower() for s in (".mp4", ".mov", ".mkv", ".webm")):
+                    errors.append(f"{eid}: preview must not be a video file")
+            if eid == "guiji-renoise-remake":
+                u = str(url or "")
+                if "raw.githubusercontent.com" in u or "/blob/" in u:
+                    errors.append("guiji-renoise-remake preview must not vendor demo assets from that repo")
+                host = u.split("/")[2] if u.startswith("https://") else ""
+                if host not in PREVIEW_HOSTS:
+                    errors.append("guiji-renoise-remake must use the official GitHub social/OG card only")
 
 
 def check_excluded(errors: list[str]) -> None:
@@ -150,6 +183,12 @@ def check_readmes(data: dict, errors: list[str]) -> None:
         errors.append("English README must label GPL copyleft")
     if "private source" not in en.lower() and "currently private" not in en.lower():
         errors.append("English README must label the private CoderSkills source")
+    if "| Preview |" not in en or "| 封面 |" not in zh:
+        errors.append("READMEs must keep Preview / 封面 as the first table column")
+    if "opengraph.githubassets.com" not in en and "repository-images.githubusercontent.com" not in en:
+        errors.append("English README must hotlink official GitHub social/OG previews")
+    if "](https://github.com/jammyfu/CoderSkills)" in en and "private source, no public preview" not in en.lower():
+        errors.append("CoderSkills row must keep a labeled no-public-preview cell")
     for name, text in (("README.md", en), ("README.zh-CN.md", zh)):
         if "punchbox-video-studio" in text and "](https://github.com/jammyfu/punchbox-video-studio)" in text:
             errors.append(f"{name}: must not link private punchbox-video-studio as a catalog row")

@@ -11,5 +11,6 @@ Required:
 - `repo_visibility`: public | private
 - `en`, `zh`
 - `stars_observed`, `stars_observed_at`
+- `preview`: `{kind, url, custom}`. Public GitHub rows use `kind=github-og` and hotlink the official social/OG card. Private rows use `kind=private-none` and `url=null`.
 
-`license_status=unknown` must render as unknown / 存疑. `verify.py` fails if it is treated as a clear SPDX grant.
+`license_status=unknown` must render as unknown / 存疑. `verify.py` fails if it is treated as a clear SPDX grant. A GitHub social/OG hotlink is allowed on unknown-license public repos; do not vendor their demo assets.

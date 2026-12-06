@@ -80,6 +80,9 @@ def main() -> int:
             continue
         targets.add(e["url"])
         targets.add(e["license_source"])
+        preview_url = (e.get("preview") or {}).get("url")
+        if preview_url:
+            targets.add(preview_url)
     excluded_urls = set()
     for item in load_excluded()["entries"]:
         if item["id"] in {"punchbox-video-studio"}:

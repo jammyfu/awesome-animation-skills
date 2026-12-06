@@ -86,6 +86,31 @@ def license_cell(entry: dict, lang: str) -> str:
     return f"{prefix}{summary}<br><sub>([{label}]({entry['license_source']}))</sub>"
 
 
+def preview_cell(entry: dict, lang: str) -> str:
+    loc = locale(lang)
+    preview = entry.get("preview") or {}
+    kind = preview.get("kind")
+    if kind == "private-none" or entry.get("repo_visibility") == "private":
+        return loc["ui"]["preview_private"]
+    url = preview.get("url") or ""
+    if not url:
+        return loc["ui"]["preview_missing"]
+    name = (
+        entry["name"]
+        .replace("|", " ")
+        .replace('"', "")
+        .replace("<", "")
+        .replace(">", "")
+        .replace("\n", " ")
+    )
+    credit = loc["ui"]["preview_credit_github_custom" if preview.get("custom") else "preview_credit_github_og"]
+    return (
+        f'<a href="{entry["url"]}">'
+        f'<img src="{url}" width="160" alt="{name} preview"></a>'
+        f"<br><sub>{credit}</sub>"
+    )
+
+
 def project_cell(entry: dict, lang: str) -> str:
     loc = locale(lang)
     name = entry["name"].replace("|", "\\|")
@@ -138,12 +163,14 @@ def render_table(table_id: str, lang: str) -> list[str]:
     heading = loc["tables"][table_id]
     note = loc["table_notes"][table_id]
     rows = entries_for_table(table_id, data)
-    lines = ["", f"## {heading}", "", note, "", loc["ui"]["cols"], "| --- | --- | --- |"]
+    lines = ["", f"## {heading}", "", note, "", loc["ui"]["cols"], "| --- | --- | --- | --- |"]
     for entry in rows:
         desc = desc_cell(entry, lang).replace("|", "\\|")
-        lines.append(f"| {project_cell(entry, lang)} | {license_cell(entry, lang)} | {desc} |")
+        lines.append(
+            f"| {preview_cell(entry, lang)} | {project_cell(entry, lang)} | {license_cell(entry, lang)} | {desc} |"
+        )
     if not rows:
-        lines.append("| — | — | — |")
+        lines.append("| — | — | — | — |")
     return lines
 
 
@@ -278,7 +305,7 @@ def render_llms() -> str:
         "",
         "## Interpretation limits",
         "",
-        "GitHub stars are a dated cumulative snapshot, not recent growth. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.",
+        "GitHub stars are a dated cumulative snapshot, not recent growth. The Preview column hotlinks official GitHub social/OG cards; display is not a media reuse grant. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.",
         "",
     ]
     return "\n".join(lines)
@@ -289,9 +316,9 @@ def render_prompts() -> str:
     lines = [
         "# Image prompts / 配图说明",
         "",
-        "The hero in `docs/images/` is original catalog identity art for this list. Third-party project previews are not stored here; rows link to the source page only. Display is not a redistribution license.",
+        "The hero in `docs/images/` is original catalog identity art for this list. The catalog **Preview / 封面** column hotlinks each public GitHub repository's official social / Open Graph card (GitHub-generated default card or a maintainer-uploaded social preview). Those images are not copied into this repository. A table preview credits the source and is not a redistribution license. Private rows (CoderSkills) show a labeled empty cell instead of a leaked screenshot. Do not copy commercial demo MP4s or ads here, including from guiji-renoise-remake.",
         "",
-        "`docs/images/` 里的头图是本目录原创标识。不在仓内存第三方项目预览；条目只链源页。展示不等于再分发许可。",
+        "`docs/images/` 里的头图是本目录原创标识。主表 **封面 / Preview** 列热链各公开 GitHub 仓的官方 social / Open Graph 卡（GitHub 默认卡片或维护者上传的 social preview），不把第三方预览文件存进本仓。表内展示只注明出处，不等于再分发许可。私有行（CoderSkills）用标明「无公开预览」的空单元格，不泄露私有截图。禁止把商业演示 MP4/广告拷进本仓，包括 guiji-renoise-remake。",
         "",
         f"- Tool / 工具: {p['tool']}",
         *([f"- Model / 模型: {p['model']}"] if p.get("model") else []),

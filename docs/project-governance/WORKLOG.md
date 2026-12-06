@@ -1,5 +1,10 @@
 # WORKLOG.md
 
+## 2026-12-07 — Preview / 封面 column
+
+- Added `preview` on every include row. Public GitHub repos hotlink `openGraphImageUrl` (official social/OG card). CoderSkills is `private-none` (no leaked screenshot). guiji-renoise-remake uses the GitHub default OG card only, not demo MP4s.
+- Preview is the first table column in all five languages, generated from `data/entries.json` via `tools/render_readme.py`. Updated MEDIA_RIGHTS.md and image-prompts.md. Did not merge. Did not open a second PR.
+
 ## 2026-12-07 — PLAN-002 catalog expansion
 
 - Imported the 2026-12-07 pr-ready candidate list (288 includes) into `data/entries.json` without rewriting the original 18 rows (including unslop / impeccable / taste-skill / hallmark as design-adjacent).

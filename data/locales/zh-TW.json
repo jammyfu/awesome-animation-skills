@@ -9,9 +9,9 @@
     "contribute_label": "參與貢獻",
     "contents": "## 目錄",
     "sort_note": "每張表內，公開 GitHub 條目依總星數排序（快照 {date}）。星數是有日期的累計值，不是近期成長或品質。私有或非 GitHub 來源沒有可比較的公開指標。",
-    "mobile": "手機上可橫向滑動表格，比較專案、授權與類型。",
+    "mobile": "手機上可橫向滑動表格，比較封面、專案、授權與類型。",
     "rules_h": "## 收錄規則",
-    "cols": "| 專案 | 授權 | 是什麼 |",
+    "cols": "| 封面 | 專案 | 授權 | 是什麼 |",
     "status_unknown": "存疑 / unknown",
     "status_restrictive": "限制性授權",
     "status_api_only": "可能需 API／帳號",
@@ -20,7 +20,11 @@
     "status_clear": "已核 SPDX",
     "no_skill": "無 SKILL.md（不是 skill 套件）",
     "skill_paths": "Skill 路徑",
-    "source_link": "只連來源頁（此處不複製預覽）",
+    "source_link": "來源頁",
+    "preview_credit_github_og": "GitHub 官方 social 預覽（熱連結，未複製進本倉）",
+    "preview_credit_github_custom": "GitHub 官方 social 預覽圖（熱連結，未複製進本倉）",
+    "preview_private": "**來源倉私有，無公開預覽**",
+    "preview_missing": "無公開官方預覽",
     "stars": "GitHub ★ {n}",
     "unknown_heat": "無比較用的公開星數",
     "faq_heading": "## 常見問題",
@@ -39,7 +43,7 @@
     "missing": "此處不複製預覽 · 開啟專案",
     "list_scope": "",
     "back": "返回總覽",
-    "warn_line": "禁止把未授權商業成片、原片或對照 MP4 放進本倉。只連來源頁。`license_status=unknown` 必須保持 **存疑 / unknown**，verify 不得把它當成已核清 SPDX。",
+    "warn_line": "禁止把未授權商業成片、原片或對照 MP4 放進本倉。封面欄熱連結各公開 GitHub 倉的官方 social/OG 卡，展示不等於再散布權。`license_status=unknown` 必須保持 **存疑 / unknown**，verify 不得把它當成已核清 SPDX。",
     "catalog_title": "# 目錄：Awesome Animation Skills"
   },
   "rules": [
@@ -48,6 +52,7 @@
     "授權 unknown 必須保持存疑／unknown。verify.py 不得把它當成 clear。",
     "除點名的 CoderSkills 子集列（標明私有、不是公開安裝來源）外，不收私有倉。punchbox-video-studio 不進表。",
     "不 vendor Three.js、FFmpeg、Remotion 或其他上游整樹。不貼上第三方 SKILL.md 正文。",
+    "封面欄熱連結 GitHub 官方 social/OG 卡。表內圖片不是媒體再散布授權。私有列無公開預覽。禁止把商業演示成片拷進本倉。",
     "授權與存在性於 {date} 用 GitHub API 覆核。條款會變，以來源頁為準。"
   ],
   "faq": [
@@ -66,6 +71,10 @@
     [
       "CoderSkills 是私有倉為什麼還出現？",
       "清單要求點名影片／動效子集。該列列出路徑並標明來源倉私有，不是公開克隆入口。punchbox-video-studio 不收錄。"
+    ],
+    [
+      "表裡的封面圖等於可以轉載該專案的媒體嗎？",
+      "不等於。公開列熱連結的是該倉官方 GitHub social/OG 卡，只註明出處，不是再散布授權。禁止拷貝商業演示 MP4，包括 guiji-renoise-remake。CoderSkills 為私有，該格標明無公開預覽。"
     ]
   ],
   "tables": {
@@ -482,5 +491,5 @@
     "BSD-2-Clause": "可商用、可修改；保留必要著作權與授權聲明",
     "Unlicense": "公共領域奉獻（Unlicense）"
   },
-  "source_sha256": "4568dd19038721f5b12ea55a8aa888081ec1e20e4d71af9968d71003e672e497"
+  "source_sha256": "d7d3c35f3965e04b40b3922ad5500f1d5df665dd2b0a5b08ffd6099dec3564a5"
 }

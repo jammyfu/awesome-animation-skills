@@ -9,9 +9,9 @@
     "contribute_label": "Contribute",
     "contents": "## Contents",
     "sort_note": "Within each table, public GitHub rows sort by total stars (snapshot {date}). Stars are a dated cumulative count, not recent growth or quality. Private or non-GitHub sources have no comparable public metric.",
-    "mobile": "On phones, swipe tables sideways to compare project, license and type.",
+    "mobile": "On phones, swipe tables sideways to compare preview, project, license and type.",
     "rules_h": "## Inclusion rules",
-    "cols": "| Project | License | What it is |",
+    "cols": "| Preview | Project | License | What it is |",
     "status_unknown": "unknown / 存疑",
     "status_restrictive": "restrictive",
     "status_api_only": "API / account may be required",
@@ -20,7 +20,11 @@
     "status_clear": "verified SPDX",
     "no_skill": "No SKILL.md (not a skill package)",
     "skill_paths": "Skill paths",
-    "source_link": "Source page (no preview copied here)",
+    "source_link": "Source page",
+    "preview_credit_github_og": "Official GitHub social preview (hotlink; not copied here)",
+    "preview_credit_github_custom": "Official GitHub social preview image (hotlink; not copied here)",
+    "preview_private": "**private source, no public preview**",
+    "preview_missing": "No public official preview",
     "stars": "GitHub ★ {n}",
     "unknown_heat": "No comparable public star metric",
     "faq_heading": "## Questions",
@@ -39,7 +43,7 @@
     "missing": "No preview copied here · open project",
     "list_scope": "",
     "back": "Back to the overview",
-    "warn_line": "Do not copy unauthorized commercial footage, original ads, or comparison MP4s into this repository. Link the source. `license_status=unknown` stays **unknown / 存疑** and is never treated as a clear SPDX grant.",
+    "warn_line": "Do not copy unauthorized commercial footage, original ads, or comparison MP4s into this repository. The Preview column hotlinks each public GitHub repo's official social/OG card; display is not a redistribution grant. `license_status=unknown` stays **unknown / 存疑** and is never treated as a clear SPDX grant.",
     "catalog_title": "# Catalog: Awesome Animation Skills"
   },
   "rules": [
@@ -48,6 +52,7 @@
     "Unknown licenses stay labeled unknown / 存疑. verify.py must not treat them as clear.",
     "No private-repo entries except the named CoderSkills subset row, which is labeled private and is not a public install target. punchbox-video-studio stays out.",
     "No vendoring of Three.js, FFmpeg, Remotion or other upstream trees. No third-party SKILL.md bodies pasted here.",
+    "The Preview column hotlinks official GitHub social/OG cards. A table image is not a media reuse grant. Private rows have no public preview. Do not copy commercial demo footage into this repo.",
     "Licenses and existence were re-checked on {date} via the GitHub API. Terms can change; follow the linked source."
   ],
   "faq": [
@@ -66,6 +71,10 @@
     [
       "Why is CoderSkills listed if the repo is private?",
       "The inventory asked for a named video/motion subset. The row lists skill paths and marks the source private. It is not a public clone target. punchbox-video-studio is excluded."
+    ],
+    [
+      "Does a Preview image let me reuse that project's media?",
+      "No. Public rows hotlink the project's official GitHub social/OG card. That is a credit, not a redistribution license. Do not copy commercial demo MP4s, including from guiji-renoise-remake. CoderSkills is private, so that cell is labeled with no public preview."
     ]
   ],
   "tables": {

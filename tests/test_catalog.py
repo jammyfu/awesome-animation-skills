@@ -75,6 +75,29 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(ids, {"unslop", "impeccable", "taste-skill", "hallmark"})
         self.assertFalse(any(e["table"] == "skill" and "adjacent" in e.get("categories", []) for e in self.data["entries"]))
 
+    def test_preview_column_hotlinks_official_github_cards(self):
+        en = render_readme.render("en")
+        zh = render_readme.render("zh")
+        self.assertIn("| Preview | Project | License | What it is |", en)
+        self.assertIn("| 封面 | 项目 | 许可证 | 是什么 |", zh)
+        self.assertIn("private source, no public preview", en.lower())
+        hosts = ("opengraph.githubassets.com", "repository-images.githubusercontent.com")
+        self.assertTrue(any(h in en for h in hosts))
+        for e in self.data["entries"]:
+            preview = e.get("preview") or {}
+            if e["id"] == "coderskills-video-bundle":
+                self.assertEqual(preview.get("kind"), "private-none")
+                self.assertIsNone(preview.get("url"))
+            else:
+                self.assertEqual(preview.get("kind"), "github-og")
+                url = preview.get("url") or ""
+                self.assertTrue(url.startswith("https://"))
+                self.assertTrue(any(h in url for h in hosts))
+        guiji = next(e for e in self.data["entries"] if e["id"] == "guiji-renoise-remake")
+        self.assertIn("opengraph.githubassets.com", guiji["preview"]["url"])
+        self.assertNotIn("raw.githubusercontent.com", guiji["preview"]["url"])
+        self.assertNotIn("raw.githubusercontent.com/10291124jcjc-dotcom/guiji-renoise-remake", en)
+
     def test_unknown_license_stays_unknown(self):
         guiji = next(e for e in self.data["entries"] if e["id"] == "guiji-renoise-remake")
         self.assertEqual(guiji["license_status"], "unknown")
