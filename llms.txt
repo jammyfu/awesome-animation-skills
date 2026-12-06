@@ -1,0 +1,42 @@
+# Awesome Animation Skills
+
+> A curated directory of 18 animation and short-form-video agent skills and closely related tools, split into 6 type tables, in English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean. A library or app is not a skill.
+
+## Scope and use rights
+
+CC0 applies to this catalog's text, tables, docs and tools. It does not relicense third-party source, model weights or media. Unknown licenses stay unknown. Remotion uses a dual free/company license. mcp-for-blender is GPL-3.0 copyleft. Do not copy commercial demo footage into this repository.
+
+## Language entry points
+
+- [English overview](https://github.com/jammyfu/awesome-animation-skills/blob/main/README.md)
+- [English catalog](https://github.com/jammyfu/awesome-animation-skills/blob/main/docs/catalog.md)
+- [简体中文 overview](https://github.com/jammyfu/awesome-animation-skills/blob/main/README.zh-CN.md)
+- [简体中文 catalog](https://github.com/jammyfu/awesome-animation-skills/blob/main/docs/catalog.zh-CN.md)
+- [繁體中文 overview](https://github.com/jammyfu/awesome-animation-skills/blob/main/README.zh-TW.md)
+- [繁體中文 catalog](https://github.com/jammyfu/awesome-animation-skills/blob/main/docs/catalog.zh-TW.md)
+- [日本語 overview](https://github.com/jammyfu/awesome-animation-skills/blob/main/README.ja.md)
+- [日本語 catalog](https://github.com/jammyfu/awesome-animation-skills/blob/main/docs/catalog.ja.md)
+- [한국어 overview](https://github.com/jammyfu/awesome-animation-skills/blob/main/README.ko.md)
+- [한국어 catalog](https://github.com/jammyfu/awesome-animation-skills/blob/main/docs/catalog.ko.md)
+
+## Tables
+
+- Agent skills (animation / video): 6
+- MCP servers: 1
+- Apps and tools (some ship skills): 4
+- Libraries (not skills): 2
+- Models / post-production: 1
+- Design-adjacent skills (UI taste / anti-slop): 4
+
+## Data and provenance
+
+- [Source dataset](https://github.com/jammyfu/awesome-animation-skills/blob/main/data/entries.json)
+- [Excluded from main tables](https://github.com/jammyfu/awesome-animation-skills/blob/main/data/excluded.json)
+- [Localization files](https://github.com/jammyfu/awesome-animation-skills/tree/main/data/locales)
+- [Contributing](https://github.com/jammyfu/awesome-animation-skills/blob/main/CONTRIBUTING.md)
+- [List license](https://github.com/jammyfu/awesome-animation-skills/blob/main/LICENSE): CC0 for catalog text only
+- [Media rights](https://github.com/jammyfu/awesome-animation-skills/blob/main/MEDIA_RIGHTS.md)
+
+## Interpretation limits
+
+GitHub stars are a dated cumulative snapshot, not recent growth. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.

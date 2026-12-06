@@ -1,0 +1,126 @@
+{
+  "ui": {
+    "title": "# Awesome Animation Skills",
+    "intro": "アニメーションと短尺動画向けの **エージェントスキル** と、それに近いツールのキュレーション。種類ごとに表を分けます。ライブラリはスキルではありません。",
+    "blurb": "カタログ本文と本リポジトリ自身の文書／ツールは CC0 です。第三者のソース、重み、メディアはそれぞれのライセンスのままです。プレビューがある場合も出典明示のみで、再配布権は意味しません。",
+    "hero_alt": "Awesome Animation Skills のオリジナル幾何タイムライン識別",
+    "hero_caption": "本カタログのオリジナル識別（SVG）。第三者のフレーム、製品スクリーンショット、再配布クリップではありません。",
+    "browse": "表を見る",
+    "contribute_label": "貢献する",
+    "contents": "## 目次",
+    "sort_note": "各表内の公開 GitHub 行はスター総数で並べます（スナップショット {date}）。スターは日付付きの累計であり、直近成長や品質ではありません。プライベートまたは非 GitHub 源には比較可能な公開指標がありません。",
+    "mobile": "スマートフォンでは表を横にスワイプして、プロジェクト、ライセンス、種類を比較できます。",
+    "rules_h": "## 収録ルール",
+    "cols": "| プロジェクト | ライセンス | 何か |",
+    "status_unknown": "ライセンス不明 / unknown / 存疑",
+    "status_restrictive": "制限的",
+    "status_copyleft": "コピーレフト",
+    "status_private": "ソースはプライベート",
+    "status_clear": "SPDX 確認済",
+    "no_skill": "SKILL.md なし（スキルパッケージではない）",
+    "skill_paths": "スキルパス",
+    "source_link": "ソースページへ（プレビューは複製しない）",
+    "stars": "GitHub ★ {n}",
+    "unknown_heat": "比較可能な公開スター指標なし",
+    "faq_heading": "## 質問",
+    "credits_h": "## クレジット",
+    "credits": "公開コレクションの体裁は jammyfu の他リストに揃えています。説明は一次情報から書き直し、第三者の SKILL.md 本文は貼りません。",
+    "contrib": "`data/entries.json` を編集し、`python3 tools/render_readme.py` と `python3 tools/verify.py` を実行してください。[CONTRIBUTING.md](CONTRIBUTING.md) を参照。",
+    "license": "カタログ本文／構造と本リポジトリ自身の文書／ツール：[CC0-1.0](LICENSE)。この放棄はリンク先の第三者ソース、重み、メディアには及びません。メディア方針：[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。",
+    "excluded_h": "## 主表に入れないもの",
+    "install_note": "選んだ公開スキルパッケージを入れるには、汎用インストーラ [vercel-labs/skills](https://github.com/vercel-labs/skills)（`npx skills`）が使えます。インストーラでありアニメーションカタログではないため、表には入れません。",
+    "rights_h": "## ライセンスの層",
+    "img_from": "画像出典",
+    "via": "手がかり",
+    "expand": "残り {count} 行を表示",
+    "identity": "プロジェクト識別であり結果プレビューではない",
+    "source": "ソースページを開く",
+    "missing": "プレビューは複製しない · プロジェクトを開く",
+    "list_scope": "",
+    "back": "概要に戻る",
+    "warn_line": "未許可の商用フッテージ、元広告、比較 MP4 をこのリポジトリに入れないでください。ソースへリンクします。`license_status=unknown` は **不明 / 存疑** のままにし、clear な SPDX としては扱いません。",
+    "catalog_title": "# カタログ: Awesome Animation Skills"
+  },
+  "rules": [
+    "種類ごとに表を分ける。スキル、MCP、アプリ／ツール、ライブラリ、モデルを一つの「全部スキル」表にしない。",
+    "第三者の各行は自身の SPDX またはカスタムライセンスを示す。ここの CC0 はカタログであり、彼らのコードではない。",
+    "不明ライセンスは unknown／存疑のまま。verify.py は clear として扱ってはならない。",
+    "名前付き CoderSkills 部分集合行（プライベート表示、公開インストール先ではない）以外のプライベートリポジトリは収録しない。punchbox-video-studio は入れない。",
+    "Three.js、FFmpeg、Remotion などの上流ツリーをベンダーしない。第三者の SKILL.md 本文を貼らない。",
+    "ライセンスと存在は {date} に GitHub API で再確認。条項は変わり得るのでリンク先に従う。"
+  ],
+  "faq": [
+    [
+      "ここは全部エージェントスキルですか？",
+      "いいえ。最初の表とデザイン隣接の付表だけがスキルです。MCP、アプリ／ツール、ライブラリ、モデルはそれぞれの種類です。"
+    ],
+    [
+      "このリポジトリの CC0 は Remotion や他人の SKILL.md にも及ぶ？",
+      "及びません。CC0 は本カタログの文章、表、文書、ツールです。各行のリンク先ライセンスに従ってください。Remotion は無料／会社のデュアル、mcp-for-blender は GPL-3.0 コピーレフトです。"
+    ],
+    [
+      "guiji-renoise-remake のデモ MP4 をコピーしてよい？",
+      "いいえ。その行は手順の参照でライセンス不明です。商用原片や比較動画をこのリポジトリに入れないでください。"
+    ],
+    [
+      "CoderSkills がプライベートなのに載っている理由は？",
+      "インベントリが動画／モーション部分集合の名前を求めたためです。パスを列挙しプライベートと明示します。公開クローン先ではありません。punchbox-video-studio は除外です。"
+    ]
+  ],
+  "tables": {
+    "skill": "エージェントスキル（アニメーション / 動画）",
+    "mcp": "MCP サーバー",
+    "app-tool": "アプリ / ツール（一部は skill 同梱）",
+    "library": "ライブラリ（スキルではない）",
+    "model": "モデル / ポストプロセス",
+    "design-adjacent": "デザイン隣接スキル（UI の味 / 反スロップ）"
+  },
+  "table_notes": {
+    "skill": "実際のエージェントスキルだけを載せる。ライブラリ、アプリ、モデルは後の表。",
+    "mcp": "MCP サーバー／プラグインであり、SKILL.md パッケージではない。",
+    "app-tool": "エディタ、キャプチャアプリ、パイプライン。skills を同梱することがあるが、プロジェクト自体はスキルではない。",
+    "library": "アニメーション／動画ライブラリの付表。エージェントスキルとして扱わない。",
+    "model": "超解像／修復モデルであり、エージェントスキルではない。",
+    "design-adjacent": "主戦場は UI の味と反 AI スロップ。動画タイムラインエンジンではなく、「アニメーションスキル」と書き換えない。"
+  },
+  "entries": {
+    "ffmpeg-skill": "コーディングエージェント向けのローカル動画編集スキル。41 の FFmpeg ツール契約と MCP。カット、字幕、リフレーム、ラウドネス、各プラットフォーム書き出し。クラウドキー不要。",
+    "anidoodle": "イラスト、ループモーション、ローンチ動画を再現可能なコードにする。Claude/Codex プラグインと anidoodle の SKILL.md／エンジンを同梱。",
+    "emilkowalski-skills": "デザイナー／エンジニア向けスキルパック。animate、choreograph、animation-performance/vocabulary、improve/review/remove-animations など。Web/UI モーションであり FFmpeg 編集ではない。",
+    "guiji-renoise-remake": "Codex と Renoise MCP によるコマース短尺リメイク手順。公開 LICENSE なし（ライセンス不明）。商用デモ素材の複製は禁止。ソースページへリンクのみ。",
+    "open-game-skills": "ゲーム向けの再利用可能なコーディングエージェントスキル（手触り、戦闘、カメラ、エンジン適応）と実行例。ゲームアニメーションであり短尺編集ではない。",
+    "coderskills-video-bundle": "jammyfu の本番 Agent Skills ライブラリ内の動画／モーション部分集合。ソースリポジトリは現在プライベート。スキルパスを列挙するだけで、公開クローン先ではない。",
+    "mcp-for-blender": "コミュニティ製 Blender アドオン。任意の LLM から MCP 経由で Blender を操作し 3D シーンを組む。公式 Blender ではない。GPL-3.0 コピーレフト。",
+    "hyperframes": "オープンソースの AI 動画エディタ。HTML／モーションを書いて MP4 をレンダリング。Claude/Codex/Cursor プラグインと複数の agent skills を同梱。本体はツールでありスキルではない。",
+    "openscreen": "GPU 加速のオープンソース画面録画／デモ動画アプリ（Win/macOS/Linux）。openscreen-capture/demo/motion/effects などの agent skills 付き。アプリでありスキルではない。",
+    "open-design": "ローカル優先の共同 AI デザイン作業空間。モーション、プロトタイプ、サイト、資料、グラフィック動画向け。アプリであり単一スキルではない。",
+    "money-printer-turbo": "テーマ／キーワードから HD 短尺動画を自動生成するワークフローツール。docs/skill/SKILL.md あり。種類は tool であり skill ではない。",
+    "remotion": "React でプログラム的に動画を作る。ソースは公開だが、規模を超える営利組織は有償の Company License が必要（制限付きデュアルライセンス）。スキルではない。",
+    "threejs": "ブラウザ向け JavaScript 3D ライブラリ（WebGL/WebGPU）。アニメーション基盤でありエージェントスキルではない。本カタログは Three.js をベンダーしない。",
+    "real-esrgan": "実用的な画像／動画超解像と修復。モデル／ツールでありエージェントスキルではない。",
+    "unslop": "AI っぽい UI をきちんとしたデザインに直す Claude スキル。UI の味であり動画エディタではない。",
+    "impeccable": "コーディングエージェント向けのデザイン語彙スキル。磨き、大胆さ、レビュー、監査、AI スロップ検出。主戦場は UI／デザインであり編集ではない。",
+    "taste-skill": "コーディングエージェントに審美眼を入れる。アートディレクション、参照画像、ブラウザ確認。アニメーションエンジンではない。",
+    "hallmark": "Claude Code / Cursor / Codex 向けの反 AI スロップ・デザインスキル。デザイン隣接であり動画タイムラインエンジンではない。"
+  },
+  "link_notes": {
+    "guiji-renoise-remake": "ライセンス不明（LICENSE なし）。商用デモ素材を複製しない。",
+    "coderskills-video-bundle": "ソースリポジトリは現在プライベート。スキルパスの列挙であり公開インストール先ではない。",
+    "mcp-for-blender": "GPL-3.0 コピーレフト。プロプライエタリなパイプラインと組み合わせるとソース公開義務が発生しうる。",
+    "remotion": "制限付きデュアルライセンス。個人／小規模は無料。規模閾値を超えると Company License が必要。",
+    "unslop": "デザイン隣接：UI の味／反スロップであり、動画タイムラインエンジンではない。",
+    "impeccable": "デザイン隣接：UI の味／反スロップであり、動画タイムラインエンジンではない。",
+    "taste-skill": "デザイン隣接：UI の味／反スロップであり、動画タイムラインエンジンではない。",
+    "hallmark": "デザイン隣接：UI の味／反スロップであり、動画タイムラインエンジンではない。"
+  },
+  "license_summaries": {
+    "MIT": "商用・改変できる。必要な表示を残す。",
+    "Apache-2.0": "商用・改変できる。必要な表示を残す。",
+    "NO LICENSE": "不明 / 存疑：GitHub に LICENSE ファイルがない。",
+    "GPL-3.0": "コピーレフト。配布する対象コードはオープンのままにする。",
+    "Remotion License (dual free/company)": "制限付きデュアルライセンス。個人／小規模は無料。規模閾値を超えると Company License が必要。",
+    "BSD-3-Clause": "商用・改変できる。必要な表示を残す。",
+    "CC-BY-4.0": "商用できる。クレジットが必須。"
+  },
+  "source_sha256": "ec890abb163604a44464d3dab240085f7f9ac09341eb4b81f5c76cf14c3b76db"
+}

@@ -1,0 +1,89 @@
+{
+  "repository": "jammyfu/awesome-animation-skills",
+  "description": "Curated agent skills and closely related tools for animation and short-form video. Directory is CC0; third-party projects keep their own licenses.",
+  "homepage": "",
+  "topics": [
+    "awesome-list",
+    "agent-skills",
+    "animation",
+    "video-editing",
+    "ffmpeg",
+    "remotion",
+    "motion-graphics",
+    "mcp",
+    "claude-code",
+    "codex",
+    "cursor",
+    "cc0"
+  ],
+  "routes": [
+    "skill",
+    "mcp",
+    "app-tool",
+    "library",
+    "model",
+    "design-adjacent"
+  ],
+  "locales": {
+    "en": {
+      "summary": "{entries} entries · {tables} type tables · 5 languages. Skills first; libraries and models stay in their own appendices.",
+      "heading": "Find a skill or a related tool",
+      "route_labels": [
+        "Skills",
+        "MCP",
+        "Apps / tools",
+        "Libraries",
+        "Models / post",
+        "Design-adjacent"
+      ]
+    },
+    "zh": {
+      "summary": "{entries} 条 · {tables} 张类型表 · 5 种语言。Skill 主表在前；库和模型放附表。",
+      "heading": "找 skill 或相关工具",
+      "route_labels": [
+        "Skill",
+        "MCP",
+        "应用 / 工具",
+        "库",
+        "模型 / 后期",
+        "设计相邻"
+      ]
+    },
+    "zh-TW": {
+      "summary": "{entries} 條 · {tables} 張類型表 · 5 種語言。Skill 主表在前；函式庫與模型放附表。",
+      "heading": "找 skill 或相關工具",
+      "route_labels": [
+        "Skill",
+        "MCP",
+        "應用 / 工具",
+        "函式庫",
+        "模型 / 後製",
+        "設計相鄰"
+      ]
+    },
+    "ja": {
+      "summary": "{entries} 件 · {tables} 種類の表 · 5 言語。スキル表が先。ライブラリとモデルは付表。",
+      "heading": "スキルまたは関連ツールを探す",
+      "route_labels": [
+        "スキル",
+        "MCP",
+        "アプリ / ツール",
+        "ライブラリ",
+        "モデル / ポスト",
+        "デザイン隣接"
+      ]
+    },
+    "ko": {
+      "summary": "{entries}개 · 유형 표 {tables}장 · 언어 5종. 스킬 표가 앞. 라이브러리와 모델은 부록.",
+      "heading": "스킬 또는 관련 도구 찾기",
+      "route_labels": [
+        "스킬",
+        "MCP",
+        "앱 / 도구",
+        "라이브러리",
+        "모델 / 후처리",
+        "디자인 인접"
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "ui": {
+    "title": "# Awesome Animation Skills",
+    "intro": "Curated **agent skills** and closely related tools for animation and short-form video. Tables are split by type: a library is not a skill.",
+    "blurb": "Directory text and this repository's own docs/tools are CC0. Third-party project source, model weights and media keep their own licenses. Previews, if any, credit the source and do not imply redistribution rights.",
+    "hero_alt": "Original geometric timeline mark for Awesome Animation Skills",
+    "hero_caption": "Original catalog mark (SVG). Not a third-party frame, product screenshot, or redistributed clip.",
+    "browse": "Browse the tables",
+    "contribute_label": "Contribute",
+    "contents": "## Contents",
+    "sort_note": "Within each table, public GitHub rows sort by total stars (snapshot {date}). Stars are a dated cumulative count, not recent growth or quality. Private or non-GitHub sources have no comparable public metric.",
+    "mobile": "On phones, swipe tables sideways to compare project, license and type.",
+    "rules_h": "## Inclusion rules",
+    "cols": "| Project | License | What it is |",
+    "status_unknown": "unknown / 存疑",
+    "status_restrictive": "restrictive",
+    "status_copyleft": "copyleft",
+    "status_private": "private source",
+    "status_clear": "verified SPDX",
+    "no_skill": "No SKILL.md (not a skill package)",
+    "skill_paths": "Skill paths",
+    "source_link": "Source page (no preview copied here)",
+    "stars": "GitHub ★ {n}",
+    "unknown_heat": "No comparable public star metric",
+    "faq_heading": "## Questions",
+    "credits_h": "## Credits",
+    "credits": "This catalog follows the public collection style of jammyfu's other lists. Descriptions are rewritten from primary sources; we do not copy third-party SKILL.md bodies.",
+    "contrib": "Add or edit a row in `data/entries.json`, then run `python3 tools/render_readme.py` and `python3 tools/verify.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "license": "Catalog text/structure and this repo's own docs/tools: [CC0-1.0](LICENSE). That grant does **not** cover linked third-party source, weights or media. Media policy: [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md).",
+    "excluded_h": "## Intentionally not in the main tables",
+    "install_note": "To install a public skill package you already chose, a generic installer such as [vercel-labs/skills](https://github.com/vercel-labs/skills) (`npx skills`) can help. It is an installer, not an animation catalog, so it stays out of the tables.",
+    "rights_h": "## License split",
+    "img_from": "image: project",
+    "via": "listed via",
+    "expand": "Show remaining {count} rows",
+    "identity": "Project identity, not a result preview",
+    "source": "Open source page",
+    "missing": "No preview copied here · open project",
+    "list_scope": "",
+    "back": "Back to the overview",
+    "warn_line": "Do not copy unauthorized commercial footage, original ads, or comparison MP4s into this repository. Link the source. `license_status=unknown` stays **unknown / 存疑** and is never treated as a clear SPDX grant.",
+    "catalog_title": "# Catalog: Awesome Animation Skills"
+  },
+  "rules": [
+    "Split by type. Skills, MCP, apps/tools, libraries and models stay in their own tables.",
+    "Each third-party row shows its own SPDX or custom license. CC0 here is the catalog, not their code.",
+    "Unknown licenses stay labeled unknown / 存疑. verify.py must not treat them as clear.",
+    "No private-repo entries except the named CoderSkills subset row, which is labeled private and is not a public install target. punchbox-video-studio stays out.",
+    "No vendoring of Three.js, FFmpeg, Remotion or other upstream trees. No third-party SKILL.md bodies pasted here.",
+    "Licenses and existence were re-checked on {date} via the GitHub API. Terms can change; follow the linked source."
+  ],
+  "faq": [
+    [
+      "Is everything here an agent skill?",
+      "No. Only the first table and the design-adjacent appendix are skills. MCP, apps/tools, libraries and models are labeled as such."
+    ],
+    [
+      "Does CC0 on this repo relicense Remotion or a SKILL.md?",
+      "No. CC0 covers this catalog's text, tables, docs and tools. Follow each project's linked license. Remotion is a dual free/company license. mcp-for-blender is GPL-3.0 copyleft."
+    ],
+    [
+      "Can I copy demo MP4s from guiji-renoise-remake?",
+      "No. That row is a process reference with an unknown license. Do not copy commercial source footage or comparison videos into this repo."
+    ],
+    [
+      "Why is CoderSkills listed if the repo is private?",
+      "The inventory asked for a named video/motion subset. The row lists skill paths and marks the source private. It is not a public clone target. punchbox-video-studio is excluded."
+    ]
+  ],
+  "tables": {
+    "skill": "Agent skills (animation / video)",
+    "mcp": "MCP servers",
+    "app-tool": "Apps and tools (some ship skills)",
+    "library": "Libraries (not skills)",
+    "model": "Models / post-production",
+    "design-adjacent": "Design-adjacent skills (UI taste / anti-slop)"
+  },
+  "table_notes": {
+    "skill": "Only rows that are actually agent skills. Libraries, apps and models are in later tables.",
+    "mcp": "Model Context Protocol servers and plugins, not SKILL.md packages.",
+    "app-tool": "Video editors, capture apps and pipelines. They may include agent skills, but the project itself is not a skill.",
+    "library": "Appendix of animation/video libraries. Do not treat these as agent skills.",
+    "model": "Restoration and super-resolution models, not agent skills.",
+    "design-adjacent": "These improve UI taste and fight generic AI look. They are not video timeline engines and are not listed as animation skills."
+  },
+  "entries": {
+    "ffmpeg-skill": "Local video-editing skill for coding agents: 41 FFmpeg tool contracts plus MCP. Cut, captions, reframing, loudness and platform export with no cloud keys.",
+    "anidoodle": "Turns illustration, looped motion and launch videos into reproducible code. Ships as Claude/Codex plugins with an anidoodle SKILL.md and engine.",
+    "emilkowalski-skills": "Designer/engineer skill pack: animate, choreograph, animation-performance/vocabulary, plus improve/review/remove-animations. Web/UI motion, not FFmpeg editing.",
+    "guiji-renoise-remake": "Codex + Renoise MCP workflow for commerce short-video remakes: check source/product, character sheets, quote, generate, side-by-side export. License unknown. Do not copy commercial demo assets from that repo.",
+    "open-game-skills": "Reusable coding-agent skills for games: feel, combat, camera, engine adapters and runnable examples. Game animation, not short-form editing.",
+    "coderskills-video-bundle": "Named video/motion subset inside jammyfu's production Agent Skills library. The source repository is currently private, so this row names skill paths; it is not a public clone or install target. Not the same deliverable as this catalog.",
+    "mcp-for-blender": "Community Blender addon: drive Blender over MCP from any LLM to build 3D scenes. Not official Blender. GPL-3.0 copyleft.",
+    "hyperframes": "Open-source AI video editor: write HTML/motion, render MP4. Ships Claude/Codex/Cursor plugins and agent skills (captions, changelog videos, motion doctrine). This row is a tool, not a skill.",
+    "openscreen": "Open-source GPU-accelerated screen recorder / demo-video app (Windows/macOS/Linux) with openscreen-capture/demo/motion/effects agent skills. An app, not a skill.",
+    "open-design": "Local-first collaborative AI design workspace for motion, prototypes, sites, decks and graphic video. Includes design-templates and contribution skills. An app, not a single skill.",
+    "money-printer-turbo": "Workflow tool that auto-builds HD short videos from a topic/keyword. Ships docs/skill/SKILL.md. Type=tool; promotional/sponsor content may appear upstream.",
+    "remotion": "Programmatic video with React. Source is visible, but for-profit orgs above the free-license size need a paid Company License. GitHub SPDX is NOASSERTION. Not a skill.",
+    "threejs": "JavaScript 3D library for the browser (WebGL/WebGPU). Animation infrastructure, not an agent skill. This catalog does not vendor Three.js.",
+    "real-esrgan": "Practical image/video super-resolution and restoration. A model/tool, not an agent skill. Upstream last pushed 2024-08; still a common post step.",
+    "unslop": "Claude skill that rewrites AI-looking UI into credible interface design. UI taste, not a video editor.",
+    "impeccable": "Design-vocabulary skill for coding agents: polish, courage, review, audit, catch AI slop. References include animate. UI/design, not film editing.",
+    "taste-skill": "Installs taste for coding agents: art direction, references, browser checks, less generic AI pages. Not an animation engine.",
+    "hallmark": "Anti-AI-slop design skill for Claude Code / Cursor / Codex. Design-adjacent, not a video timeline engine."
+  },
+  "link_notes": {
+    "guiji-renoise-remake": "License unknown (no LICENSE). Do not copy commercial demo assets.",
+    "coderskills-video-bundle": "Source repository is currently private. Skill paths named for maintainers; not a public install source.",
+    "mcp-for-blender": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+    "remotion": "Restrictive dual license: free for individuals/small orgs; Company License required above the size threshold.",
+    "unslop": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+    "impeccable": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+    "taste-skill": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+    "hallmark": "Design-adjacent: UI taste / anti-slop, not a video timeline engine."
+  },
+  "license_summaries": {
+    "MIT": "Commercial use and modification; keep required notices",
+    "Apache-2.0": "Commercial use and modification; keep required notices",
+    "NO LICENSE": "Unknown / 存疑: no LICENSE file on GitHub",
+    "GPL-3.0": "Copyleft: distributed covered code must remain open",
+    "Remotion License (dual free/company)": "Restrictive dual license: free for individuals/small orgs; Company License above the size threshold",
+    "BSD-3-Clause": "Commercial use and modification; keep required notices",
+    "CC-BY-4.0": "Commercial use; credit required"
+  }
+}

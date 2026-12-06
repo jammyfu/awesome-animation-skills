@@ -1,0 +1,45 @@
+{
+  "verified_on": "2026-12-06",
+  "entries": [
+    {
+      "id": "vercel-labs-skills",
+      "name": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "type": "tool",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Not animation/video content; a generic skill installer (npx skills). Mention only in install docs, not main tables.",
+      "drop_reason_zh": "不是动画/视频内容本身，只是 skill 安装器；只在安装文档提及，不进目录主表。"
+    },
+    {
+      "id": "anthropics-skills",
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "type": "other",
+      "license": "NO LICENSE",
+      "license_status": "unknown",
+      "drop_reason": "Official general skills repo, not an animation/short-video catalog. License field empty on GitHub. Stay out of main tables.",
+      "drop_reason_zh": "非动画/短视频专项；许可字段 API 为空需另核；不进主表。"
+    },
+    {
+      "id": "ffmpeg-upstream",
+      "name": "FFmpeg (upstream)",
+      "url": "https://ffmpeg.org/",
+      "type": "tool",
+      "license": "LGPL/GPL (complex)",
+      "license_status": "restrictive",
+      "drop_reason": "Giant upstream encoder. Catalog the kajisho5/ffmpeg-skill wrapper, not FFmpeg itself as a skill.",
+      "drop_reason_zh": "巨型上游工具；与 kajisho5/ffmpeg-skill 分开。主表只收 skill/封装。"
+    },
+    {
+      "id": "punchbox-video-studio",
+      "name": "punchbox-video-studio",
+      "url": "https://github.com/jammyfu/punchbox-video-studio",
+      "type": "app",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Private repository. Must not appear as a public catalog entry.",
+      "drop_reason_zh": "私有仓，无法作为公开整理条目再分发。"
+    }
+  ]
+}
