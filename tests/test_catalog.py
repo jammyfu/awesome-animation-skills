@@ -117,6 +117,27 @@ class CatalogTests(unittest.TestCase):
     def test_locale_digest_helper_stable(self):
         self.assertEqual(len(check_locales.source_digest()), 64)
 
+    def test_desc_cell_reads_entry_en_zh_not_locale_copies(self):
+        entry = copy.deepcopy(self.data["entries"][0])
+        entry["en"] = "Edited English description for source of truth."
+        entry["zh"] = "已修改的简体中文说明作为真源。"
+        self.assertEqual(render_readme.desc_cell(entry, "en"), entry["en"])
+        self.assertEqual(render_readme.desc_cell(entry, "zh"), entry["zh"])
+        stale_en = load_locale("en")["entries"][entry["id"]]
+        stale_zh = load_locale("zh")["entries"][entry["id"]]
+        self.assertNotEqual(stale_en, entry["en"])
+        self.assertNotEqual(stale_zh, entry["zh"])
+
+    def test_link_note_reads_entry_en_zh(self):
+        entry = next(e for e in self.data["entries"] if e.get("link_note"))
+        edited = copy.deepcopy(entry)
+        edited["link_note"] = {
+            "en": "Edited unknown-license warning.",
+            "zh": "已修改的存疑许可警告。",
+        }
+        self.assertEqual(render_readme.link_note_text(edited, "en"), "Edited unknown-license warning.")
+        self.assertEqual(render_readme.link_note_text(edited, "zh"), "已修改的存疑许可警告。")
+
 
 if __name__ == "__main__":
     unittest.main()

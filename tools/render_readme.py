@@ -31,7 +31,16 @@ LOCALES = {
 
 @lru_cache(maxsize=None)
 def locale(lang: str) -> dict:
-    return load_locale(lang)
+    result = load_locale(lang)
+    if lang in ("en", "zh"):
+        data = load_entries()
+        result = dict(result)
+        result["entries"] = {e["id"]: e[lang] for e in data["entries"]}
+        result["link_notes"] = {
+            e["id"]: e["link_note"][lang] for e in data["entries"] if e.get("link_note")
+        }
+        result["tables"] = {t["id"]: t[lang] for t in data["tables"]}
+    return result
 
 
 def language_nav(lang: str, stem: str) -> str:
@@ -79,7 +88,7 @@ def project_cell(entry: dict, lang: str) -> str:
     name = entry["name"].replace("|", "\\|")
     lines = [f"[{name}]({entry['url']})"]
     lines.append(f'<br><sub>{loc["ui"]["source_link"]}</sub>')
-    note = loc.get("link_notes", {}).get(entry["id"])
+    note = link_note_text(entry, lang)
     if note:
         lines.append(f"<br><sub>⚠ {note}</sub>")
     paths = entry.get("skill_paths") or []
@@ -98,7 +107,16 @@ def project_cell(entry: dict, lang: str) -> str:
     return "".join(lines)
 
 
+def link_note_text(entry: dict, lang: str) -> str | None:
+    if lang in ("en", "zh"):
+        note = (entry.get("link_note") or {}).get(lang)
+        return note or None
+    return locale(lang).get("link_notes", {}).get(entry["id"])
+
+
 def desc_cell(entry: dict, lang: str) -> str:
+    if lang in ("en", "zh"):
+        return entry[lang]
     return locale(lang)["entries"][entry["id"]]
 
 
