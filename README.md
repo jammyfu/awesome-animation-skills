@@ -2,9 +2,9 @@
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-<img src="docs/images/hero-timeline.svg" alt="Original geometric timeline mark for Awesome Animation Skills" width="1200">
+<img src="docs/images/hero-animation-skills.webp" alt="Original catalog identity illustration for Awesome Animation Skills" width="1200">
 
-Original catalog mark (SVG). Not a third-party frame, product screenshot, or redistributed clip.
+Original catalog identity art. Not a third-party frame, product screenshot, or redistributed clip.
 
 18 entries · 6 type tables · 5 languages. Skills first; libraries and models stay in their own appendices.
 

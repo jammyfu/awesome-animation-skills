@@ -2,9 +2,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-<img src="docs/images/hero-timeline.svg" alt="Awesome Animation Skills 原創幾何時間軸識別" width="1200">
+<img src="docs/images/hero-animation-skills.webp" alt="Awesome Animation Skills 原創目錄識別插畫" width="1200">
 
-本倉原創目錄識別（SVG）。不是第三方畫面、產品截圖或再散布成片。
+本倉原創目錄識別。不是第三方畫面、產品截圖或再散布成片。
 
 18 條 · 6 張類型表 · 5 種語言。Skill 主表在前；函式庫與模型放附表。
 

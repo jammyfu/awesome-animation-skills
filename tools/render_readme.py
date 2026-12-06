@@ -282,6 +282,7 @@ def render_prompts() -> str:
         "`docs/images/` 里的头图是本目录原创标识。不在仓内存第三方项目预览；条目只链源页。展示不等于再分发许可。",
         "",
         f"- Tool / 工具: {p['tool']}",
+        *([f"- Model / 模型: {p['model']}"] if p.get("model") else []),
         f"- Date / 日期: {p['date']}",
         f"- Style / 风格: {p['style']}",
         "",

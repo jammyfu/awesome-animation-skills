@@ -2,9 +2,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어**
 
-<img src="docs/images/hero-timeline.svg" alt="Awesome Animation Skills 원본 기하 타임라인 마크" width="1200">
+<img src="docs/images/hero-animation-skills.webp" alt="Awesome Animation Skills 원본 카탈로그 식별 일러스트" width="1200">
 
-이 카탈로그의 원본 마크(SVG). 제3자 프레임, 제품 스크린샷, 재배포 클립이 아닙니다.
+이 카탈로그의 원본 마크. 제3자 프레임, 제품 스크린샷, 재배포 클립이 아닙니다.
 
 18개 · 유형 표 6장 · 언어 5종. 스킬 표가 앞. 라이브러리와 모델은 부록.
 

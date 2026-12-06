@@ -2,9 +2,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md)
 
-<img src="docs/images/hero-timeline.svg" alt="Awesome Animation Skills のオリジナル幾何タイムライン識別" width="1200">
+<img src="docs/images/hero-animation-skills.webp" alt="Awesome Animation Skills のオリジナルカタログ識別イラスト" width="1200">
 
-本カタログのオリジナル識別（SVG）。第三者のフレーム、製品スクリーンショット、再配布クリップではありません。
+本カタログのオリジナル識別。第三者のフレーム、製品スクリーンショット、再配布クリップではありません。
 
 18 件 · 6 種類の表 · 5 言語。スキル表が先。ライブラリとモデルは付表。
 

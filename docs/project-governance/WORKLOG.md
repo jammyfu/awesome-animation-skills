@@ -11,6 +11,12 @@
 - Imported 18 entries into `data/entries.json`, generated five-language READMEs, added MEDIA_RIGHTS, playbook, CI, and `add-catalog-entry` skill.
 - Did not merge. Did not create another repository. Did not change visibility.
 
+## 2026-12-06 — README WebP hero
+
+- Added original catalog identity WebP (`docs/images/hero-animation-skills.webp`, 1600×640) as the live README hero. Generation recorded in `data/image-prompts.json` (Codex CLI 0.162.1 built-in image_generation, model gpt-6.1-sol, date 2026-12-07).
+- Left `docs/images/hero-timeline.svg` in the tree as a leftover asset; it is no longer the live README hero.
+- Regenerated five-language READMEs via `tools/render_readme.py`. Did not merge. Did not open a new PR.
+
 ## 2026-12-06 — Codex review: en/zh source of truth
 
 - Render now reads English and Simplified Chinese descriptions and link notes from the entry in `data/entries.json`, not the copies in `data/locales/en.json` / `zh.json`.

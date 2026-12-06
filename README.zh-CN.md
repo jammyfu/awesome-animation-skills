@@ -2,9 +2,9 @@
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-<img src="docs/images/hero-timeline.svg" alt="Awesome Animation Skills 原创几何时间线标识" width="1200">
+<img src="docs/images/hero-animation-skills.webp" alt="Awesome Animation Skills 原创目录标识插画" width="1200">
 
-本仓原创目录标识（SVG）。不是第三方画面、产品截图或再分发成片。
+本仓原创目录标识。不是第三方画面、产品截图或再分发成片。
 
 18 条 · 6 张类型表 · 5 种语言。Skill 主表在前；库和模型放附表。
 

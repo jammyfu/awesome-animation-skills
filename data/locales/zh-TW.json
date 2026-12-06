@@ -3,8 +3,8 @@
     "title": "# Awesome Animation Skills",
     "intro": "動畫與短影音相關的 **Agent Skill** 精選目錄，以及緊密相關的工具。依類型分表：函式庫不是 skill。",
     "blurb": "目錄正文與本倉自寫文件／工具為 CC0。第三方專案原始碼、模型權重與媒體仍用各自授權。若有預覽，只註明出處，不暗示再散布權。",
-    "hero_alt": "Awesome Animation Skills 原創幾何時間軸識別",
-    "hero_caption": "本倉原創目錄識別（SVG）。不是第三方畫面、產品截圖或再散布成片。",
+    "hero_alt": "Awesome Animation Skills 原創目錄識別插畫",
+    "hero_caption": "本倉原創目錄識別。不是第三方畫面、產品截圖或再散布成片。",
     "browse": "瀏覽表格",
     "contribute_label": "參與貢獻",
     "contents": "## 目錄",
@@ -122,5 +122,5 @@
     "BSD-3-Clause": "可商用、可修改；保留必要著作權與授權聲明",
     "CC-BY-4.0": "可商用，須署名"
   },
-  "source_sha256": "ec890abb163604a44464d3dab240085f7f9ac09341eb4b81f5c76cf14c3b76db"
+  "source_sha256": "958d1a77ef66b08a6edcea666cbaa45d0af2f333af1a0739bea5e74961a41eb2"
 }

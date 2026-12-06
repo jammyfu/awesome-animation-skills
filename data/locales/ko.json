@@ -3,8 +3,8 @@
     "title": "# Awesome Animation Skills",
     "intro": "애니메이션과 숏폼 영상을 위한 **에이전트 스킬**과 밀접한 도구의 큐레이션. 유형별로 표를 나눕니다. 라이브러리는 스킬이 아닙니다.",
     "blurb": "카탈로그 본문과 이 저장소 자체의 문서/도구는 CC0입니다. 제3자 소스, 가중치, 미디어는 각자의 라이선스를 유지합니다. 미리보기가 있어도 출처만 밝히며 재배포 권한을 의미하지 않습니다.",
-    "hero_alt": "Awesome Animation Skills 원본 기하 타임라인 마크",
-    "hero_caption": "이 카탈로그의 원본 마크(SVG). 제3자 프레임, 제품 스크린샷, 재배포 클립이 아닙니다.",
+    "hero_alt": "Awesome Animation Skills 원본 카탈로그 식별 일러스트",
+    "hero_caption": "이 카탈로그의 원본 마크. 제3자 프레임, 제품 스크린샷, 재배포 클립이 아닙니다.",
     "browse": "표 보기",
     "contribute_label": "기여하기",
     "contents": "## 목차",
@@ -122,5 +122,5 @@
     "BSD-3-Clause": "상업적 이용·수정 가능. 필요 고지 유지",
     "CC-BY-4.0": "상업적 이용 가능. 저작자 표시 필요"
   },
-  "source_sha256": "ec890abb163604a44464d3dab240085f7f9ac09341eb4b81f5c76cf14c3b76db"
+  "source_sha256": "958d1a77ef66b08a6edcea666cbaa45d0af2f333af1a0739bea5e74961a41eb2"
 }
