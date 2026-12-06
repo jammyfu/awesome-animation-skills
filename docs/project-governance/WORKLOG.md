@@ -1,5 +1,9 @@
 # WORKLOG.md
 
+## 2026-12-07 — Retry GitHub API 502 in check_links
+
+- `tools/check_links.py` retries GitHub repo metadata on 429/5xx and timeouts. CI failed once on a live `lgarbayo/product-walkthrough-video` 502; the catalog row is unchanged.
+
 ## 2026-12-07 — Larger Preview / 封面 thumbnails
 
 - Renderer `PREVIEW_IMG_WIDTH` is 220 (sibling table convention was 160; showcases gallery cells use 220). Regenerated five-language READMEs. Did not merge.

@@ -51,15 +51,31 @@ def fetch(url: str) -> int:
 
 
 def github_repo(full: str) -> dict:
-    req = urllib.request.Request(
-        f"https://api.github.com/repos/{full}",
-        headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
-    )
-    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    if tok:
-        req.add_header("Authorization", f"Bearer {tok}")
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    last_exc: Exception | None = None
+    for attempt in range(4):
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{full}",
+            headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
+        )
+        tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        if tok:
+            req.add_header("Authorization", f"Bearer {tok}")
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+        except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
+            last_exc = exc
+            if attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+    raise last_exc  # pragma: no cover
 
 
 def expected_unknown_visible() -> None:
