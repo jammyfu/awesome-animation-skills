@@ -29,6 +29,11 @@ LOCALES = {
     "ko": ("한국어", ".ko"),
 }
 
+# Table-cell thumbnail. Sibling catalogs (awesome-game-assets, reverse-engineering-atlas)
+# use 160; awesome-ai-model-showcases gallery cells use 220. 220 is clearly larger on
+# GitHub without becoming a hero (heroes stay 900–1200).
+PREVIEW_IMG_WIDTH = 220
+
 
 @lru_cache(maxsize=None)
 def locale(lang: str) -> dict:
@@ -106,7 +111,7 @@ def preview_cell(entry: dict, lang: str) -> str:
     credit = loc["ui"]["preview_credit_github_custom" if preview.get("custom") else "preview_credit_github_og"]
     return (
         f'<a href="{entry["url"]}">'
-        f'<img src="{url}" width="160" alt="{name} preview"></a>'
+        f'<img src="{url}" width="{PREVIEW_IMG_WIDTH}" alt="{name} preview"></a>'
         f"<br><sub>{credit}</sub>"
     )
 

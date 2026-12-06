@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## 2026-12-07 (larger preview thumbnails)
+
+- Preview / 封面 table images render at `width="220"` (was 160). Still a table thumbnail, not a hero. Hotlink only; no preview binaries added.
+
 ## 2026-12-07 (Codex P1 catalog honesty)
 
 - `shinyobjectz/raea` moved from the skill table to apps/tools. The listed skill path is `skills/raea/SKILL.md` (raea-skills submodule), not the CLI manual page. License stays unknown (GitHub SPDX NOASSERTION).

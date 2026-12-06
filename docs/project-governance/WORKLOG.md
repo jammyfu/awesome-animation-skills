@@ -1,5 +1,9 @@
 # WORKLOG.md
 
+## 2026-12-07 — Larger Preview / 封面 thumbnails
+
+- Renderer `PREVIEW_IMG_WIDTH` is 220 (sibling table convention was 160; showcases gallery cells use 220). Regenerated five-language READMEs. Did not merge.
+
 ## 2026-12-07 — Codex P1 on PR #2
 
 - raea: type/table `app` / `app-tool`; skill path `skills/raea/SKILL.md` (submodule of shinyobjectz/raea-skills). Did not keep the CLI docs page as a fake skill package.
