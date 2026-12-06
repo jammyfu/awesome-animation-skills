@@ -1,5 +1,13 @@
 # WORKLOG.md
 
+## 2026-12-07 — PLAN-002 catalog expansion
+
+- Imported the 2026-12-07 pr-ready candidate list (288 includes) into `data/entries.json` without rewriting the original 18 rows (including unslop / impeccable / taste-skill / hallmark as design-adjacent).
+- Re-checked GitHub: 287 live public repos; dropped `phantontonyt/motion-design-skills` (HTTP 404). Did not add jammyfu/punchbox-video-studio. Did not recatalog ffmpeg.org or mrdoob/three.js.
+- Mixed packs (`freshtechbro/claudedesignskills`, `lemonface0309/charles-skills`) catalog only the animation/video subset, same idea as the CoderSkills video-subset row.
+- Unknown / NOASSERTION licenses stay `license_status=unknown`. `api-only` and AGPL restrictive rows kept as given. Star snapshots are not a quality ranking.
+- Recorded parent-rejected meta lists in `data/excluded.json`. Regenerated five-language READMEs. Did not merge. Did not open a second PR.
+
 ## 2026-12-06 — PLAN-001 first catalog
 
 - Re-verified live GitHub existence and SPDX for inventory `include=true` rows.

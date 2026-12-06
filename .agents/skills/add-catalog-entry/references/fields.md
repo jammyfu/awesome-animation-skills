@@ -6,7 +6,7 @@ Required:
 - `name`, `url`
 - `type`: skill | mcp | app | tool | library | model
 - `table`: skill | mcp | app-tool | library | model | design-adjacent
-- `license`, `license_spdx` (nullable when unknown), `license_status` (clear | unknown | restrictive), `license_source`
+- `license`, `license_spdx` (nullable when unknown), `license_status` (clear | unknown | restrictive | api-only), `license_source`
 - `has_skill_md`, `skill_paths`
 - `repo_visibility`: public | private
 - `en`, `zh`

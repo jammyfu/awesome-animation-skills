@@ -16,22 +16,53 @@ class CatalogTests(unittest.TestCase):
     def setUp(self):
         self.data = load_entries()
 
-    def test_eighteen_include_entries(self):
-        self.assertEqual(len(self.data["entries"]), 18)
+    ORIGINAL_IDS = (
+        "ffmpeg-skill",
+        "anidoodle",
+        "emilkowalski-skills",
+        "guiji-renoise-remake",
+        "open-game-skills",
+        "coderskills-video-bundle",
+        "mcp-for-blender",
+        "hyperframes",
+        "openscreen",
+        "open-design",
+        "money-printer-turbo",
+        "remotion",
+        "threejs",
+        "real-esrgan",
+        "unslop",
+        "impeccable",
+        "taste-skill",
+        "hallmark",
+    )
+
+    def test_original_eighteen_still_present(self):
+        ids = {e["id"] for e in self.data["entries"]}
+        self.assertGreaterEqual(len(self.data["entries"]), 18)
+        for oid in self.ORIGINAL_IDS:
+            self.assertIn(oid, ids)
 
     def test_real_list_passes(self):
         self.assertEqual(check_list.run(), [])
 
     def test_counts_by_table(self):
         counts = {}
+        by_id = {e["id"]: e for e in self.data["entries"]}
         for e in self.data["entries"]:
             counts[e["table"]] = counts.get(e["table"], 0) + 1
-        self.assertEqual(counts["skill"], 6)
-        self.assertEqual(counts["mcp"], 1)
-        self.assertEqual(counts["app-tool"], 4)
-        self.assertEqual(counts["library"], 2)
-        self.assertEqual(counts["model"], 1)
-        self.assertEqual(counts["design-adjacent"], 4)
+        self.assertGreaterEqual(counts.get("skill", 0), 6)
+        self.assertGreaterEqual(counts.get("mcp", 0), 1)
+        self.assertGreaterEqual(counts.get("app-tool", 0), 4)
+        self.assertGreaterEqual(counts.get("library", 0), 2)
+        self.assertGreaterEqual(counts.get("model", 0), 1)
+        self.assertEqual(counts.get("design-adjacent", 0), 4)
+        self.assertEqual(by_id["ffmpeg-skill"]["table"], "skill")
+        self.assertEqual(by_id["mcp-for-blender"]["table"], "mcp")
+        self.assertEqual(by_id["hyperframes"]["table"], "app-tool")
+        self.assertEqual(by_id["remotion"]["table"], "library")
+        self.assertEqual(by_id["real-esrgan"]["table"], "model")
+        self.assertEqual(by_id["unslop"]["table"], "design-adjacent")
 
     def test_libraries_are_not_skills(self):
         for e in self.data["entries"]:

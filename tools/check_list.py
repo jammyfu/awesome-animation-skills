@@ -76,7 +76,7 @@ def check_entries(data: dict, errors: list[str]) -> None:
             errors.append(f"{eid}: license_status=unknown cannot use a clear SPDX id as license")
         if e.get("license_status") == "clear" and str(e.get("license")) in {"NO LICENSE", "License unknown", "unknown"}:
             errors.append(f"{eid}: license_status=clear cannot be used with an unknown license label")
-        if e.get("license_status") == "unknown" and e.get("type") == "library":
+        if e.get("license_status") == "unknown" and e.get("type") == "library" and e.get("table") != "library":
             errors.append(f"{eid}: unknown library should not pretend to be a skill; check table")
         for k in ("url", "license_source"):
             if e.get(k) and not str(e[k]).startswith("https://"):
@@ -224,8 +224,32 @@ def check_license_files(errors: list[str]) -> None:
 def run() -> list[str]:
     errors: list[str] = []
     data = load_entries()
-    if len(data["entries"]) != 18:
-        errors.append(f"expected 18 include entries, found {len(data['entries'])}")
+    original = {
+        "ffmpeg-skill",
+        "anidoodle",
+        "emilkowalski-skills",
+        "guiji-renoise-remake",
+        "open-game-skills",
+        "coderskills-video-bundle",
+        "mcp-for-blender",
+        "hyperframes",
+        "openscreen",
+        "open-design",
+        "money-printer-turbo",
+        "remotion",
+        "threejs",
+        "real-esrgan",
+        "unslop",
+        "impeccable",
+        "taste-skill",
+        "hallmark",
+    }
+    ids = {e["id"] for e in data["entries"]}
+    if len(data["entries"]) < 18:
+        errors.append(f"expected at least the original 18 include entries, found {len(data['entries'])}")
+    missing = sorted(original - ids)
+    if missing:
+        errors.append("missing original include entries: " + ", ".join(missing))
     check_entries(data, errors)
     check_excluded(errors)
     check_readmes(data, errors)

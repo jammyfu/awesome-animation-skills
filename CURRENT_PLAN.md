@@ -2,37 +2,41 @@
 
 ## Plan ID
 
-PLAN-001
+PLAN-002
 
 ## Goal
 
-Replace the placeholder README with the first public catalog: 18 include entries, five-language READMEs, CC0 + MEDIA_RIGHTS, verify.py green, PR against main (do not merge).
+Import the 2026-12-07 parent-merged, quality-filtered candidate list (pr-ready.json) into the catalog: add new public animation/video rows via `data/entries.json`, regenerate five-language READMEs, keep the original 18 include entries unchanged, open one PR against main (do not merge).
 
 ## Current Focus
 
-First catalog import and discoverability harness (README / GEO / llms.txt / Topics).
+Phase 2 coverage: vetted batch intake of skills, MCP, apps/tools, libraries and models. Type/table stay as given. Design-adjacent four stay design-adjacent.
 
 ## In Scope
 
-- `data/entries.json` as source of truth and generated READMEs
-- Type-split tables; unknown/restrictive/copyleft/private labels
-- Playbook for timed collection; CI that runs verify.py
-- In-repo `add-catalog-entry` skill for contributing a row
+- Add pr-ready includes that are still live, public, on-topic, and not already listed
+- Record independent drops (dead URL, duplicate, missing SKILL.md, off-topic) in `data/excluded.json` and the PR body
+- Locales (zh-TW / ja / ko), `tools/render_readme.py`, `tools/verify.py`, `tools/check_links.py`
+- Keep unknown / NOASSERTION licenses visibly unknown
 
 ## Out of Scope
 
 - Merging to main
 - Creating another repository or flipping visibility
-- Vendoring upstream code or commercial demo media
-- Treating this catalog as `video-platform-ops` / `plain-talk-ai-video`
+- Recataloging ffmpeg.org or mrdoob/three.js
+- Adding jammyfu/punchbox-video-studio
+- Relabeling unslop / impeccable / taste-skill / hallmark as animation skills
+- Copying commercial videos, fonts, or third-party SKILL.md bodies
+- Changing GitHub Actions schedules or daily collect routines
 
 ## Tasks
 
-- [x] Re-verify live GitHub licenses for the 18 include rows
-- [x] Import entries with correct types/tables
-- [x] Generate five-language READMEs and catalog docs
-- [x] Add MEDIA_RIGHTS, playbook, CI, contribute skill
-- [ ] Open PR against main; do not merge
+- [x] Deduplicate against `data/entries.json` and `data/excluded.json`
+- [x] Re-verify GitHub existence, SPDX, and SKILL.md paths
+- [x] Import new rows with type-split tables and five-language blurbs
+- [x] Drop dead `phantontonyt/motion-design-skills` (404) and record the reason
+- [x] Run `python3 tools/render_readme.py`, `python3 tools/verify.py`, `python3 tools/check_links.py`
+- [x] Open one PR against main; do not merge
 
 ## Verification
 

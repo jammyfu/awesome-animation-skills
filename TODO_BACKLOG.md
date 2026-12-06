@@ -2,7 +2,7 @@
 
 ## Next
 
-- Run `playbooks/timed-collection-prompt.md` on GitHub `topic:agent-skills` plus SKILL.md animation/video keywords; open a PR only when a qualified public row exists.
+- After the 2026-12-07 batch PR, run `playbooks/timed-collection-prompt.md` on GitHub `topic:agent-skills` plus SKILL.md animation/video keywords; open a PR only when a qualified public row exists. Do not add GitHub Actions that push collection commits to `main`.
 - Re-check `guiji-renoise-remake` if a LICENSE appears; keep unknown until then.
 - If `jammyfu/CoderSkills` is published, turn the private subset row into public skill-path links.
 

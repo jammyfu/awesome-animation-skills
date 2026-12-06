@@ -7,6 +7,7 @@ Usage:
 """
 from __future__ import annotations
 
+import re
 import sys
 from functools import lru_cache
 
@@ -67,6 +68,8 @@ def license_badge(entry: dict, loc: dict) -> str:
         bits.append(f'**{loc["ui"]["status_unknown"]}**')
     elif status == "restrictive":
         bits.append(f'**{loc["ui"]["status_restrictive"]}**')
+    elif status == "api-only":
+        bits.append(f'**{loc["ui"]["status_api_only"]}**')
     if entry.get("copyleft"):
         bits.append(f'**{loc["ui"]["status_copyleft"]}**')
     if entry.get("repo_visibility") == "private":
@@ -92,10 +95,19 @@ def project_cell(entry: dict, lang: str) -> str:
     if note:
         lines.append(f"<br><sub>⚠ {note}</sub>")
     paths = entry.get("skill_paths") or []
-    if paths:
-        shown = ", ".join(f"`{p}`" for p in paths[:8])
-        extra = "" if len(paths) <= 8 else f" (+{len(paths) - 8})"
+    if lang == "en":
+        display_paths = [p for p in paths if not re.search(r"[\u4e00-\u9fff]", p)]
+    else:
+        display_paths = paths
+    if display_paths:
+        shown = ", ".join(f"`{p}`" for p in display_paths[:8])
+        extra = "" if len(display_paths) <= 8 else f" (+{len(display_paths) - 8})"
+        hidden = len(paths) - len(display_paths)
+        if hidden:
+            extra = (extra + f" (+{hidden} non-Latin path" + ("s" if hidden != 1 else "") + ")").strip()
         lines.append(f'<br><sub>{loc["ui"]["skill_paths"]}: {shown}{extra}</sub>')
+    elif paths:
+        lines.append(f'<br><sub>{loc["ui"]["skill_paths"]}: non-Latin paths on the source page</sub>')
     elif not entry.get("has_skill_md"):
         lines.append(f'<br><sub>{loc["ui"]["no_skill"]}</sub>')
     stars = entry.get("stars_observed")

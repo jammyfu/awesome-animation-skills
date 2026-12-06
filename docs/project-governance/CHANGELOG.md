@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-07
+
+- Catalog expansion from the parent-merged pr-ready list (Beijing verification date 2026-12-07): original 18 include rows kept unchanged; 287 new public rows added; 1 candidate dropped (GitHub 404).
+- Type-split tables preserved (skill / MCP / app-tool / library / model / design-adjacent). Lane star counts are a dated snapshot, not a quality ranking.
+- Regenerated five-language READMEs via `tools/render_readme.py`. Did not merge.
+
 ## 2026-12-06
 
 - First catalog scaffold: 18 include entries, five-language READMEs, CC0 + MEDIA_RIGHTS, verify/link tools, collection playbook, contribute skill.

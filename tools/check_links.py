@@ -80,11 +80,13 @@ def main() -> int:
             continue
         targets.add(e["url"])
         targets.add(e["license_source"])
+    excluded_urls = set()
     for item in load_excluded()["entries"]:
         if item["id"] in {"punchbox-video-studio"}:
             continue
         if item["url"].startswith("https://github.com/jammyfu/"):
             continue
+        excluded_urls.add(item["url"])
         targets.add(item["url"])
     with ThreadPoolExecutor(8) as ex:
         results = dict(zip(sorted(targets), ex.map(fetch, sorted(targets))))
@@ -94,7 +96,10 @@ def main() -> int:
         elif code == TIMEOUT:
             warnings.append(f"timeout {url}")
         elif code == 0 or code >= 400:
-            errors.append(f"{code or 'unreachable'} {url}")
+            if url in excluded_urls and code == 404:
+                warnings.append(f"excluded dead url {code} {url}")
+            else:
+                errors.append(f"{code or 'unreachable'} {url}")
     for e in data["entries"]:
         if e.get("repo_visibility") == "private":
             warnings.append(f"{e['id']}: skipped public reachability (repo_visibility=private)")
