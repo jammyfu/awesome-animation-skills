@@ -6,7 +6,7 @@
 
 ## 当前阶段
 
-Phase 1: Foundations（首批 18 条 + 校验）
+Phase 2: Coverage（首批 18 条保留；2026-12-07 批量扩容走 PR，先不合）
 
 ## 阶段路线
 

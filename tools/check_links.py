@@ -51,15 +51,31 @@ def fetch(url: str) -> int:
 
 
 def github_repo(full: str) -> dict:
-    req = urllib.request.Request(
-        f"https://api.github.com/repos/{full}",
-        headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
-    )
-    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    if tok:
-        req.add_header("Authorization", f"Bearer {tok}")
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    last_exc: Exception | None = None
+    for attempt in range(4):
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{full}",
+            headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
+        )
+        tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        if tok:
+            req.add_header("Authorization", f"Bearer {tok}")
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+        except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
+            last_exc = exc
+            if attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+    raise last_exc  # pragma: no cover
 
 
 def expected_unknown_visible() -> None:
@@ -80,11 +96,16 @@ def main() -> int:
             continue
         targets.add(e["url"])
         targets.add(e["license_source"])
+        preview_url = (e.get("preview") or {}).get("url")
+        if preview_url:
+            targets.add(preview_url)
+    excluded_urls = set()
     for item in load_excluded()["entries"]:
         if item["id"] in {"punchbox-video-studio"}:
             continue
         if item["url"].startswith("https://github.com/jammyfu/"):
             continue
+        excluded_urls.add(item["url"])
         targets.add(item["url"])
     with ThreadPoolExecutor(8) as ex:
         results = dict(zip(sorted(targets), ex.map(fetch, sorted(targets))))
@@ -94,7 +115,10 @@ def main() -> int:
         elif code == TIMEOUT:
             warnings.append(f"timeout {url}")
         elif code == 0 or code >= 400:
-            errors.append(f"{code or 'unreachable'} {url}")
+            if url in excluded_urls and code == 404:
+                warnings.append(f"excluded dead url {code} {url}")
+            else:
+                errors.append(f"{code or 'unreachable'} {url}")
     for e in data["entries"]:
         if e.get("repo_visibility") == "private":
             warnings.append(f"{e['id']}: skipped public reachability (repo_visibility=private)")

@@ -1,8 +1,8 @@
 # Image prompts / 配图说明
 
-The hero in `docs/images/` is original catalog identity art for this list. Third-party project previews are not stored here; rows link to the source page only. Display is not a redistribution license.
+The hero in `docs/images/` is original catalog identity art for this list. The catalog **Preview / 封面** column hotlinks each public GitHub repository's official social / Open Graph card (GitHub-generated default card or a maintainer-uploaded social preview). Those images are not copied into this repository. A table preview credits the source and is not a redistribution license. Private rows (CoderSkills) show a labeled empty cell instead of a leaked screenshot. Do not copy commercial demo MP4s or ads here, including from guiji-renoise-remake.
 
-`docs/images/` 里的头图是本目录原创标识。不在仓内存第三方项目预览；条目只链源页。展示不等于再分发许可。
+`docs/images/` 里的头图是本目录原创标识。主表 **封面 / Preview** 列热链各公开 GitHub 仓的官方 social / Open Graph 卡（GitHub 默认卡片或维护者上传的 social preview），不把第三方预览文件存进本仓。表内展示只注明出处，不等于再分发许可。私有行（CoderSkills）用标明「无公开预览」的空单元格，不泄露私有截图。禁止把商业演示 MP4/广告拷进本仓，包括 guiji-renoise-remake。
 
 - Tool / 工具: Codex CLI 0.162.1 built-in image_generation
 - Model / 模型: gpt-6.1-sol

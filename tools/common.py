@@ -13,7 +13,7 @@ LOCALES = ROOT / "data" / "locales"
 
 ALLOWED_TYPES = {"skill", "mcp", "app", "tool", "library", "model"}
 ALLOWED_TABLES = {"skill", "mcp", "app-tool", "library", "model", "design-adjacent"}
-ALLOWED_LICENSE_STATUS = {"clear", "unknown", "restrictive"}
+ALLOWED_LICENSE_STATUS = {"clear", "unknown", "restrictive", "api-only"}
 ALLOWED_VISIBILITY = {"public", "private"}
 TABLE_TYPE_RULES = {
     "skill": {"skill"},

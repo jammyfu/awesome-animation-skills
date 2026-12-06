@@ -1,5 +1,31 @@
 # WORKLOG.md
 
+## 2026-12-07 — Retry GitHub API 502 in check_links
+
+- `tools/check_links.py` retries GitHub repo metadata on 429/5xx and timeouts. CI failed once on a live `lgarbayo/product-walkthrough-video` 502; the catalog row is unchanged.
+
+## 2026-12-07 — Larger Preview / 封面 thumbnails
+
+- Renderer `PREVIEW_IMG_WIDTH` is 220 (sibling table convention was 160; showcases gallery cells use 220). Regenerated five-language READMEs. Did not merge.
+
+## 2026-12-07 — Codex P1 on PR #2
+
+- raea: type/table `app` / `app-tool`; skill path `skills/raea/SKILL.md` (submodule of shinyobjectz/raea-skills). Did not keep the CLI docs page as a fake skill package.
+- MoviePy: `license_status=clear`, MIT; removed api-only and paid-account copy. Regenerated READMEs. Did not merge.
+
+## 2026-12-07 — Preview / 封面 column
+
+- Added `preview` on every include row. Public GitHub repos hotlink `openGraphImageUrl` (official social/OG card). CoderSkills is `private-none` (no leaked screenshot). guiji-renoise-remake uses the GitHub default OG card only, not demo MP4s.
+- Preview is the first table column in all five languages, generated from `data/entries.json` via `tools/render_readme.py`. Updated MEDIA_RIGHTS.md and image-prompts.md. Did not merge. Did not open a second PR.
+
+## 2026-12-07 — PLAN-002 catalog expansion
+
+- Imported the 2026-12-07 pr-ready candidate list (288 includes) into `data/entries.json` without rewriting the original 18 rows (including unslop / impeccable / taste-skill / hallmark as design-adjacent).
+- Re-checked GitHub: 287 live public repos; dropped `phantontonyt/motion-design-skills` (HTTP 404). Did not add jammyfu/punchbox-video-studio. Did not recatalog ffmpeg.org or mrdoob/three.js.
+- Mixed packs (`freshtechbro/claudedesignskills`, `lemonface0309/charles-skills`) catalog only the animation/video subset, same idea as the CoderSkills video-subset row.
+- Unknown / NOASSERTION licenses stay `license_status=unknown`. `api-only` and AGPL restrictive rows kept as given. Star snapshots are not a quality ranking.
+- Recorded parent-rejected meta lists in `data/excluded.json`. Regenerated five-language READMEs. Did not merge. Did not open a second PR.
+
 ## 2026-12-06 — PLAN-001 first catalog
 
 - Re-verified live GitHub existence and SPDX for inventory `include=true` rows.

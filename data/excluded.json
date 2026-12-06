@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-07",
   "entries": [
     {
       "id": "vercel-labs-skills",
@@ -40,6 +40,76 @@
       "license_status": "unknown",
       "drop_reason": "Private repository. Must not appear as a public catalog entry.",
       "drop_reason_zh": "私有仓，无法作为公开整理条目再分发。"
+    },
+    {
+      "id": "zhuyansen-awesome-claude-video-skills",
+      "name": "zhuyansen/awesome-claude-video-skills",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "meta awesome list, not main-table skill/tool",
+      "drop_reason_zh": "父级合并已拒绝：元目录、通用合集或技能索引，不进主表。"
+    },
+    {
+      "id": "underleveledbuilder-awesome-short-drama-skills",
+      "name": "UnderleveledBuilder/awesome-short-drama-skills",
+      "url": "https://github.com/underleveledbuilder/awesome-short-drama-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "meta awesome list, not main-table skill/tool",
+      "drop_reason_zh": "父级合并已拒绝：元目录、通用合集或技能索引，不进主表。"
+    },
+    {
+      "id": "frankxai-awesome-motion-design-agent-skills",
+      "name": "frankxai/awesome-motion-design-agent-skills",
+      "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "meta awesome list, not main-table skill/tool",
+      "drop_reason_zh": "父级合并已拒绝：元目录、通用合集或技能索引，不进主表。"
+    },
+    {
+      "id": "vercel-labs-agent-skills",
+      "name": "vercel-labs/agent-skills (react-view-transitions)",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Parent-rejected: meta list, general monorepo, or skill index; not a main-table row.",
+      "drop_reason_zh": "通用 Vercel agent 技能合集，仅 react-view-transitions 与动画相邻，不作为动画 skill 整仓收录（同类：已排除 vercel-labs/skills）"
+    },
+    {
+      "id": "conardli-garden-skills",
+      "name": "ConardLi garden-skills (motion subset)",
+      "url": "https://github.com/conardli/garden-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Parent-rejected: meta list, general monorepo, or skill index; not a main-table row.",
+      "drop_reason_zh": "通用 garden 技能合集，动画只是子集，不整仓收录"
+    },
+    {
+      "id": "iart-ai-motion-skills",
+      "name": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Parent-rejected: meta list, general monorepo, or skill index; not a main-table row.",
+      "drop_reason_zh": "技能索引/目录仓（README+tools，本仓无 SKILL.md），不进主表；相关兄弟包已按各仓收录"
+    },
+    {
+      "id": "phantontonyt-motion-design-skills",
+      "name": "phantontonyt/motion-design-skills",
+      "url": "https://github.com/phantontonyt/motion-design-skills",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "unknown",
+      "drop_reason": "GitHub 404 on 2026-12-07 verification; URL is dead. Distinct from PHANTOMTONYT/motion-design-skills which remains included.",
+      "drop_reason_zh": "2026-12-07 复核时 GitHub 404，链接失效。与已收录的 PHANTOMTONYT/motion-design-skills 不是同一仓。"
     }
   ]
 }

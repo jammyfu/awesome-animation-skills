@@ -1,6 +1,6 @@
 # Awesome Animation Skills
 
-> A curated directory of 18 animation and short-form-video agent skills and closely related tools, split into 6 type tables, in English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean. A library or app is not a skill.
+> A curated directory of 305 animation and short-form-video agent skills and closely related tools, split into 6 type tables, in English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean. A library or app is not a skill.
 
 ## Scope and use rights
 
@@ -21,11 +21,11 @@ CC0 applies to this catalog's text, tables, docs and tools. It does not relicens
 
 ## Tables
 
-- Agent skills (animation / video): 6
-- MCP servers: 1
-- Apps and tools (some ship skills): 4
-- Libraries (not skills): 2
-- Models / post-production: 1
+- Agent skills (animation / video): 252
+- MCP servers: 6
+- Apps and tools (some ship skills): 22
+- Libraries (not skills): 17
+- Models / post-production: 4
 - Design-adjacent skills (UI taste / anti-slop): 4
 
 ## Data and provenance
@@ -39,4 +39,4 @@ CC0 applies to this catalog's text, tables, docs and tools. It does not relicens
 
 ## Interpretation limits
 
-GitHub stars are a dated cumulative snapshot, not recent growth. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.
+GitHub stars are a dated cumulative snapshot, not recent growth. The Preview column hotlinks official GitHub social/OG cards; display is not a media reuse grant. Private sources are labeled and are not public install targets. This file is optional navigation for tools that choose to read it. It does not guarantee indexing, search ranking or AI citations.

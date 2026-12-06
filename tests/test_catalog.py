@@ -16,22 +16,55 @@ class CatalogTests(unittest.TestCase):
     def setUp(self):
         self.data = load_entries()
 
-    def test_eighteen_include_entries(self):
-        self.assertEqual(len(self.data["entries"]), 18)
+    ORIGINAL_IDS = (
+        "ffmpeg-skill",
+        "anidoodle",
+        "emilkowalski-skills",
+        "guiji-renoise-remake",
+        "open-game-skills",
+        "coderskills-video-bundle",
+        "mcp-for-blender",
+        "hyperframes",
+        "openscreen",
+        "open-design",
+        "money-printer-turbo",
+        "remotion",
+        "threejs",
+        "real-esrgan",
+        "unslop",
+        "impeccable",
+        "taste-skill",
+        "hallmark",
+    )
+
+    def test_original_eighteen_still_present(self):
+        ids = {e["id"] for e in self.data["entries"]}
+        self.assertGreaterEqual(len(self.data["entries"]), 18)
+        for oid in self.ORIGINAL_IDS:
+            self.assertIn(oid, ids)
 
     def test_real_list_passes(self):
         self.assertEqual(check_list.run(), [])
 
     def test_counts_by_table(self):
         counts = {}
+        by_id = {e["id"]: e for e in self.data["entries"]}
         for e in self.data["entries"]:
             counts[e["table"]] = counts.get(e["table"], 0) + 1
-        self.assertEqual(counts["skill"], 6)
-        self.assertEqual(counts["mcp"], 1)
-        self.assertEqual(counts["app-tool"], 4)
-        self.assertEqual(counts["library"], 2)
-        self.assertEqual(counts["model"], 1)
-        self.assertEqual(counts["design-adjacent"], 4)
+        self.assertGreaterEqual(counts.get("skill", 0), 6)
+        self.assertGreaterEqual(counts.get("mcp", 0), 1)
+        self.assertGreaterEqual(counts.get("app-tool", 0), 4)
+        self.assertGreaterEqual(counts.get("library", 0), 2)
+        self.assertGreaterEqual(counts.get("model", 0), 1)
+        self.assertEqual(counts.get("design-adjacent", 0), 4)
+        self.assertEqual(by_id["ffmpeg-skill"]["table"], "skill")
+        self.assertEqual(by_id["mcp-for-blender"]["table"], "mcp")
+        self.assertEqual(by_id["hyperframes"]["table"], "app-tool")
+        self.assertEqual(by_id["shinyobjectz-raea"]["table"], "app-tool")
+        self.assertEqual(by_id["shinyobjectz-raea"]["type"], "app")
+        self.assertEqual(by_id["remotion"]["table"], "library")
+        self.assertEqual(by_id["real-esrgan"]["table"], "model")
+        self.assertEqual(by_id["unslop"]["table"], "design-adjacent")
 
     def test_libraries_are_not_skills(self):
         for e in self.data["entries"]:
@@ -39,10 +72,60 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(e["type"], "library")
                 self.assertEqual(e["table"], "library")
 
+    def test_raea_is_app_with_real_skill_package_path(self):
+        raea = next(e for e in self.data["entries"] if e["id"] == "shinyobjectz-raea")
+        self.assertEqual(raea["type"], "app")
+        self.assertEqual(raea["table"], "app-tool")
+        self.assertIn("skills/raea/SKILL.md", raea["skill_paths"])
+        self.assertNotIn("docs/manual/reference/cli/skill.md", raea["skill_paths"])
+        self.assertIn("not a skill", raea["en"].lower())
+
+    def test_moviepy_is_clear_mit_library(self):
+        moviepy = next(e for e in self.data["entries"] if e["id"] == "zulko-moviepy")
+        self.assertEqual(moviepy["type"], "library")
+        self.assertEqual(moviepy["table"], "library")
+        self.assertEqual(moviepy["license_status"], "clear")
+        self.assertEqual(moviepy["license_spdx"], "MIT")
+        self.assertFalse(moviepy.get("link_note"))
+        blob = " ".join(
+            str(moviepy.get(k) or "")
+            for k in ("en", "zh", "notes", "license_status")
+        ).lower()
+        self.assertNotIn("api-only", blob)
+        self.assertNotIn("paid account", blob)
+        self.assertNotIn("付费账号", blob)
+
     def test_design_adjacent_not_in_skill_table(self):
         ids = {e["id"] for e in self.data["entries"] if e["table"] == "design-adjacent"}
         self.assertEqual(ids, {"unslop", "impeccable", "taste-skill", "hallmark"})
         self.assertFalse(any(e["table"] == "skill" and "adjacent" in e.get("categories", []) for e in self.data["entries"]))
+
+    def test_preview_column_hotlinks_official_github_cards(self):
+        en = render_readme.render("en")
+        zh = render_readme.render("zh")
+        self.assertIn("| Preview | Project | License | What it is |", en)
+        self.assertIn("| 封面 | 项目 | 许可证 | 是什么 |", zh)
+        self.assertIn(f'width="{render_readme.PREVIEW_IMG_WIDTH}"', en)
+        self.assertGreater(render_readme.PREVIEW_IMG_WIDTH, 160)
+        self.assertLess(render_readme.PREVIEW_IMG_WIDTH, 400)
+        self.assertNotIn('width="160"', en)
+        self.assertIn("private source, no public preview", en.lower())
+        hosts = ("opengraph.githubassets.com", "repository-images.githubusercontent.com")
+        self.assertTrue(any(h in en for h in hosts))
+        for e in self.data["entries"]:
+            preview = e.get("preview") or {}
+            if e["id"] == "coderskills-video-bundle":
+                self.assertEqual(preview.get("kind"), "private-none")
+                self.assertIsNone(preview.get("url"))
+            else:
+                self.assertEqual(preview.get("kind"), "github-og")
+                url = preview.get("url") or ""
+                self.assertTrue(url.startswith("https://"))
+                self.assertTrue(any(h in url for h in hosts))
+        guiji = next(e for e in self.data["entries"] if e["id"] == "guiji-renoise-remake")
+        self.assertIn("opengraph.githubassets.com", guiji["preview"]["url"])
+        self.assertNotIn("raw.githubusercontent.com", guiji["preview"]["url"])
+        self.assertNotIn("raw.githubusercontent.com/10291124jcjc-dotcom/guiji-renoise-remake", en)
 
     def test_unknown_license_stays_unknown(self):
         guiji = next(e for e in self.data["entries"] if e["id"] == "guiji-renoise-remake")
