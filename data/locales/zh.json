@@ -1,0 +1,125 @@
+{
+  "ui": {
+    "title": "# Awesome Animation Skills",
+    "intro": "动画与短视频相关的 **Agent Skill** 精选目录，以及紧密相关的工具。按类型分表：库不是 skill。",
+    "blurb": "目录正文和本仓自写文档/工具为 CC0。第三方项目源码、模型权重和媒体仍用各自许可。若有预览，只注明出处，不暗示再分发权。",
+    "hero_alt": "Awesome Animation Skills 原创目录标识插画",
+    "hero_caption": "本仓原创目录标识。不是第三方画面、产品截图或再分发成片。",
+    "browse": "浏览表格",
+    "contribute_label": "参与贡献",
+    "contents": "## 目录",
+    "sort_note": "每张表内，公开 GitHub 条目按总星数排序（快照 {date}）。星数是有日期的累计值，不是近期增长或质量。私有或非 GitHub 来源没有可比较的公开指标。",
+    "mobile": "手机上可横向滑动表格，对比项目、许可和类型。",
+    "rules_h": "## 收录规则",
+    "cols": "| 项目 | 许可证 | 是什么 |",
+    "status_unknown": "存疑 / unknown",
+    "status_restrictive": "限制性许可",
+    "status_copyleft": "copyleft",
+    "status_private": "源仓私有",
+    "status_clear": "已核 SPDX",
+    "no_skill": "无 SKILL.md（不是 skill 包）",
+    "skill_paths": "Skill 路径",
+    "source_link": "只链源页（此处不复制预览）",
+    "stars": "GitHub ★ {n}",
+    "unknown_heat": "无比较用的公开星数",
+    "faq_heading": "## 常见问题",
+    "credits_h": "## 致谢",
+    "credits": "体例对齐 jammyfu 其他公开整理仓。描述按一手来源重写，不粘贴第三方 SKILL.md 正文。",
+    "contrib": "在 `data/entries.json` 增改条目，然后运行 `python3 tools/render_readme.py` 和 `python3 tools/verify.py`。见 [CONTRIBUTING.md](CONTRIBUTING.md)。",
+    "license": "目录正文/结构与本仓自写文档/工具：[CC0-1.0](LICENSE)。该放弃**不**覆盖所链第三方源码、权重或媒体。媒体政策：[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。",
+    "excluded_h": "## 主表故意不收",
+    "install_note": "若你已经选好公开 skill 包，可用通用安装器如 [vercel-labs/skills](https://github.com/vercel-labs/skills)（`npx skills`）。它是安装器，不是动画目录，故不进主表。",
+    "rights_h": "## 许可分层",
+    "img_from": "配图来自项目",
+    "via": "线索来自",
+    "expand": "展开其余 {count} 行",
+    "identity": "项目标识，不是效果预览",
+    "source": "打开源页",
+    "missing": "此处不复制预览 · 打开项目",
+    "list_scope": "",
+    "back": "返回总览",
+    "warn_line": "禁止把未授权商业成片、原片或对照 MP4 放进本仓。只链源页。`license_status=unknown` 必须保持 **存疑 / unknown**，verify 不得把它当成已核清 SPDX。",
+    "catalog_title": "# 目录：Awesome Animation Skills"
+  },
+  "rules": [
+    "按类型分表。Skill、MCP、应用/工具、库、模型不混成一张「全是 skill」。",
+    "每条第三方项目标自己的 SPDX 或自定义许可。本仓 CC0 只覆盖目录编排，不覆盖它们的代码。",
+    "许可 unknown 必须保持存疑 / unknown。verify.py 不得把它当成 clear。",
+    "除点名的 CoderSkills 子集行（标明私有、不是公开安装源）外，不收私有仓。punchbox-video-studio 不进表。",
+    "不 vendor Three.js、FFmpeg、Remotion 或其他上游整树。不粘贴第三方 SKILL.md 正文。",
+    "许可与存在性于 {date} 用 GitHub API 复核。条款会变，以源页为准。"
+  ],
+  "faq": [
+    [
+      "这里全是 agent skill 吗？",
+      "不是。只有第一张表和「设计相邻」附表是 skill。MCP、应用/工具、库、模型都按实际类型标注。"
+    ],
+    [
+      "本仓 CC0 等于把 Remotion 或别人的 SKILL.md 也 CC0 了？",
+      "不是。CC0 只覆盖本目录的文字、表格、文档和工具。请看每条链接的许可。Remotion 是免费+公司双许可；mcp-for-blender 是 GPL-3.0 copyleft。"
+    ],
+    [
+      "能不能把 guiji-renoise-remake 的演示 MP4 拷进来？",
+      "不能。该行是流程参考，许可存疑。禁止把商业原片或对照视频放进本仓。"
+    ],
+    [
+      "CoderSkills 是私有仓为什么还出现？",
+      "清单要求点名视频/动效子集。该行列出路径并标明源仓私有，不是公开克隆入口。punchbox-video-studio 不收录。"
+    ]
+  ],
+  "tables": {
+    "skill": "Agent Skill（动画 / 视频）",
+    "mcp": "MCP",
+    "app-tool": "应用 / 工具（部分附带 skill）",
+    "library": "库（不是 skill）",
+    "model": "模型 / 后期",
+    "design-adjacent": "设计相邻 Skill（UI 审美 / 反 slop）"
+  },
+  "table_notes": {
+    "skill": "只收真正的 agent skill。库、应用和模型见后面的表，不混进本表。",
+    "mcp": "MCP 服务 / 插件，不是 SKILL.md 技能包。",
+    "app-tool": "剪辑器、录屏应用和流水线。仓内可能带 skill，但项目本身不是 skill。",
+    "library": "动画 / 视频相关库的附表。不要把它们当成 agent skill。",
+    "model": "超分 / 修复模型，不是 agent skill。",
+    "design-adjacent": "主战场是 UI 审美和反 AI slop，不是视频时间线引擎，也不写成「动画 skill」。"
+  },
+  "entries": {
+    "ffmpeg-skill": "给 coding agent 用的本地视频剪辑 skill：41 个 FFmpeg 工具合同 + MCP；裁剪、字幕、 reframing、响度、平台导出，无云端密钥。",
+    "anidoodle": "把插画/循环动画/发布片写成可复现代码；Claude/Codex 插件形态，含 anidoodle SKILL.md 与引擎。",
+    "emilkowalski-skills": "设计师/工程师向 skill 包：animate、choreograph、animation-performance/vocabulary、improve/review/remove-animations 等。偏 Web/UI 动效，不是 FFmpeg 剪辑。",
+    "guiji-renoise-remake": "Codex + Renoise MCP 带货短视频复刻流程。无公开 LICENSE（许可存疑）。禁止把仓内他人商业原片/成片复制进本整理仓，只链源页。",
+    "open-game-skills": "用 coding agent 做游戏的可复用 skills（手感、战斗、相机、引擎适配等）与可运行示例。偏游戏动画/手感，与短视频剪辑不同轨。",
+    "coderskills-video-bundle": "jammyfu 生产级 Agent Skills 库中的视频/动效子集：plain-talk-ai-video、punchbox-motion/element-authoring、video-platform-ops、drama-*、transcript-timeline、scene-cards 等。源仓目前为私有，本行只点名路径，不是公开克隆入口。本整理仓与这些 skill 不是同一交付。",
+    "mcp-for-blender": "社区 Blender 插件：用任意 LLM 经 MCP 操控 Blender 搭 3D 场景（非 Blender 官方）。GPL-3.0 copyleft。",
+    "hyperframes": "开源 AI 视频编辑器：写 HTML/动效后渲染 MP4；带 Claude/Codex/Cursor 插件与多套 agent skills。主体是工具，不是单一 skill。",
+    "openscreen": "开源 GPU 加速录屏/演示片工具（Win/macOS/Linux）；附 openscreen-capture/demo/motion/effects 等 agent skills。这是应用，不是 skill。",
+    "open-design": "本地优先的协作 AI 设计工作区，可做 motion/原型/站点/演示/图视频；含 design-templates 与贡献向 skills。是应用，勿整仓当单一 skill。",
+    "money-printer-turbo": "按主题/关键词自动化生成高清短视频的工作流工具；仓内 docs/skill/SKILL.md。类型是 tool，不是 skill。注意上游推广/赞助内容。",
+    "remotion": "用 React 程序化做视频。源码可见，但超规模营利公司需付费 Company License（限制性双许可）。GitHub SPDX 为 NOASSERTION。不是 skill。",
+    "threejs": "浏览器端 JavaScript 3D 库（WebGL/WebGPU），动画相关基础设施。不是 agent skill。本仓不 vendor Three.js。",
+    "real-esrgan": "实用图像/视频超分与修复算法实现。是模型/工具，不是 agent skill。上游较久未推（2024-08），但仍是常用后期项。",
+    "unslop": "Claude skill：把看起来像 AI 乱生成的 UI 改成像样的设计界面。偏 UI/设计打磨，不是剪辑/动画引擎。",
+    "impeccable": "给 coding agent 的设计词汇 skill：打磨/加胆/评审/审计，抓 AI slop；参考文档含 animate 等。主战场是 UI/设计，不是剪片。",
+    "taste-skill": "给 coding agent 装审美：艺术指导、参考图、浏览器检查，避免千篇一律 AI 页。不是动画引擎。",
+    "hallmark": "反 AI slop 设计 skill，面向 Claude Code / Cursor / Codex。设计相邻，不是视频时间线引擎。"
+  },
+  "link_notes": {
+    "guiji-renoise-remake": "许可存疑（无 LICENSE）。禁止复制商业演示成片。",
+    "coderskills-video-bundle": "源仓目前为私有。此处只列出 skill 路径，不是公开安装源。",
+    "mcp-for-blender": "GPL-3.0 copyleft。与专有管线结合时需履行源码义务。",
+    "remotion": "限制性双许可：个人/小团队免费；超过规模阈值需 Company License。",
+    "unslop": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。",
+    "impeccable": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。",
+    "taste-skill": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。",
+    "hallmark": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+  },
+  "license_summaries": {
+    "MIT": "可商用、可修改；保留必要版权与许可声明",
+    "Apache-2.0": "可商用、可修改；保留必要版权与许可声明",
+    "NO LICENSE": "存疑 / unknown：GitHub 上无 LICENSE 文件",
+    "GPL-3.0": "Copyleft：分发受许可代码须按要求开源",
+    "Remotion License (dual free/company)": "限制性双许可：个人/小团队免费；超过规模阈值需 Company License",
+    "BSD-3-Clause": "可商用、可修改；保留必要版权与许可声明",
+    "CC-BY-4.0": "可商用，须署名"
+  }
+}

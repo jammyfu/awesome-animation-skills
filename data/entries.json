@@ -1,0 +1,644 @@
+{
+  "verified_on": "2026-12-06",
+  "seed_post": "https://x.com/CoderDaMing/status/2129492592379453764",
+  "repository": "jammyfu/awesome-animation-skills",
+  "tables": [
+    {
+      "id": "skill",
+      "en": "Agent skills (animation / video)",
+      "zh": "Agent Skill（动画 / 视频）",
+      "zh-TW": "Agent Skill（動畫 / 影片）",
+      "ja": "エージェントスキル（アニメーション / 動画）",
+      "ko": "에이전트 스킬(애니메이션 / 영상)",
+      "note_en": "Only rows that are actually agent skills. Libraries, apps and models are in later tables.",
+      "note_zh": "只收真正的 agent skill。库、应用和模型见后面的表，不混进本表。"
+    },
+    {
+      "id": "mcp",
+      "en": "MCP servers",
+      "zh": "MCP",
+      "zh-TW": "MCP 伺服器",
+      "ja": "MCP サーバー",
+      "ko": "MCP 서버",
+      "note_en": "Model Context Protocol servers and plugins, not SKILL.md packages.",
+      "note_zh": "MCP 服务 / 插件，不是 SKILL.md 技能包。"
+    },
+    {
+      "id": "app-tool",
+      "en": "Apps and tools (some ship skills)",
+      "zh": "应用 / 工具（部分附带 skill）",
+      "zh-TW": "應用 / 工具（部分附帶 skill）",
+      "ja": "アプリ / ツール（一部は skill 同梱）",
+      "ko": "앱 / 도구(일부는 스킬 포함)",
+      "note_en": "Video editors, capture apps and pipelines. They may include agent skills, but the project itself is not a skill.",
+      "note_zh": "剪辑器、录屏应用和流水线。仓内可能带 skill，但项目本身不是 skill。"
+    },
+    {
+      "id": "library",
+      "en": "Libraries (not skills)",
+      "zh": "库（不是 skill）",
+      "zh-TW": "函式庫（不是 skill）",
+      "ja": "ライブラリ（スキルではない）",
+      "ko": "라이브러리(스킬 아님)",
+      "note_en": "Appendix of animation/video libraries. Do not treat these as agent skills.",
+      "note_zh": "动画 / 视频相关库的附表。不要把它们当成 agent skill。"
+    },
+    {
+      "id": "model",
+      "en": "Models / post-production",
+      "zh": "模型 / 后期",
+      "zh-TW": "模型 / 後製",
+      "ja": "モデル / ポストプロセス",
+      "ko": "모델 / 후처리",
+      "note_en": "Restoration and super-resolution models, not agent skills.",
+      "note_zh": "超分 / 修复模型，不是 agent skill。"
+    },
+    {
+      "id": "design-adjacent",
+      "en": "Design-adjacent skills (UI taste / anti-slop)",
+      "zh": "设计相邻 Skill（UI 审美 / 反 slop）",
+      "zh-TW": "設計相鄰 Skill（UI 品味 / 反 slop）",
+      "ja": "デザイン隣接スキル（UI の味 / 反スロップ）",
+      "ko": "디자인 인접 스킬(UI 취향 / 반슬롭)",
+      "note_en": "These improve UI taste and fight generic AI look. They are not video timeline engines and are not listed as animation skills.",
+      "note_zh": "主战场是 UI 审美和反 AI slop，不是视频时间线引擎，也不写成「动画 skill」。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ffmpeg-skill",
+      "name": "FFmpeg Skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "video-editing",
+        "ffmpeg",
+        "mcp",
+        "captions",
+        "local"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/kajisho5/ffmpeg-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md",
+        "skills/ffmpeg-skill"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 14660,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Local video-editing skill for coding agents: 41 FFmpeg tool contracts plus MCP. Cut, captions, reframing, loudness and platform export with no cloud keys.",
+      "zh": "给 coding agent 用的本地视频剪辑 skill：41 个 FFmpeg 工具合同 + MCP；裁剪、字幕、 reframing、响度、平台导出，无云端密钥。",
+      "notes": "Core skill. Do not confuse with upstream FFmpeg."
+    },
+    {
+      "id": "anidoodle",
+      "name": "anidoodle",
+      "url": "https://github.com/alexgreensh/anidoodle",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "creative-coding",
+        "motion-graphics",
+        "illustration",
+        "launch-video",
+        "agent-skills"
+      ],
+      "license": "Apache-2.0",
+      "license_spdx": "Apache-2.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/alexgreensh/anidoodle/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/anidoodle/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 2828,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Turns illustration, looped motion and launch videos into reproducible code. Ships as Claude/Codex plugins with an anidoodle SKILL.md and engine.",
+      "zh": "把插画/循环动画/发布片写成可复现代码；Claude/Codex 插件形态，含 anidoodle SKILL.md 与引擎。",
+      "notes": "True motion-oriented agent skill/plugin."
+    },
+    {
+      "id": "emilkowalski-skills",
+      "name": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "ui-animation",
+        "motion",
+        "choreography",
+        "web",
+        "agent-skills"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/animate/SKILL.md",
+        "skills/choreograph/SKILL.md",
+        "skills/animation-performance/SKILL.md",
+        "skills/animation-vocabulary/SKILL.md",
+        "skills/improve-animations/SKILL.md",
+        "skills/review-animations/SKILL.md",
+        "skills/remove-animations/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 63173,
+      "stars_observed_at": "2026-12-06",
+      "source": "search",
+      "en": "Designer/engineer skill pack: animate, choreograph, animation-performance/vocabulary, plus improve/review/remove-animations. Web/UI motion, not FFmpeg editing.",
+      "zh": "设计师/工程师向 skill 包：animate、choreograph、animation-performance/vocabulary、improve/review/remove-animations 等。偏 Web/UI 动效，不是 FFmpeg 剪辑。",
+      "notes": "Web/UI motion skills."
+    },
+    {
+      "id": "guiji-renoise-remake",
+      "name": "guiji-renoise-remake",
+      "url": "https://github.com/10291124jcjc-dotcom/guiji-renoise-remake",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "short-video-remake",
+        "commerce",
+        "renoise",
+        "codex"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/10291124jcjc-dotcom/guiji-renoise-remake",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 32,
+      "stars_observed_at": "2026-12-06",
+      "source": "prior-discussion",
+      "asset_warning": "no-commercial-demo-copy",
+      "en": "Codex + Renoise MCP workflow for commerce short-video remakes: check source/product, character sheets, quote, generate, side-by-side export. License unknown. Do not copy commercial demo assets from that repo.",
+      "zh": "Codex + Renoise MCP 带货短视频复刻流程。无公开 LICENSE（许可存疑）。禁止把仓内他人商业原片/成片复制进本整理仓，只链源页。",
+      "notes": "No LICENSE file. Link the source; never copy commercial footage.",
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not copy commercial demo assets.",
+        "zh": "许可存疑（无 LICENSE）。禁止复制商业演示成片。"
+      }
+    },
+    {
+      "id": "open-game-skills",
+      "name": "open-game-skills",
+      "url": "https://github.com/jammyfu/open-game-skills",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "game-feel",
+        "game-animation",
+        "engines",
+        "agent-skills"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/jammyfu/open-game-skills/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/SKILL.md",
+        "skills/"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 28,
+      "stars_observed_at": "2026-12-06",
+      "source": "search",
+      "en": "Reusable coding-agent skills for games: feel, combat, camera, engine adapters and runnable examples. Game animation, not short-form editing.",
+      "zh": "用 coding agent 做游戏的可复用 skills（手感、战斗、相机、引擎适配等）与可运行示例。偏游戏动画/手感，与短视频剪辑不同轨。",
+      "notes": "jammyfu public repo."
+    },
+    {
+      "id": "coderskills-video-bundle",
+      "name": "CoderSkills (video / motion subset)",
+      "url": "https://github.com/jammyfu/CoderSkills",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "video-ops",
+        "motion-authoring",
+        "drama",
+        "voiceover",
+        "jammyfu"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/jammyfu/CoderSkills/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/plain-talk-ai-video",
+        "skills/punchbox-motion-authoring",
+        "skills/punchbox-element-authoring",
+        "skills/video-platform-ops",
+        "skills/drama-series-commentary-builder",
+        "skills/drama-subtitle-ocr",
+        "skills/kimi-drama-script",
+        "skills/viral-drama-voiceover-builder",
+        "skills/transcript-timeline",
+        "skills/scene-cards"
+      ],
+      "repo_visibility": "private",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-06",
+      "source": "search",
+      "en": "Named video/motion subset inside jammyfu's production Agent Skills library. The source repository is currently private, so this row names skill paths; it is not a public clone or install target. Not the same deliverable as this catalog.",
+      "zh": "jammyfu 生产级 Agent Skills 库中的视频/动效子集：plain-talk-ai-video、punchbox-motion/element-authoring、video-platform-ops、drama-*、transcript-timeline、scene-cards 等。源仓目前为私有，本行只点名路径，不是公开克隆入口。本整理仓与这些 skill 不是同一交付。",
+      "notes": "Private monorepo; list skill names only. Do not treat the whole CoderSkills tree as animation skills.",
+      "link_note": {
+        "en": "Source repository is currently private. Skill paths named for maintainers; not a public install source.",
+        "zh": "源仓目前为私有。此处只列出 skill 路径，不是公开安装源。"
+      }
+    },
+    {
+      "id": "mcp-for-blender",
+      "name": "Blender MCP (mcp-for-blender)",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "3d",
+        "blender",
+        "mcp",
+        "llm-control"
+      ],
+      "license": "GPL-3.0",
+      "license_spdx": "GPL-3.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/ahujasid/mcp-for-blender/blob/main/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": true,
+      "stars_observed": 37557,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Community Blender addon: drive Blender over MCP from any LLM to build 3D scenes. Not official Blender. GPL-3.0 copyleft.",
+      "zh": "社区 Blender 插件：用任意 LLM 经 MCP 操控 Blender 搭 3D 场景（非 Blender 官方）。GPL-3.0 copyleft。",
+      "notes": "MCP/plugin, not a SKILL.md skill.",
+      "link_note": {
+        "en": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+        "zh": "GPL-3.0 copyleft。与专有管线结合时需履行源码义务。"
+      }
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "type": "tool",
+      "table": "app-tool",
+      "categories": [
+        "video-editor",
+        "html-to-video",
+        "agent-skills",
+        "remake"
+      ],
+      "license": "Apache-2.0",
+      "license_spdx": "Apache-2.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/hyperframes",
+        "skills/reverse-any-video",
+        "skills/slideshow",
+        "skills/remotion-to-hyperframes"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 96546,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Open-source AI video editor: write HTML/motion, render MP4. Ships Claude/Codex/Cursor plugins and agent skills (captions, changelog videos, motion doctrine). This row is a tool, not a skill.",
+      "zh": "开源 AI 视频编辑器：写 HTML/动效后渲染 MP4；带 Claude/Codex/Cursor 插件与多套 agent skills。主体是工具，不是单一 skill。",
+      "notes": "App/tool that includes skills."
+    },
+    {
+      "id": "openscreen",
+      "name": "OpenScreen",
+      "url": "https://github.com/getopenscreen/openscreen",
+      "type": "app",
+      "table": "app-tool",
+      "categories": [
+        "screen-recording",
+        "demo-video",
+        "agent-skills",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/getopenscreen/openscreen/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "plugin/skills/openscreen-capture",
+        "plugin/skills/openscreen-demo",
+        "plugin/skills/openscreen-motion",
+        "plugin/skills/openscreen-effects"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 8925,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Open-source GPU-accelerated screen recorder / demo-video app (Windows/macOS/Linux) with openscreen-capture/demo/motion/effects agent skills. An app, not a skill.",
+      "zh": "开源 GPU 加速录屏/演示片工具（Win/macOS/Linux）；附 openscreen-capture/demo/motion/effects 等 agent skills。这是应用，不是 skill。",
+      "notes": "App plus plugin skills."
+    },
+    {
+      "id": "open-design",
+      "name": "Open Design",
+      "url": "https://github.com/nexu-io/open-design",
+      "type": "app",
+      "table": "app-tool",
+      "categories": [
+        "design-workspace",
+        "motion",
+        "prototyping",
+        "agent-skills"
+      ],
+      "license": "Apache-2.0",
+      "license_spdx": "Apache-2.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/nexu-io/open-design/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "design-templates"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 111269,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Local-first collaborative AI design workspace for motion, prototypes, sites, decks and graphic video. Includes design-templates and contribution skills. An app, not a single skill.",
+      "zh": "本地优先的协作 AI 设计工作区，可做 motion/原型/站点/演示/图视频；含 design-templates 与贡献向 skills。是应用，勿整仓当单一 skill。",
+      "notes": "Large design app."
+    },
+    {
+      "id": "money-printer-turbo",
+      "name": "MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "type": "tool",
+      "table": "app-tool",
+      "categories": [
+        "short-video-generation",
+        "automation",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/harry0703/MoneyPrinterTurbo/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "docs/skill/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 147868,
+      "stars_observed_at": "2026-12-06",
+      "source": "search",
+      "en": "Workflow tool that auto-builds HD short videos from a topic/keyword. Ships docs/skill/SKILL.md. Type=tool; promotional/sponsor content may appear upstream.",
+      "zh": "按主题/关键词自动化生成高清短视频的工作流工具；仓内 docs/skill/SKILL.md。类型是 tool，不是 skill。注意上游推广/赞助内容。",
+      "notes": "Pipeline/tool with a skill doc."
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "type": "library",
+      "table": "library",
+      "categories": [
+        "programmatic-video",
+        "react",
+        "agentic-video"
+      ],
+      "license": "Remotion License (dual free/company)",
+      "license_spdx": "NOASSERTION",
+      "license_status": "restrictive",
+      "license_source": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
+      "has_skill_md": true,
+      "skill_paths": [
+        ".agents/skills"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 77973,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Programmatic video with React. Source is visible, but for-profit orgs above the free-license size need a paid Company License. GitHub SPDX is NOASSERTION. Not a skill.",
+      "zh": "用 React 程序化做视频。源码可见，但超规模营利公司需付费 Company License（限制性双许可）。GitHub SPDX 为 NOASSERTION。不是 skill。",
+      "notes": "Restrictive dual license. In-repo .agents/skills are mostly Remotion maintenance, not a generic editor skill.",
+      "link_note": {
+        "en": "Restrictive dual license: free for individuals/small orgs; Company License required above the size threshold.",
+        "zh": "限制性双许可：个人/小团队免费；超过规模阈值需 Company License。"
+      }
+    },
+    {
+      "id": "threejs",
+      "name": "Three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "type": "library",
+      "table": "library",
+      "categories": [
+        "3d",
+        "webgl",
+        "webgpu"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 120462,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "JavaScript 3D library for the browser (WebGL/WebGPU). Animation infrastructure, not an agent skill. This catalog does not vendor Three.js.",
+      "zh": "浏览器端 JavaScript 3D 库（WebGL/WebGPU），动画相关基础设施。不是 agent skill。本仓不 vendor Three.js。",
+      "notes": "Related library appendix only."
+    },
+    {
+      "id": "real-esrgan",
+      "name": "Real-ESRGAN",
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "type": "model",
+      "table": "model",
+      "categories": [
+        "super-resolution",
+        "video-restoration",
+        "post"
+      ],
+      "license": "BSD-3-Clause",
+      "license_spdx": "BSD-3-Clause",
+      "license_status": "clear",
+      "license_source": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 37982,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Practical image/video super-resolution and restoration. A model/tool, not an agent skill. Upstream last pushed 2024-08; still a common post step.",
+      "zh": "实用图像/视频超分与修复算法实现。是模型/工具，不是 agent skill。上游较久未推（2024-08），但仍是常用后期项。",
+      "notes": "Model/post appendix."
+    },
+    {
+      "id": "unslop",
+      "name": "unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "type": "skill",
+      "table": "design-adjacent",
+      "categories": [
+        "design",
+        "anti-slop",
+        "ui",
+        "adjacent"
+      ],
+      "license": "CC-BY-4.0",
+      "license_spdx": "CC-BY-4.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/heydamir/unslop/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/unslop/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 26813,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Claude skill that rewrites AI-looking UI into credible interface design. UI taste, not a video editor.",
+      "zh": "Claude skill：把看起来像 AI 乱生成的 UI 改成像样的设计界面。偏 UI/设计打磨，不是剪辑/动画引擎。",
+      "notes": "Design-adjacent; do not rewrite as an animation skill.",
+      "link_note": {
+        "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+        "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      }
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "type": "skill",
+      "table": "design-adjacent",
+      "categories": [
+        "design",
+        "anti-slop",
+        "animate",
+        "critique",
+        "adjacent"
+      ],
+      "license": "Apache-2.0",
+      "license_spdx": "Apache-2.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/pbakaus/impeccable/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        ".agents/skills/impeccable"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 122853,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Design-vocabulary skill for coding agents: polish, courage, review, audit, catch AI slop. References include animate. UI/design, not film editing.",
+      "zh": "给 coding agent 的设计词汇 skill：打磨/加胆/评审/审计，抓 AI slop；参考文档含 animate 等。主战场是 UI/设计，不是剪片。",
+      "notes": "Design-adjacent.",
+      "link_note": {
+        "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+        "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      }
+    },
+    {
+      "id": "taste-skill",
+      "name": "Taste Skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "type": "skill",
+      "table": "design-adjacent",
+      "categories": [
+        "design",
+        "art-direction",
+        "anti-slop",
+        "adjacent"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/taste-skill/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 126290,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Installs taste for coding agents: art direction, references, browser checks, less generic AI pages. Not an animation engine.",
+      "zh": "给 coding agent 装审美：艺术指导、参考图、浏览器检查，避免千篇一律 AI 页。不是动画引擎。",
+      "notes": "Design-adjacent.",
+      "link_note": {
+        "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+        "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      }
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "type": "skill",
+      "table": "design-adjacent",
+      "categories": [
+        "design",
+        "anti-slop",
+        "adjacent"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Nutlope/hallmark/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/hallmark/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 67643,
+      "stars_observed_at": "2026-12-06",
+      "source": "seed-post",
+      "en": "Anti-AI-slop design skill for Claude Code / Cursor / Codex. Design-adjacent, not a video timeline engine.",
+      "zh": "反 AI slop 设计 skill，面向 Claude Code / Cursor / Codex。设计相邻，不是视频时间线引擎。",
+      "notes": "Design-adjacent.",
+      "link_note": {
+        "en": "Design-adjacent: UI taste / anti-slop, not a video timeline engine.",
+        "zh": "设计相邻：UI 审美 / 反 slop，不是视频时间线引擎。"
+      }
+    }
+  ],
+  "discovery": {
+    "hero": "docs/images/hero-animation-skills.webp"
+  }
+}

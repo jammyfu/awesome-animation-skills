@@ -1,0 +1,10 @@
+{
+  "tool": "Codex CLI 0.162.1 built-in image_generation",
+  "model": "gpt-6.1-sol",
+  "date": "2026-12-07",
+  "style": "stylized cinematic animation-studio illustration; original catalog identity; no third-party frames",
+  "images": {
+    "docs/images/hero-animation-skills.webp": "Use case: stylized-concept. Asset type: original hero illustration for the GitHub project Awesome Animation Skills, wide 2.5:1 cinematic banner. Create a beautiful, art-directed animation-studio moment, not a generic infographic or template. A faceless geometric mannequin made of simple blocks is mid-stride in an onion-skin run cycle: several overlapping motion poses in warm coral and cream, with a glowing keyframe timeline ribbon and six film-cell windows showing abstract motion arcs, easing curves, and a tiny camera crane — no product UI from real apps. Strong silhouettes, generous breathing room, polished directional lighting, rich midnight indigo backdrop with coral, gold and electric mint accents. A clear central focal point. Text verbatim: \"Awesome Animation Skills\" in huge confident beautifully rendered cream display lettering across the upper left/center, perfectly spelled, easy to read even as a small README banner. No other text except maybe a small diegetic clapper slate that says \"SKILL\". No logos, no watermarks, no third-party brand marks (no FFmpeg, Remotion, Three.js, Blender, HeyGen, OpenAI, Claude, or social network logos), no real people or recognizable public figures, no footage stills. Title occupies about upper quarter; scene below. Keep every important element within a safe inset margin so no cropping. Full-bleed artwork, opaque background, no border. Landscape, approximately 1600 by 640.",
+    "docs/images/hero-timeline.svg": "Original catalog identity: dark grid, six film cells, colored motion arc, six diamond keyframes. Not a product screenshot. No third-party logos or footage."
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "ui": {
+    "title": "# Awesome Animation Skills",
+    "intro": "動畫與短影音相關的 **Agent Skill** 精選目錄，以及緊密相關的工具。依類型分表：函式庫不是 skill。",
+    "blurb": "目錄正文與本倉自寫文件／工具為 CC0。第三方專案原始碼、模型權重與媒體仍用各自授權。若有預覽，只註明出處，不暗示再散布權。",
+    "hero_alt": "Awesome Animation Skills 原創目錄識別插畫",
+    "hero_caption": "本倉原創目錄識別。不是第三方畫面、產品截圖或再散布成片。",
+    "browse": "瀏覽表格",
+    "contribute_label": "參與貢獻",
+    "contents": "## 目錄",
+    "sort_note": "每張表內，公開 GitHub 條目依總星數排序（快照 {date}）。星數是有日期的累計值，不是近期成長或品質。私有或非 GitHub 來源沒有可比較的公開指標。",
+    "mobile": "手機上可橫向滑動表格，比較專案、授權與類型。",
+    "rules_h": "## 收錄規則",
+    "cols": "| 專案 | 授權 | 是什麼 |",
+    "status_unknown": "存疑 / unknown",
+    "status_restrictive": "限制性授權",
+    "status_copyleft": "copyleft",
+    "status_private": "來源倉私有",
+    "status_clear": "已核 SPDX",
+    "no_skill": "無 SKILL.md（不是 skill 套件）",
+    "skill_paths": "Skill 路徑",
+    "source_link": "只連來源頁（此處不複製預覽）",
+    "stars": "GitHub ★ {n}",
+    "unknown_heat": "無比較用的公開星數",
+    "faq_heading": "## 常見問題",
+    "credits_h": "## 致謝",
+    "credits": "體例對齊 jammyfu 其他公開整理倉。描述依一手來源重寫，不貼上第三方 SKILL.md 正文。",
+    "contrib": "在 `data/entries.json` 增改條目，然後執行 `python3 tools/render_readme.py` 與 `python3 tools/verify.py`。見 [CONTRIBUTING.md](CONTRIBUTING.md)。",
+    "license": "目錄正文／結構與本倉自寫文件／工具：[CC0-1.0](LICENSE)。該放棄**不**覆蓋所連第三方原始碼、權重或媒體。媒體政策：[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。",
+    "excluded_h": "## 主表故意不收",
+    "install_note": "若你已選好公開 skill 套件，可用通用安裝器如 [vercel-labs/skills](https://github.com/vercel-labs/skills)（`npx skills`）。它是安裝器，不是動畫目錄，故不進主表。",
+    "rights_h": "## 授權分層",
+    "img_from": "配圖來自專案",
+    "via": "線索來自",
+    "expand": "展開其餘 {count} 列",
+    "identity": "專案識別，不是效果預覽",
+    "source": "開啟來源頁",
+    "missing": "此處不複製預覽 · 開啟專案",
+    "list_scope": "",
+    "back": "返回總覽",
+    "warn_line": "禁止把未授權商業成片、原片或對照 MP4 放進本倉。只連來源頁。`license_status=unknown` 必須保持 **存疑 / unknown**，verify 不得把它當成已核清 SPDX。",
+    "catalog_title": "# 目錄：Awesome Animation Skills"
+  },
+  "rules": [
+    "依類型分表。Skill、MCP、應用／工具、函式庫、模型不混成一張「全是 skill」。",
+    "每條第三方專案標自己的 SPDX 或自訂授權。本倉 CC0 只覆蓋目錄編排，不覆蓋它們的程式碼。",
+    "授權 unknown 必須保持存疑／unknown。verify.py 不得把它當成 clear。",
+    "除點名的 CoderSkills 子集列（標明私有、不是公開安裝來源）外，不收私有倉。punchbox-video-studio 不進表。",
+    "不 vendor Three.js、FFmpeg、Remotion 或其他上游整樹。不貼上第三方 SKILL.md 正文。",
+    "授權與存在性於 {date} 用 GitHub API 覆核。條款會變，以來源頁為準。"
+  ],
+  "faq": [
+    [
+      "這裡全是 agent skill 嗎？",
+      "不是。只有第一張表與「設計相鄰」附表是 skill。MCP、應用／工具、函式庫、模型都依實際類型標註。"
+    ],
+    [
+      "本倉 CC0 等於把 Remotion 或別人的 SKILL.md 也 CC0 了？",
+      "不是。CC0 只覆蓋本目錄的文字、表格、文件與工具。請看每條連結的授權。Remotion 是免費＋公司雙授權；mcp-for-blender 是 GPL-3.0 copyleft。"
+    ],
+    [
+      "能不能把 guiji-renoise-remake 的演示 MP4 拷進來？",
+      "不能。該列是流程參考，授權存疑。禁止把商業原片或對照影片放進本倉。"
+    ],
+    [
+      "CoderSkills 是私有倉為什麼還出現？",
+      "清單要求點名影片／動效子集。該列列出路徑並標明來源倉私有，不是公開克隆入口。punchbox-video-studio 不收錄。"
+    ]
+  ],
+  "tables": {
+    "skill": "Agent Skill（動畫 / 影片）",
+    "mcp": "MCP 伺服器",
+    "app-tool": "應用 / 工具（部分附帶 skill）",
+    "library": "函式庫（不是 skill）",
+    "model": "模型 / 後製",
+    "design-adjacent": "設計相鄰 Skill（UI 品味 / 反 slop）"
+  },
+  "table_notes": {
+    "skill": "只收真正的 agent skill。函式庫、應用與模型見後面的表，不混進本表。",
+    "mcp": "MCP 服務／外掛，不是 SKILL.md 技能套件。",
+    "app-tool": "剪輯器、錄影應用與流水線。倉內可能帶 skill，但專案本身不是 skill。",
+    "library": "動畫／影片相關函式庫的附表。不要把它們當成 agent skill。",
+    "model": "超解析／修復模型，不是 agent skill。",
+    "design-adjacent": "主戰場是 UI 品味與反 AI slop，不是影片時間軸引擎，也不寫成「動畫 skill」。"
+  },
+  "entries": {
+    "ffmpeg-skill": "給 coding agent 用的本機影片剪輯 skill：41 個 FFmpeg 工具合約 + MCP；裁剪、字幕、 reframing、響度、平台匯出，無需雲端金鑰。",
+    "anidoodle": "把插畫／循環動畫／發布片寫成可復現程式碼；Claude/Codex 外掛形態，含 anidoodle SKILL.md 與引擎。",
+    "emilkowalski-skills": "設計師／工程師向 skill 包：animate、choreograph、animation-performance/vocabulary、improve/review/remove-animations 等。偏 Web/UI 動效，不是 FFmpeg 剪輯。",
+    "guiji-renoise-remake": "Codex + Renoise MCP 帶貨短影音復刻流程。無公開 LICENSE（授權存疑）。禁止把倉內他人商業原片／成片複製進本整理倉，只連來源頁。",
+    "open-game-skills": "用 coding agent 做遊戲的可重用 skills（手感、戰鬥、相機、引擎適配等）與可執行範例。偏遊戲動畫／手感，與短影音剪輯不同軌。",
+    "coderskills-video-bundle": "jammyfu 生產級 Agent Skills 庫中的影片／動效子集。來源倉目前為私有，本列只點名路徑，不是公開克隆入口。本整理倉與這些 skill 不是同一交付。",
+    "mcp-for-blender": "社群 Blender 外掛：用任意 LLM 經 MCP 操控 Blender 搭 3D 場景（非 Blender 官方）。GPL-3.0 copyleft。",
+    "hyperframes": "開源 AI 影片編輯器：寫 HTML／動效後渲染 MP4；帶 Claude/Codex/Cursor 外掛與多套 agent skills。主體是工具，不是單一 skill。",
+    "openscreen": "開源 GPU 加速錄影／演示片工具（Win/macOS/Linux）；附 openscreen-capture/demo/motion/effects 等 agent skills。這是應用，不是 skill。",
+    "open-design": "本機優先的協作 AI 設計工作區，可做 motion／原型／站點／簡報／圖影片。是應用，勿整倉當單一 skill。",
+    "money-printer-turbo": "依主題／關鍵詞自動產生高清短影音的工作流工具；倉內 docs/skill/SKILL.md。類型是 tool，不是 skill。",
+    "remotion": "用 React 程式化做影片。原始碼可見，但超過規模的營利公司需付費 Company License（限制性雙授權）。不是 skill。",
+    "threejs": "瀏覽器端 JavaScript 3D 函式庫（WebGL/WebGPU），動畫基礎設施。不是 agent skill。本倉不 vendor Three.js。",
+    "real-esrgan": "實用影像／影片超解析與修復實作。是模型／工具，不是 agent skill。",
+    "unslop": "Claude skill：把看起來像 AI 亂生成的 UI 改成像樣的設計介面。偏 UI／設計打磨，不是剪輯引擎。",
+    "impeccable": "給 coding agent 的設計詞彙 skill：打磨／加膽／評審／稽核，抓 AI slop。主戰場是 UI／設計，不是剪片。",
+    "taste-skill": "給 coding agent 裝品味：藝術指導、參考圖、瀏覽器檢查，避免千篇一律 AI 頁。不是動畫引擎。",
+    "hallmark": "反 AI slop 設計 skill，面向 Claude Code / Cursor / Codex。設計相鄰，不是影片時間軸引擎。"
+  },
+  "link_notes": {
+    "guiji-renoise-remake": "授權存疑（無 LICENSE）。禁止複製商業演示成片。",
+    "coderskills-video-bundle": "來源倉目前為私有。此處只列出 skill 路徑，不是公開安裝來源。",
+    "mcp-for-blender": "GPL-3.0 copyleft。與專有管線結合時需履行原始碼義務。",
+    "remotion": "限制性雙授權：個人／小團隊免費；超過規模閾值需 Company License。",
+    "unslop": "設計相鄰：UI 品味／反 slop，不是影片時間軸引擎。",
+    "impeccable": "設計相鄰：UI 品味／反 slop，不是影片時間軸引擎。",
+    "taste-skill": "設計相鄰：UI 品味／反 slop，不是影片時間軸引擎。",
+    "hallmark": "設計相鄰：UI 品味／反 slop，不是影片時間軸引擎。"
+  },
+  "license_summaries": {
+    "MIT": "可商用、可修改；保留必要著作權與授權聲明",
+    "Apache-2.0": "可商用、可修改；保留必要著作權與授權聲明",
+    "NO LICENSE": "存疑／unknown：GitHub 上無 LICENSE 檔",
+    "GPL-3.0": "Copyleft：散布受授權程式碼須依要求開源",
+    "Remotion License (dual free/company)": "限制性雙授權：個人／小團隊免費；超過規模閾值需 Company License",
+    "BSD-3-Clause": "可商用、可修改；保留必要著作權與授權聲明",
+    "CC-BY-4.0": "可商用，須署名"
+  },
+  "source_sha256": "958d1a77ef66b08a6edcea666cbaa45d0af2f333af1a0739bea5e74961a41eb2"
+}
