@@ -488,6 +488,7 @@
     "NOASSERTION": "Unknown / 存疑: GitHub SPDX is NOASSERTION; no identifiable SPDX id",
     "AGPL-3.0": "Copyleft (AGPL-3.0): distributed covered code must remain open; network use may trigger source-sharing",
     "BSD-2-Clause": "Commercial use and modification; keep required notices",
-    "Unlicense": "Public-domain dedication (Unlicense)"
+    "Unlicense": "Public-domain dedication (Unlicense)",
+    "Custom non-commercial": "Custom non-commercial grant; commercial use needs written permission. GitHub SPDX is NOASSERTION."
   }
 }

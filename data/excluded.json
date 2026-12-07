@@ -110,6 +110,56 @@
       "license_status": "unknown",
       "drop_reason": "GitHub 404 on 2026-12-07 verification; URL is dead. Distinct from PHANTOMTONYT/motion-design-skills which remains included.",
       "drop_reason_zh": "2026-12-07 复核时 GitHub 404，链接失效。与已收录的 PHANTOMTONYT/motion-design-skills 不是同一仓。"
+    },
+    {
+      "id": "29sandesh-antigravity-animation-skills",
+      "name": "29Sandesh/antigravity-animation-skills",
+      "url": "https://github.com/29Sandesh/antigravity-animation-skills",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Rebrand/copy of cataloged artemnovitckii/claude-animation-skills; LICENSE still says Copyright Artem Novitckii.",
+      "drop_reason_zh": "已收录 artemnovitckii/claude-animation-skills 的再包装/复制；LICENSE 仍写 Copyright Artem Novitckii。"
+    },
+    {
+      "id": "foijirwoejgoj-claude-video-editor-skills",
+      "name": "foijirwoejgoj/claude-video-editor-skills",
+      "url": "https://github.com/foijirwoejgoj/claude-video-editor-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Zip/copy pack of already-cataloged and third-party video skills (copied/ tree), not an original skill.",
+      "drop_reason_zh": "把已有第三方视频 skill 打成 copied/ 合集，不是原创 skill。"
+    },
+    {
+      "id": "m07o-blender-skills",
+      "name": "m07o/blender-skills",
+      "url": "https://github.com/m07o/blender-skills",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Aggregation of already-cataloged upstream Blender skills (arjun988 + EL4CTEO + oh-ashen-one).",
+      "drop_reason_zh": "把已收录的上游 Blender skills（arjun988、EL4CTEO 等）再打包，不进主表。"
+    },
+    {
+      "id": "chaojiey26-awesome-ai-video-editing",
+      "name": "chaojieY26/awesome-ai-video-editing",
+      "url": "https://github.com/chaojieY26/awesome-ai-video-editing",
+      "type": "other",
+      "license": "CC0-1.0",
+      "license_status": "clear",
+      "drop_reason": "Meta awesome list of AI video-editing tools, not a main-table skill/tool.",
+      "drop_reason_zh": "元目录：AI 视频剪辑工具 awesome list，不进主表。"
+    },
+    {
+      "id": "alice-p197-remotion-skills",
+      "name": "Alice-P197/remotion-skills",
+      "url": "https://github.com/Alice-P197/remotion-skills",
+      "type": "skill",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Documentation copy of already-cataloged remotion-dev/skills (same remotion-* skill set, not official).",
+      "drop_reason_zh": "已收录 remotion-dev/skills 的文档整理/复制（同一套 remotion-* skill），非官方仓。"
     }
   ]
 }

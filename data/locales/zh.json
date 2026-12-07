@@ -488,6 +488,7 @@
     "NOASSERTION": "存疑 / unknown：GitHub SPDX 为 NOASSERTION，没有可识别的 SPDX",
     "AGPL-3.0": "Copyleft（AGPL-3.0）：分发受许可代码须开源，网络提供也可能触发源码义务",
     "BSD-2-Clause": "可商用、可修改；保留必要版权与许可声明",
-    "Unlicense": "公共领域奉献（Unlicense）"
+    "Unlicense": "公共领域奉献（Unlicense）",
+    "Custom non-commercial": "自定义非商业许可；商用需书面许可。GitHub SPDX 为 NOASSERTION。"
   }
 }
