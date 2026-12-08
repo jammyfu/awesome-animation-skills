@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-08",
   "entries": [
     {
       "id": "vercel-labs-skills",
@@ -160,6 +160,56 @@
       "license_status": "unknown",
       "drop_reason": "Documentation copy of already-cataloged remotion-dev/skills (same remotion-* skill set, not official).",
       "drop_reason_zh": "已收录 remotion-dev/skills 的文档整理/复制（同一套 remotion-* skill），非官方仓。"
+    },
+    {
+      "id": "nativmedia-motion-master",
+      "name": "nativmedia/motion-master",
+      "url": "https://github.com/nativmedia/motion-master",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Vendors already-cataloged upstream motion skills (anidoodle, cinetic, huashu-art-motion, motionmaxxing, reanimate); aggregation/copy pack.",
+      "drop_reason_zh": "把已收录上游动效 skill（anidoodle、cinetic、huashu-art-motion 等）打进 vendor/，属聚合复制包。"
+    },
+    {
+      "id": "brodypen-claude-video-skills",
+      "name": "Brodypen/claude-video-skills",
+      "url": "https://github.com/Brodypen/claude-video-skills",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Empty skills folder / coming-soon submissions repo, not a shippable skill.",
+      "drop_reason_zh": "skills 目录为空的征集仓，不是可安装 skill。"
+    },
+    {
+      "id": "romanticamaj-skills",
+      "name": "romanticamaj/skills",
+      "url": "https://github.com/romanticamaj/skills",
+      "type": "other",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Skeleton marketplace only; README says skills are still being added. Empty coming-soon.",
+      "drop_reason_zh": "仅骨架插件市场，README 写明 skill 尚未加入。"
+    },
+    {
+      "id": "angwuhephzibah-lab-claude-motion-graphics-tool",
+      "name": "angwuhephzibah-lab/claude-motion-graphics-tool",
+      "url": "https://github.com/angwuhephzibah-lab/claude-motion-graphics-tool",
+      "type": "other",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Zip-only dump with no SKILL.md; not an installable skill package.",
+      "drop_reason_zh": "只有 zip、没有 SKILL.md，不是可安装 skill 包。"
+    },
+    {
+      "id": "7zones-toon-video-making",
+      "name": "7zones/toon-video-making",
+      "url": "https://github.com/7zones/toon-video-making",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Byte-identical duplicate of cataloged tadyuh76/toon-video-making (same SKILL.md hash).",
+      "drop_reason_zh": "与已收录 tadyuh76/toon-video-making 的 SKILL.md 完全相同，属重复仓。"
     }
   ]
 }
