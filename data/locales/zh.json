@@ -489,6 +489,7 @@
     "AGPL-3.0": "Copyleft（AGPL-3.0）：分发受许可代码须开源，网络提供也可能触发源码义务",
     "BSD-2-Clause": "可商用、可修改；保留必要版权与许可声明",
     "Unlicense": "公共领域奉献（Unlicense）",
-    "Custom non-commercial": "自定义非商业许可；商用需书面许可。GitHub SPDX 为 NOASSERTION。"
+    "Custom non-commercial": "自定义非商业许可；商用需书面许可。GitHub SPDX 为 NOASSERTION。",
+    "Setframe Design Skill License": "自订限制性授权：允许使用（含付费客户成片）；再分发该 skill 需书面许可。"
   }
 }
