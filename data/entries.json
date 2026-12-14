@@ -11708,8 +11708,8 @@
         "animation",
         "storyboard"
       ],
-      "license": "MIT",
-      "license_spdx": "MIT",
+      "license": "AGPL-3.0",
+      "license_spdx": "AGPL-3.0",
       "license_status": "clear",
       "license_source": "https://github.com/dirty1234dirty-dev/aeolus-reel/blob/main/LICENSE",
       "has_skill_md": true,
@@ -11717,17 +11717,21 @@
         "SKILL.md"
       ],
       "repo_visibility": "public",
-      "copyleft": false,
+      "copyleft": true,
       "stars_observed": 0,
-      "stars_observed_at": "2026-12-07",
+      "stars_observed_at": "2026-12-14",
       "source": "timed-2026-12-07",
-      "en": "Animation-direction agent skill: task type, style lock, shot table, per-shot video prompts, pacing diagnosis and delivery QA for Claude Code, Codex and OpenCode.",
-      "zh": "动画导演 agent skill：任务分类、风格锁、镜头表、逐镜视频提示词、节奏诊断和交付 QA。可用于 Claude Code / Codex / OpenCode。",
-      "notes": "",
+      "en": "Animation-direction agent skill: task type, style lock, shot table, per-shot video prompts, pacing diagnosis and delivery QA for Claude Code, Codex and OpenCode. AGPL-3.0 copyleft (LICENSE changed from MIT).",
+      "zh": "动画导演 agent skill：任务分类、风格锁、镜头表、逐镜视频提示词、节奏诊断和交付 QA。可用于 Claude Code / Codex / OpenCode。AGPL-3.0 copyleft（LICENSE 已从 MIT 改为 AGPL）。",
+      "notes": "GitHub SPDX was MIT; LICENSE is now AGPL-3.0.",
       "preview": {
         "kind": "github-og",
         "url": "https://opengraph.githubassets.com/de31eaafc9c552d06a247e80024f8fd70016b2a208acbe795bfa3a78a24edd77/dirty1234dirty-dev/aeolus-reel",
         "custom": false
+      },
+      "link_note": {
+        "en": "AGPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+        "zh": "AGPL-3.0 copyleft。与专有管线结合时需履行源码共享义务。"
       }
     },
     {
@@ -11871,7 +11875,7 @@
     {
       "id": "luckysonyu99-claymation-video-skill",
       "name": "claymation-video-skill",
-      "url": "https://github.com/luckysonyu99/claymation-video-skill",
+      "url": "https://github.com/lucaisgrowing/claymation-video-skill",
       "type": "skill",
       "table": "skill",
       "categories": [
@@ -11879,10 +11883,10 @@
         "claymation",
         "explainer"
       ],
-      "license": "NO LICENSE",
-      "license_spdx": null,
-      "license_status": "unknown",
-      "license_source": "https://github.com/luckysonyu99/claymation-video-skill",
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/lucaisgrowing/claymation-video-skill/blob/main/LICENSE",
       "has_skill_md": true,
       "skill_paths": [
         "skills/claymation-video/SKILL.md"
@@ -11890,19 +11894,15 @@
       "repo_visibility": "public",
       "copyleft": false,
       "stars_observed": 0,
-      "stars_observed_at": "2026-12-07",
+      "stars_observed_at": "2026-12-14",
       "source": "timed-2026-12-07",
-      "en": "Stop-motion claymation explainer skill in an Aardman miniature-diorama look: storyboard, T2I/I2V prompts, Fish Audio TTS and ffmpeg assembly. No LICENSE file; license unknown.",
-      "zh": "定格黏土讲解 skill（Aardman 微缩场景风）：分镜、文生图/图生视频提示词、Fish Audio TTS 与 ffmpeg 合成。无 LICENSE，许可存疑。",
-      "notes": "",
+      "en": "Stop-motion claymation explainer skill in an Aardman miniature-diorama look: storyboard, T2I/I2V prompts, Fish Audio TTS and ffmpeg assembly. Live MIT repo lucaisgrowing/claymation-video-skill (same skill path).",
+      "zh": "定格黏土讲解 skill（Aardman 微缩场景风）：分镜、文生图/图生视频提示词、Fish Audio TTS 与 ffmpeg 合成。源仓现为 lucaisgrowing/claymation-video-skill（MIT，同一 skill 路径）。",
+      "notes": "Origin luckysonyu99 URL 404; same id, live successor URL.",
       "preview": {
         "kind": "github-og",
-        "url": "https://opengraph.githubassets.com/5c1afcbdd6b82240cda70bba68151a507bcada8dfb27134d03749986e0e7baf1/luckysonyu99/claymation-video-skill",
+        "url": "https://opengraph.githubassets.com/2691ad44a720824d0abb32c4172f4bdc4915419b07de65416d77a316152057a7/lucaisgrowing/claymation-video-skill",
         "custom": false
-      },
-      "link_note": {
-        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
-        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
       }
     },
     {
@@ -12286,8 +12286,8 @@
     },
     {
       "id": "anniket074-top-n-buyers-guide",
-      "name": "top-n-buyers-guide",
-      "url": "https://github.com/Anniket074/top-n-buyers-guide",
+      "name": "Video-generation-skills",
+      "url": "https://github.com/Anniket074/Video-generation-skills",
       "type": "skill",
       "table": "skill",
       "categories": [
@@ -12298,22 +12298,23 @@
       "license": "MIT",
       "license_spdx": "MIT",
       "license_status": "clear",
-      "license_source": "https://github.com/Anniket074/top-n-buyers-guide/blob/main/LICENSE",
+      "license_source": "https://github.com/Anniket074/Video-generation-skills/blob/main/LICENSE",
       "has_skill_md": true,
       "skill_paths": [
-        "skills/top-n-buyers-guide/SKILL.md"
+        "video-generation-skill-for-Ranking-videos/SKILL.md",
+        "ink-wash-style/SKILL.md"
       ],
       "repo_visibility": "public",
       "copyleft": false,
       "stars_observed": 0,
-      "stars_observed_at": "2026-12-07",
+      "stars_observed_at": "2026-12-14",
       "source": "timed-2026-12-07",
-      "en": "Agent skill that renders ranked Top-N buyer-guide videos as code: Swiss rank numerals, data-story spec chips, a data contract, validator, Remotion components and QA checks.",
-      "zh": "用代码做「预算内 Top N 选购」排行视频的 skill：瑞士数字、数据故事芯片、数据合同、校验器、Remotion 组件和质检。",
-      "notes": "",
+      "en": "Renamed from top-n-buyers-guide: ranking buyer-guide videos plus an ink-wash Remotion skill. MIT.",
+      "zh": "仓已从 top-n-buyers-guide 更名为 Video-generation-skills：排行选购片 skill 加水墨风 Remotion skill。MIT。",
+      "notes": "GitHub rename; old skill path skills/top-n-buyers-guide/SKILL.md is gone.",
       "preview": {
         "kind": "github-og",
-        "url": "https://opengraph.githubassets.com/0b51f09cb365b10af5c69ae982beb3edbb40b14dc6ec8a22bcbb97f0f729b738/Anniket074/top-n-buyers-guide",
+        "url": "https://opengraph.githubassets.com/897e863d695ded3744c7b0cfc849077af6036b2beea3ad19317f4bfad64d932c/Anniket074/Video-generation-skills",
         "custom": false
       }
     },
@@ -12464,30 +12465,26 @@
         "tutorial",
         "screen-capture"
       ],
-      "license": "NO LICENSE",
-      "license_spdx": null,
-      "license_status": "unknown",
-      "license_source": "https://github.com/chilingling/web-tutorial-video",
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/chilingling/web-tutorial-video/blob/main/LICENSE",
       "has_skill_md": true,
       "skill_paths": [
-        "SKILL.md"
+        "skills/web-tutorial-video/SKILL.md"
       ],
       "repo_visibility": "public",
       "copyleft": false,
       "stars_observed": 0,
-      "stars_observed_at": "2026-12-07",
+      "stars_observed_at": "2026-12-14",
       "source": "timed-2026-12-07",
-      "en": "Agent skill that records scripted browser walkthroughs of web products into 1440p tutorials or promo shorts with captions, openers, end cards and callouts. No LICENSE; license unknown.",
-      "zh": "按分镜驱动浏览器录制网页产品教程或功能宣传短片的 skill，输出带字幕、片头片尾和标注的 1440p 成片。无 LICENSE，许可存疑。",
+      "en": "Agent skill that records scripted browser walkthroughs of web products into 1440p tutorials or promo shorts with captions, openers, end cards and callouts. SPDX MIT.",
+      "zh": "按分镜驱动浏览器录制网页产品教程或功能宣传短片的 skill，输出带字幕、片头片尾和标注的 1440p 成片。GitHub SPDX 为 MIT。",
       "notes": "",
       "preview": {
         "kind": "github-og",
         "url": "https://opengraph.githubassets.com/7bfab98fb6d370d68a176e88646eae436294289ebc15be7fc0171e9c4b45120a/chilingling/web-tutorial-video",
         "custom": false
-      },
-      "link_note": {
-        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
-        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
       }
     },
     {
@@ -13567,8 +13564,8 @@
     },
     {
       "id": "acooldora-launch-motion-library",
-      "name": "launch-motion-library",
-      "url": "https://github.com/acooldora/launch-motion-library",
+      "name": "launch-video-skills",
+      "url": "https://github.com/acooldora/launch-video-skills",
       "type": "skill",
       "table": "skill",
       "categories": [
@@ -13576,10 +13573,10 @@
         "remotion",
         "launch-video"
       ],
-      "license": "NO LICENSE",
-      "license_spdx": null,
-      "license_status": "unknown",
-      "license_source": "https://github.com/acooldora/launch-motion-library",
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/acooldora/launch-video-skills/blob/main/LICENSE",
       "has_skill_md": true,
       "skill_paths": [
         "launch-motion-library/SKILL.md",
@@ -13587,20 +13584,16 @@
       ],
       "repo_visibility": "public",
       "copyleft": false,
-      "stars_observed": 0,
-      "stars_observed_at": "2026-12-07",
+      "stars_observed": 41,
+      "stars_observed_at": "2026-12-14",
       "source": "timed-2026-12-07",
-      "en": "Remotion launch-film skill: build workflow, 24 phone-first shot recipes, motion and type rules, quality thresholds and automated checks, with before/after example films. No LICENSE; license unknown.",
-      "zh": "Remotion 发布片 skill：搭建流程、24 条手机优先镜头配方、动效与字体规则、质量阈值和自动检查，附前后对照示例片。无 LICENSE，许可存疑。",
-      "notes": "",
+      "en": "Remotion launch-film skill (renamed from launch-motion-library): build workflow, 24 phone-first shot recipes, motion and type rules, quality thresholds and automated checks. MIT.",
+      "zh": "Remotion 发布片 skill（仓已从 launch-motion-library 更名为 launch-video-skills）：搭建流程、24 条手机优先镜头配方、动效与字体规则、质量阈值和自动检查。MIT。",
+      "notes": "Repo renamed; old URL 404.",
       "preview": {
         "kind": "github-og",
-        "url": "https://opengraph.githubassets.com/e46456b36434cd6c987d482c8fa76974bd51dfed472bfb923dd1c7a28f30f675/acooldora/launch-motion-library",
+        "url": "https://opengraph.githubassets.com/17a821a552f5a0a86d288f6448f01ccff8875bf6e07ee29f9cf3deb40e62e7f7/acooldora/launch-video-skills",
         "custom": false
-      },
-      "link_note": {
-        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
-        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
       }
     },
     {
@@ -13635,6 +13628,2400 @@
       "link_note": {
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "jaden-chi-ai-film-agent-skill",
+      "name": "ai-film-agent-skill",
+      "url": "https://github.com/Jaden-CHI/ai-film-agent-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "film"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Jaden-CHI/ai-film-agent-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/film-pipeline/SKILL.md",
+        "skills/film-shotlist/SKILL.md",
+        "skills/film-promptbook/SKILL.md",
+        "skills/film-edit/SKILL.md",
+        "skills/film-shorts/SKILL.md",
+        "skills/film-teaser/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Nine Claude skills for AI short films, teasers and Shorts: logline scoring, linted shot lists, still and motion prompts, continuity QC, audio cue sheets and ffmpeg edits.",
+      "zh": "九个 Claude skill，做 AI 短片、预告和 Shorts：logline 打分、带校验的分镜表、静帧与运动提示词、连贯性质检、音频提示单和 ffmpeg 剪辑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6ba3feb81d0fb5dd6607acca7de37b0f3e5c0e59d9280d5987f4a726408d1a44/Jaden-CHI/ai-film-agent-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "zalzdarkent-kinetix-skill",
+      "name": "kinetix-skill",
+      "url": "https://github.com/zalzdarkent/kinetix-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "web-animation",
+        "animejs"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/zalzdarkent/kinetix-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/kinetix-motion/SKILL.md",
+        "skills/kinetix-editor/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Unofficial Anime.js v5 agent skills for web motion: timelines, SVG draw/morph, kinetic type, layout and scroll-linked animation. Web/UI motion, not FFmpeg editing.",
+      "zh": "非官方 Anime.js v5 网页动效 agent skills：时间线、SVG 描边/变形、动态字、布局与滚动联动。偏 Web/UI 动效，不是 FFmpeg 剪辑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f8d96b2092124e9a5a81f2ae3bfd8a78e8d760a12df597536d887a027d542f3f/zalzdarkent/kinetix-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "cratosgpt-reel-room-skill",
+      "name": "reel-room-skill",
+      "url": "https://github.com/cratosgpt/reel-room-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "video-editing",
+        "short-video",
+        "captions"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/cratosgpt/reel-room-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/reel/SKILL.md",
+        "skills/captions/SKILL.md",
+        "skills/cut-pauses/SKILL.md",
+        "skills/bad-takes/SKILL.md",
+        "skills/loudness/SKILL.md",
+        "skills/b-roll/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Thirteen local Claude Code skills that cut talking-head takes into finished vertical reels: retake and pause removal, loudness, word captions, music, SFX, B-roll and hook checks. ffmpeg plus Whisper.",
+      "zh": "13 个本地 Claude Code skill，把口播毛片剪成竖屏成片：去重拍与静音、响度、逐字字幕、配乐、音效、B-roll 和钩子检查。ffmpeg 加 Whisper。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0f96f3dcacf6c148ebf2d24c37ff3804972d4157a0eb5ffb1aa1eee42cb4f14f/cratosgpt/reel-room-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "neko233-com-skill233-code2video",
+      "name": "skill233-code2video",
+      "url": "https://github.com/neko233-com/skill233-code2video",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "motion-graphics",
+        "threejs"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/neko233-com/skill233-code2video",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex Code2Video skill: 64 procedural 2D/3D scenes with Canvas, Three.js and local FFmpeg MP4. No video-generation API. License unknown (no LICENSE).",
+      "zh": "面向 Codex 的 Code2Video skill：64 套程序化 2D/3D 场景，用 Canvas、Three.js 和本地 FFmpeg 出 MP4。不依赖视频生成 API。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1f654ae857c37ea31da9f2728e8b8fc0ff4583dcfe1f56ad8032a5fde653c1a1/neko233-com/skill233-code2video",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "ssdadadadad-a11y-design2video",
+      "name": "Design2Video",
+      "url": "https://github.com/SSDADADADAD-A11Y/Design2Video",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "product-film"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/SSDADADADAD-A11Y/Design2Video/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "design2video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill for industrial product films in Blender and FFmpeg from Rhino 3DM, GLB or OBJ: turntables, exploded assemblies, CMF swatches, Chinese or English subtitles.",
+      "zh": "面向 Codex 的工业产品片 skill：从 Rhino 3DM、GLB 或 OBJ 用 Blender 与 FFmpeg 做转台、爆炸分解、CMF 色卡和中英字幕。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c6f1d4c497d865316870f8e81e3470215adc0efb1236ce918a8d8a3666c2ed92/SSDADADADAD-A11Y/Design2Video",
+        "custom": false
+      }
+    },
+    {
+      "id": "ialimustufa-dashcam-toolkit",
+      "name": "dashcam-toolkit",
+      "url": "https://github.com/ialimustufa/dashcam-toolkit",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "video-editing",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/ialimustufa/dashcam-toolkit/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Dashcam footage toolkit and agent skill: lossless drive joining, moment cuts, evidence packs, GPS/GPX, drive logs and privacy copies for Claude Code, Codex and Cursor.",
+      "zh": "行车记录仪素材工具包与 agent skill：无损拼接行程、切关键时刻、证据包、GPS/GPX、行程日志和隐私副本，可用于 Claude Code、Codex 与 Cursor。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/da0ca7117a55e184efdc292b1983afd2104478580990e54d9d0b17040b7de93e/ialimustufa/dashcam-toolkit",
+        "custom": false
+      }
+    },
+    {
+      "id": "orcnd-manimgx-scenes-skill",
+      "name": "manimgx-scenes-skill",
+      "url": "https://github.com/orcnd/manimgx-scenes-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "manim",
+        "explainer"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/orcnd/manimgx-scenes-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/manimgx-scenes/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill that plans, renders and visually inspects ManimGX explainer animations before calling them done. Companion to the ManimGX engine, not a recatalog of Manim itself.",
+      "zh": "让 agent 先规划、渲染并目视检查 ManimGX 讲解动画再收工的 skill。是 ManimGX 引擎的配套，不是把 Manim 上游再写成 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/99881a53b051820fa1f9a15e135ee78cfb03bcefa225584e8f8fd384ea9d7a2f/orcnd/manimgx-scenes-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "sydneyp0325-claude-reel-editor",
+      "name": "claude-reel-editor",
+      "url": "https://github.com/sydneyp0325/claude-reel-editor",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "video-editing",
+        "short-video"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/sydneyp0325/claude-reel-editor/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "reel-editor/SKILL.md",
+        "trial-reels/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude Code skills that edit talking-head footage into Instagram reels with local Whisper, FFmpeg, HyperFrames motion graphics and a Frame.io-style review loop.",
+      "zh": "把口播素材剪成 Instagram Reels 的 Claude Code skills：本地 Whisper、FFmpeg、HyperFrames 动效和 Frame.io 式审片循环。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b24ec3a91feba79bc8afcb283054f05e851bbf7c83a2a1bde5232e14b521f9e9/sydneyp0325/claude-reel-editor",
+        "custom": false
+      }
+    },
+    {
+      "id": "kavee-ginty-powerpoint-video-studio",
+      "name": "powerpoint-video-studio",
+      "url": "https://github.com/Kavee-ginty/powerpoint-video-studio",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "animation",
+        "video"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/Kavee-ginty/powerpoint-video-studio",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/powerpoint-video-studio/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill and plugin for editable PowerPoint animation, narration, music and video export. License unknown (no LICENSE).",
+      "zh": "面向 Codex 的 PowerPoint 动画 skill/插件：可编辑动画、旁白、配乐并导出视频。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c4e80c2253e44647eb7c412aae3c645e728fd4ff14896cba58437abcf998d514/Kavee-ginty/powerpoint-video-studio",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "pedroasfdev-como-faz-isso-studio",
+      "name": "como-faz-isso-studio",
+      "url": "https://github.com/pedroasfdev/como-faz-isso-studio",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "short-video"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/pedroasfdev/como-faz-isso-studio",
+      "has_skill_md": true,
+      "skill_paths": [
+        ".agents/skills/como-faz-isso-shorts/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Remotion engine, modular character/expression/set library and an agent skill for Portuguese how-it-works animated Shorts. License unknown (no LICENSE).",
+      "zh": "Remotion 引擎、模块化角色/表情/场景库，以及做葡萄牙语「这是怎么做的」动画 Shorts 的 agent skill。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1d95831cbce67b6cf3d426233ff060b13f8fc3de34461ad2ac6cae084ab7aefe/pedroasfdev/como-faz-isso-studio",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "patton174-vulpes-icons-skill",
+      "name": "vulpes-icons-skill",
+      "url": "https://github.com/patton174/vulpes-icons-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "motion-graphics",
+        "icons"
+      ],
+      "license": "Custom use-free no-resale",
+      "license_spdx": null,
+      "license_status": "restrictive",
+      "license_source": "https://github.com/patton174/vulpes-icons-skill/blob/main/LICENSE.md",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/motion-icon/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "motion-icon agent skill that turns a line icon into an animated one against a measurable quality bar. Use is free including commercial client work; selling the skill itself is forbidden.",
+      "zh": "把线稿图标做成可验收动态图标的 motion-icon agent skill。使用（含客户商用）免费；禁止转售该 skill 本身。限制性自订授权。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2685dc07536271c563f1b4b425c7e5ec281c7f7d63f027eecfe204cb04652084/patton174/vulpes-icons-skill",
+        "custom": false
+      },
+      "link_note": {
+        "en": "Custom license: free to use, including paid client work; selling or hosting the skill as the product is forbidden. GitHub SPDX is NOASSERTION.",
+        "zh": "自订授权：可免费使用（含付费客户项目）；禁止把该 skill 本身当商品出售或托管。GitHub SPDX 为 NOASSERTION。"
+      }
+    },
+    {
+      "id": "sba311paw-coder-explain-it-animated",
+      "name": "explain-it-animated",
+      "url": "https://github.com/sba311paw-coder/explain-it-animated",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "explainer",
+        "web-animation"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/sba311paw-coder/explain-it-animated/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/explain-it-animated/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude skill that turns a concept into one interactive animated HTML page, with levels from young learners to undergrad.",
+      "zh": "Claude skill：把一个概念做成单页可交互 HTML 动画讲解，覆盖儿童到本科的难度档。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/485684d3a6a5ab9021163842734f92685a6c68d61c4c0f16213e450ec41e9f47/sba311paw-coder/explain-it-animated",
+        "custom": false
+      }
+    },
+    {
+      "id": "adiezc-cinematic-minimal-shorts",
+      "name": "cinematic-minimal-shorts",
+      "url": "https://github.com/Adiezc/cinematic-minimal-shorts",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "short-video"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Adiezc/cinematic-minimal-shorts/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill that edits talking-head clips into cinematic, minimal philosophical shorts, with a ready Remotion scene library.",
+      "zh": "把口播片段剪成电影感、极简哲思竖屏短片的 agent skill，附现成 Remotion 场景库。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a35688ae4ee9ffb164006eee81aec42642449421e0b5c840ed75054b48f741bc/Adiezc/cinematic-minimal-shorts",
+        "custom": false
+      }
+    },
+    {
+      "id": "toscalefacts-cartoon-3d-video",
+      "name": "cartoon-3d-video",
+      "url": "https://github.com/toscalefacts/cartoon-3d-video",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "threejs"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/toscalefacts/cartoon-3d-video/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/cartoon-3d-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude skill for original-character cartoon videos in 2.5D/3D worlds with voice, lip-sync, captions, music and SFX. LICENSE is MIT (GitHub SPDX was NOASSERTION).",
+      "zh": "Claude skill：在 2.5D/3D 世界里做原创角色卡通片，含配音、口型、字幕、配乐和音效。LICENSE 为 MIT（GitHub SPDX 曾为 NOASSERTION）。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/392994ede26239323d1972036d55b06aef2d18e259cbe8e96d19ea3c4ae6c26e/toscalefacts/cartoon-3d-video",
+        "custom": false
+      }
+    },
+    {
+      "id": "henluu-explainer-notebook",
+      "name": "explainer-notebook",
+      "url": "https://github.com/HenLuu/explainer-notebook",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "explainer",
+        "svg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/HenLuu/explainer-notebook/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Lab-grid hand-drawn vector animation HTML deck skill for Antigravity, Claude Code and Codex: single-file offline SVG morphing.",
+      "zh": "实验室网格手绘矢量动画 HTML 讲义 skill，面向 Antigravity、Claude Code 与 Codex：单文件离线 SVG 变形。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fa11363bac48cba501ded049a22dbb7ee5f50560a414454acf0c098fed328c47/HenLuu/explainer-notebook",
+        "custom": false
+      }
+    },
+    {
+      "id": "romarayt-make-blender-video",
+      "name": "make-blender-video",
+      "url": "https://github.com/romarayt/make-blender-video",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "product-film"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/romarayt/make-blender-video/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/make-blender-video/SKILL.md",
+        "skills/kino-blender/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skills for cinematic 3D Blender videos rendered locally: described scenes or product ads from screen captures, with music and sound.",
+      "zh": "在本地用 Blender 做电影感 3D 短片的 agent skills：按描述搭场景，或把产品截图做成广告片，含配乐与音效。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/aebed0097314b8cd1649865da79c623b024878ae318d62adf786ddf33aad6903/romarayt/make-blender-video",
+        "custom": false
+      }
+    },
+    {
+      "id": "nobir11-short-form-clip-system",
+      "name": "short-form-clip-system",
+      "url": "https://github.com/Nobir11/short-form-clip-system",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "captions"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Nobir11/short-form-clip-system/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill that turns one long video or podcast into short-form clip packages: hook-scored moments, captions, platform variants, cadence plan and ffmpeg cuts.",
+      "zh": "把一条长视频或播客切成短视频包的 agent skill：钩子打分、字幕、平台版本、节奏计划和 ffmpeg 切片。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2bb403dd166fe123e1d645c3dddb72f8586451c2f20a23a2f5c4b5d5f85edebb/Nobir11/short-form-clip-system",
+        "custom": false
+      }
+    },
+    {
+      "id": "levyjohan-motion-director",
+      "name": "motion-director",
+      "url": "https://github.com/LEVYJOHAN/motion-director",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "motion-graphics",
+        "remotion"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/LEVYJOHAN/motion-director/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/motion-director/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Motion-graphics skill for Claude Code: one sentence in, a directed, rendered and self-reviewed MP4 out. Promos, reels, explainers, logos, kinetic type and charts via HTML-to-MP4, Remotion or web.",
+      "zh": "面向 Claude Code 的动态图形 skill：一句话进，经导演、渲染和自审后出 MP4。宣传、Reels、讲解、logo、动态字和图表，可用 HTML 转 MP4、Remotion 或网页。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/bc55b04f727f3bc37238dd036235da0958287190cfb6f3157c10b42584aa6212/LEVYJOHAN/motion-director",
+        "custom": false
+      }
+    },
+    {
+      "id": "zw931173551-oss-wufeng-cut",
+      "name": "wufeng-cut",
+      "url": "https://github.com/zw931173551-oss/wufeng-cut",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "video-editing"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/zw931173551-oss/wufeng-cut",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/douyin-talking-head-edit/SKILL.md",
+        "skills/edit-handoff/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Wufeng talking-head edit skill for Antigravity/Remotion: 52 motion presets, three scores, reference patrol and 21 edit checks. License unknown (no LICENSE).",
+      "zh": "无锋口播剪辑 skill（Antigravity / Remotion）：52 个动效、3 首配乐、对标巡检和 21 项剪辑检查。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/64560569dbc5f50c9b5f6959de954238b311ca4aadaaba11c082d68f9d87a0a8/zw931173551-oss/wufeng-cut",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "cray5tp-html-to-video-skill",
+      "name": "html-to-video-skill",
+      "url": "https://github.com/Cray5TP/html-to-video-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "html-animation",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Cray5TP/html-to-video-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/html-to-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude Code skill plus a small Playwright and ffmpeg CLI that renders an HTML animation to a frame-exact, reproducible MP4.",
+      "zh": "Claude Code skill 加一个很小的 Playwright+ffmpeg CLI，把 HTML 动画渲成帧精确、可复现的 MP4。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/2d3206539e0818d1f9b0c41c3e6cb898e0fa44edef4b983d6eff20992861c68e/Cray5TP/html-to-video-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "nhtanvir-ai-video-skill",
+      "name": "ai-video-skill",
+      "url": "https://github.com/NHTanvir/ai-video-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "ffmpeg",
+        "promo"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/NHTanvir/ai-video-skill/blob/develop/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/ai-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Python skill and CLI that turns screenshots and a JSON storyboard into MP4 promos with FFmpeg. Default branch is develop.",
+      "zh": "Python skill 与 CLI：把截图和 JSON 分镜用 FFmpeg 做成 MP4 宣传片。默认分支是 develop。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/882a441383d59d43dbc41bdebd5f65a179b95fb35cc7cfe3960f2060a929f981/NHTanvir/ai-video-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "jonepoon-blender-3d-animation",
+      "name": "blender-3d-animation",
+      "url": "https://github.com/JonePoon/blender-3d-animation",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "animation"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/JonePoon/blender-3d-animation/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill for 3D animation in Blender that actually moves: rigging, pose keyframes, camera solves, deterministic rendering and documented failure modes.",
+      "zh": "在 Blender 里做真正会动的 3D 动画的 agent skill：绑定、姿态关键帧、相机解算、确定性渲染和失败案例。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/9f73f801f62f0685a15d7caffae93c576d12216dc4ec27c37dd46012ba876a00/JonePoon/blender-3d-animation",
+        "custom": false
+      }
+    },
+    {
+      "id": "promptfjord-claude-code-shorts",
+      "name": "claude-code-shorts",
+      "url": "https://github.com/promptfjord/claude-code-shorts",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "threejs"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/promptfjord/claude-code-shorts/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Animated story Shorts written entirely as code with Three.js, Kokoro TTS and ffmpeg. No video-generation model.",
+      "zh": "用 Three.js、Kokoro TTS 和 ffmpeg 纯代码做动画故事 Shorts 的 Claude skill。不用视频生成模型。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ad9d29e43b1ddda8ba91fbfc6770065923009090679516d9ad3cb93403ee0e95/promptfjord/claude-code-shorts",
+        "custom": false
+      }
+    },
+    {
+      "id": "omairtemurian-blender-shorts-skill",
+      "name": "blender-shorts-skill",
+      "url": "https://github.com/omairtemurian/blender-shorts-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "short-video"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/omairtemurian/blender-shorts-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Local Blender 5.3 EEVEE studio and agent skill for 2.5D/3D vertical Shorts.",
+      "zh": "本地 Blender 5.3 EEVEE 工作室加 agent skill，做 2.5D/3D 竖屏 Shorts。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d904b8b9cb1c8cea310ddd6d2e2897c72294174f00021f5d221e3a30624fabd7/omairtemurian/blender-shorts-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "crazynova0101-lang-claude-animation-skills",
+      "name": "claude-animation-skills",
+      "url": "https://github.com/crazynova0101-lang/claude-animation-skills",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "explainer"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/crazynova0101-lang/claude-animation-skills",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/stick-figure/SKILL.md",
+        "skills/minimal-graphics/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Two Claude Code skills (stick-figure, minimal-graphics) that turn one line into a vertical explainer MP4. SKILL.md claims MIT but there is no LICENSE file; license unknown.",
+      "zh": "两个 Claude Code skill（火柴人、极简图形）把一句话做成竖屏讲解 MP4。SKILL.md 写 MIT，但仓内无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6665b910902888127120a42325b1c1c6da2eebec781b9bd277059c9b4fedcbad/crazynova0101-lang/claude-animation-skills",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "chencheng0630-zelva-ai-history-shorts-kit",
+      "name": "zelva-ai-history-shorts-kit",
+      "url": "https://github.com/ChenCheng0630/zelva-ai-history-shorts-kit",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/ChenCheng0630/zelva-ai-history-shorts-kit/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/zelva-history-short/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill, ligne claire prompts, FFmpeg pipeline and a six-model benchmark for 1980s-history animated Shorts in a Zelva look.",
+      "zh": "做 Zelva 风 80 年代历史动画 Shorts 的 agent skill：清晰线条提示词、FFmpeg 管线和六模型对照。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b7ea50e6f30516af0cf84da360d30534482d36bb81c6dc4e959606f9d0248b8e/ChenCheng0630/zelva-ai-history-shorts-kit",
+        "custom": false
+      }
+    },
+    {
+      "id": "cooper-x-oak-arc-match-cut-skill",
+      "name": "arc-match-cut-skill",
+      "url": "https://github.com/Cooper-X-Oak/arc-match-cut-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "promo",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Cooper-X-Oak/arc-match-cut-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "No external video-model API: a 20-second 38-shot convex-arc match-cut promo from native agent image-gen plus Python/FFmpeg.",
+      "zh": "不调外部视频模型 API：用 agent 原生生图加 Python/FFmpeg 做 20 秒、38 镜的凸弧匹配剪切宣传片。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/dee16d673ea07347a140d77dfefdecfbc9d035c4256f6c758f0e8a3d8a0fcdf6/Cooper-X-Oak/arc-match-cut-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "maxeffortyt-cinematic-blockout",
+      "name": "cinematic-blockout",
+      "url": "https://github.com/maxeffortyt/cinematic-blockout",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "previs"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/maxeffortyt/cinematic-blockout/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude skill: describe a shot in plain English, get a grey Blender blockout plus a HappyWan prompt, with prompts from the HappyWan video.",
+      "zh": "Claude skill：用白话描述镜头，得到灰色 Blender 预演块和 HappyWan 提示词，并附该片用过的提示词。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d0690d0020af751686415fcf3b721f0885430325f661fdd7a156aec9871a401d/maxeffortyt/cinematic-blockout",
+        "custom": false
+      }
+    },
+    {
+      "id": "kj-aiml-explainer-reel",
+      "name": "explainer-reel",
+      "url": "https://github.com/KJ-AIML/explainer-reel",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "explainer"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/KJ-AIML/explainer-reel/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill that turns a how-it-works topic into a vertical explainer reel with voice-over, word-synced captions and Remotion diagrams at 60 fps.",
+      "zh": "把「怎么工作」主题做成竖屏讲解 Reels 的 agent skill：旁白、逐字同步字幕和 60fps Remotion 图解。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3a79bac0c6eabb1d22cbb96c399ed177d1feff939f1a6d350188eb2d84f0ccc3/KJ-AIML/explainer-reel",
+        "custom": false
+      }
+    },
+    {
+      "id": "qinghui316-framecraft",
+      "name": "framecraft",
+      "url": "https://github.com/qinghui316/framecraft",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "video-production",
+        "promo"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/qinghui316/framecraft/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "End-to-end video production agent skill: product promos, UI reels, longform explainers, presenter packaging, stereo mix and technical QC.",
+      "zh": "端到端视频制作 agent skill：产品宣传、UI Reels、长讲解、出镜包装、立体声混音和技术质检。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/faa24a92d197a6a201c429b81a62047f2c504db7beb9c7f01e91d3f24c5af0bf/qinghui316/framecraft",
+        "custom": false
+      }
+    },
+    {
+      "id": "yivan26-memetape-skills",
+      "name": "memetape-skills",
+      "url": "https://github.com/yivan26/memetape-skills",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "mcp"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "api-only",
+      "license_source": "https://github.com/yivan26/memetape-skills/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "plugins/memetape/skills/memetape-video/SKILL.md",
+        "plugins/memetape/skills/holiday-trend-video/SKILL.md",
+        "plugins/memetape/skills/pet-dance-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Official MemeTape Claude Code skills and remote MCP for 9:16 viral videos from photos. A MemeTape account or MCP endpoint is required.",
+      "zh": "MemeTape 官方 Claude Code skills 与远程 MCP：用照片做 9:16 病毒向短视频。需要 MemeTape 账号或 MCP 端点。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/44a497ee80cde033f23a9ec95a010bd6cec56bfd53cf193a5fce4964a192c607/yivan26/memetape-skills",
+        "custom": false
+      },
+      "link_note": {
+        "en": "An API or paid account may be required.",
+        "zh": "可能需要 API 或付费账号。"
+      }
+    },
+    {
+      "id": "lutoss-animation-video-skill",
+      "name": "animation-video-skill",
+      "url": "https://github.com/Lutoss/animation-video-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "html-animation",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Lutoss/animation-video-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/animation-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill for videos as code: HTML/CSS/SVG/Canvas scenes, headless Chromium, FFmpeg, AI voice and music, with a toolbox and a demo film.",
+      "zh": "把视频写成代码的 agent skill：HTML/CSS/SVG/Canvas 场景、无头 Chromium、FFmpeg、AI 配音与配乐，含工具箱和示例片。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5bb6556fd703fba392768e1ac74f551f0abb2fa15b85cb9bc7fb33a2b77cad7d/Lutoss/animation-video-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "nxtr1609-skill-lam-video",
+      "name": "skill-lam-video",
+      "url": "https://github.com/nxtr1609/skill-lam-video",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "short-video"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/nxtr1609/skill-lam-video",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/lam-phim-ai/SKILL.md",
+        "skills/blender-tham-chieu-seedance/SKILL.md",
+        "skills/lam-video-lofi/SKILL.md",
+        "skills/video-cat-nhanh/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Vietnamese AI video skill pack: action prompts, Blender reference, lofi video, pixel diorama and fast-cut trailers. License unknown (no LICENSE).",
+      "zh": "越南语 AI 做片 skill 包：动作提示词、Blender 参考、lofi 视频、像素沙盘和快切预告。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a35798733979566de674b6decf711c4c43c5a93757bcba13e7c35d44ee177d07/nxtr1609/skill-lam-video",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "syedbahjat-claude-svg-skill",
+      "name": "claude-svg-skill",
+      "url": "https://github.com/SyedBahjat/claude-svg-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "svg",
+        "animation"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/SyedBahjat/claude-svg-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude Code skill for animated cartoons as one SVG file with real voices: SVG animation, TTS lip-sync, character rig and SVG-to-MP4.",
+      "zh": "Claude Code skill：把有真声的卡通动画写成单个 SVG，含 SVG 动画、TTS 口型、角色绑定和 SVG 转 MP4。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f999f7055d6aeaf438c51f58b957792d2420ee8640cb551fa80b98c2b140c18d/SyedBahjat/claude-svg-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "fangx-ai-fx-promo",
+      "name": "fx-promo",
+      "url": "https://github.com/Fangx-AI/fx-promo",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "promo",
+        "product-film"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/Fangx-AI/fx-promo",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/fx-promo/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 2,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Fangxin promo-film skill: copy-ready instructions from popular GPT-6.3 Astra launch films across 12 industries, editable in Codex. License unknown (no LICENSE).",
+      "zh": "方鑫宣传片 skill：按 12 个行业热门 GPT-6.3 Astra 宣传片复制制作指令，可在 Codex 里改片。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/d67dd1d1146c318b1772134b34e9bf4324ab925d29ce24c60bc3f63bb99c84e8/Fangx-AI/fx-promo",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "muteekhan06-autonomous-3d-film-studio",
+      "name": "autonomous-3d-film-studio",
+      "url": "https://github.com/muteekhan06/autonomous-3d-film-studio",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "short-video"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/muteekhan06/autonomous-3d-film-studio/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/02-film-direction/SKILL.md",
+        "skills/08-character-animation/SKILL.md",
+        "skills/15-rendering/SKILL.md",
+        "skills/17-video-editing/SKILL.md",
+        "skills/20-production-orchestration/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Portable Blender Python pipeline and agent skills for autonomous 3D animated films and 9:16 Zach D. Films-style Shorts.",
+      "zh": "可移植的 Blender Python 管线与 agent skills，用于自主 3D 动画长片和 9:16 Zach D. Films 风 Shorts。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3a9db6355e521ecfa126926b5f9665c58cf2cff9c4fe98835c220e5104c13c2b/muteekhan06/autonomous-3d-film-studio",
+        "custom": false
+      }
+    },
+    {
+      "id": "yeniwu46-max-surreal-papercut",
+      "name": "surreal-papercut",
+      "url": "https://github.com/yeniwu46-max/surreal-papercut",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "animation",
+        "canvas"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/yeniwu46-max/surreal-papercut",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill for surreal paper-cut animation: hand-drawn morphs, expressive cutouts and a runnable Canvas demo. License unknown (no LICENSE).",
+      "zh": "超现实剪纸动画 Codex skill：手绘变形、表情剪纸和可运行的 Canvas 演示。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f645b4de92f2bcce03873d632355995e5eb21fae9f95767db79e6aa08ab3ae59/yeniwu46-max/surreal-papercut",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "nightmarehyz-netizen-anti-ai-craft-skills",
+      "name": "anti-ai-craft-skills (motion subset)",
+      "url": "https://github.com/nightmarehyz-netizen/anti-ai-craft-skills",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "motion-graphics",
+        "remotion"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/nightmarehyz-netizen/anti-ai-craft-skills",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/motion-rhythm-and-timing/SKILL.md",
+        "skills/motion-optical-grounding/SKILL.md",
+        "skills/motion-layout-anti-slop/SKILL.md",
+        "skills/motion-audio-coupling/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Motion subset only of a mixed anti-slop pack: HyperFrames/Remotion timing, optical grounding, layout and audio coupling. Image-style skills are not listed. License unknown.",
+      "zh": "只收录该混合反 slop 包中的动效子集：HyperFrames/Remotion 节奏、光学落地、版式和声画耦合。不收录图像风格 skill。许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/638ecf55058f355b250bac866d8bd7ba622da98d8ed9dcdf6a1feed251f3cb21/nightmarehyz-netizen/anti-ai-craft-skills",
+        "custom": false
+      },
+      "link_note": {
+        "en": "Motion/video subset only; not the whole anti-slop monorepo. License unknown (no LICENSE).",
+        "zh": "只收动效/视频子集，不是整仓反 slop。无 LICENSE，许可存疑。"
+      }
+    },
+    {
+      "id": "natthaphonkhaokkaeo-animation-looks-skill",
+      "name": "animation-looks-skill",
+      "url": "https://github.com/natthaphonKhaokkaeo/animation-looks-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "animation",
+        "lookdev"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/natthaphonKhaokkaeo/animation-looks-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/animation-looks/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude skill with ten code-only 2D animation looks: pixel art, comic, hologram, neon, blueprint, thermal and more.",
+      "zh": "Claude skill：十种纯代码 2D 动画外观（像素、漫画、全息、霓虹、蓝图、热成像等）。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/75e7ad725f9a9b447650a92f1d34120a3aadb8a57761d58cfb5a7e7fec3b7145/natthaphonKhaokkaeo/animation-looks-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "eric831017-short-video-skill",
+      "name": "short-video-skill",
+      "url": "https://github.com/eric831017/short-video-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-video",
+        "video-editing"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/eric831017/short-video-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/short-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude Code / Codex skill that cuts lecture or course long-takes into 9:16 shorts, with one-line install and macOS environment setup.",
+      "zh": "把课程/讲座长录屏剪成 9:16 短视频的 Claude Code / Codex skill：一行安装，自动准备 macOS 环境。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/25df5724431dff01ae5e1d0c821d3051148106c6f2a0fcf5f5290c467783c169/eric831017/short-video-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "ayggdrasil-lively-animation",
+      "name": "lively-animation",
+      "url": "https://github.com/ayggdrasil/lively-animation",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "animation",
+        "character"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/ayggdrasil/lively-animation/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Code-only lively character animation skill: Disney 12 principles as frame counts and physics numbers for Claude and Codex.",
+      "zh": "纯代码做有生命感角色动画的 skill：把迪士尼 12 原则写成帧数和物理数字，给 Claude / Codex。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/7f564184e517468cd9dc4ee8c0a5ae095606d16c9a9698573c6424cb7626a091/ayggdrasil/lively-animation",
+        "custom": false
+      }
+    },
+    {
+      "id": "prankmedic-remotion-sang-fframes",
+      "name": "remotion-sang-fframes",
+      "url": "https://github.com/PrankMedic/remotion-sang-fframes",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "render"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/PrankMedic/remotion-sang-fframes/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/remotion-sang-fframes/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Claude Code skill that ports a Remotion video template to fframes (Rust) for faster local render while keeping picture and sound.",
+      "zh": "Claude Code skill：把 Remotion 视频模板迁到 fframes（Rust）以加快本地渲染，画面和声音保持一致。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/79982ded979805ea623f9bdcd5820c8f7fe30af254b106baf0456a20f0512135/PrankMedic/remotion-sang-fframes",
+        "custom": false
+      }
+    },
+    {
+      "id": "ngocthach-3696-video-kit",
+      "name": "video-kit",
+      "url": "https://github.com/ngocthach-3696/video-kit",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "hyperframes"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/ngocthach-3696/video-kit",
+      "has_skill_md": true,
+      "skill_paths": [
+        ".agents/skills/create-video/SKILL.md",
+        ".agents/skills/create-news-video/SKILL.md",
+        ".agents/skills/remotion-topic-explainer/SKILL.md",
+        ".agents/skills/story-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Local short-video kit for Claude Code and Antigravity with Remotion, HyperFrames and FFmpeg skills for news, story and explainer cuts. License unknown (no LICENSE).",
+      "zh": "本地短视频工具包，给 Claude Code 与 Antigravity：Remotion、HyperFrames、FFmpeg 的新闻/故事/讲解 skill。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/78d70fefe494d53bb94edda249adc2132570c8047d9c3ba8e1fb633408348b5a/ngocthach-3696/video-kit",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "thatsokdude-unlimited-video-asset",
+      "name": "unlimited-video-asset",
+      "url": "https://github.com/thatsokdude/unlimited-video-asset",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "broll",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/thatsokdude/unlimited-video-asset/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill and CLI for B-roll from public-domain archives and free stock, plus yt-dlp clip fetch, analysis and cutaway assembly. No paid keys.",
+      "zh": "从公有领域档案和免费素材库取 B-roll 的 agent skill 与 CLI，含 yt-dlp 切片、分析和切出组装。无需付费密钥。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fcadc2b08eadd124fd1e5d334e84d95b3d515aaed177b958b5aaef66b7784868/thatsokdude/unlimited-video-asset",
+        "custom": false
+      }
+    },
+    {
+      "id": "jasper1277-muse-video-replica",
+      "name": "muse-video-replica",
+      "url": "https://github.com/Jasper1277/muse-video-replica",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "muse-video",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Jasper1277/muse-video-replica/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 5,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Agent skill that 1:1 remakes a reference clip with Meta Muse Video: ffprobe/ffmpeg numbers, 10 percent composition grid, two prompt templates and five hard pitfalls.",
+      "zh": "用 Meta Muse Video 1:1 复刻参考片的 agent skill：ffprobe/ffmpeg 量数、10% 构图网格、两套提示词模板和五个硬坑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/33c816f0bdc9d9a2b103aa2730b754e2107506078f9d36b103ff9ca71bc744e9/Jasper1277/muse-video-replica",
+        "custom": false
+      }
+    },
+    {
+      "id": "makusi66725-explainer-motion-graphics-skill",
+      "name": "explainer-motion-graphics-skill",
+      "url": "https://github.com/makusi66725/explainer-motion-graphics-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "remotion",
+        "explainer"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/makusi66725/explainer-motion-graphics-skill/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Narrated explainer motion-graphics skill for Remotion: locked spec, object sheet, style-frame gate, closed captions and animated QA.",
+      "zh": "带旁白的 Remotion 讲解动态图形 skill：锁定规格、物件表、风格帧闸门、闭路字幕和动画质检。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b2c153bb1a208dc9451af3bd344373b50c10b602da12eea76c1a4002a17d161a/makusi66725/explainer-motion-graphics-skill",
+        "custom": false
+      }
+    },
+    {
+      "id": "r4dzzz-rift-motion",
+      "name": "rift-motion",
+      "url": "https://github.com/r4dzzz/rift-motion",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "motion-graphics",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/r4dzzz/rift-motion/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/rift-motion/SKILL.md",
+        "skills/rift-storyboard/SKILL.md",
+        "skills/rift-typography/SKILL.md",
+        "skills/rift-transitions/SKILL.md",
+        "skills/rift-sfx/SKILL.md",
+        "skills/rift-review/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 2,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Six agent skills that make editable motion graphics from a video reference or a brief: storyboard, animation, type, transitions, SFX and review.",
+      "zh": "六个 agent skills：从参考视频或 brief 做可编辑动态图形，含分镜、动画、字体、转场、音效和审片。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/6d030ad44dd768fd8a158347fefede8e2e0369c02a417161dee1b5ce0d1b2638/r4dzzz/rift-motion",
+        "custom": false
+      }
+    },
+    {
+      "id": "supart-ty-bilibili-studio",
+      "name": "ty-bilibili-studio",
+      "url": "https://github.com/supart/ty-bilibili-studio",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "video-production",
+        "bilibili"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/supart/ty-bilibili-studio/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/ty-bilibili-studio/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill for video production and Bilibili drafts: preflight the finished cut, dual-ratio covers, upload a draft; publish stays a human decision.",
+      "zh": "面向 Codex 的成片预检、双比例封面和 B 站草稿上传 skill；最终发布仍由人决定。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/a45b09809719e52165e9cb3e159af4a903ff17415f86354e89613689263b3621/supart/ty-bilibili-studio",
+        "custom": false
+      }
+    },
+    {
+      "id": "guangyuniu8023-arch-gridpop-motion-poster",
+      "name": "gridpop-motion-poster",
+      "url": "https://github.com/guangyuniu8023-arch/gridpop-motion-poster",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "motion-graphics",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/guangyuniu8023-arch/gridpop-motion-poster/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Fixed-script digital-grid multi-cursor motion poster skill: 1080x1920 60 fps MP4 via Python and FFmpeg, 128 BPM score, optional offline HyperFrames.",
+      "zh": "端内固定脚本的数字网格多光标动态海报 skill：默认 1080x1920 60fps MP4，Python+FFmpeg 直出，128 BPM 音轨，可选离线 HyperFrames。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0e9d981984c8a42598e0342c1e2e850873f7930622468860132c6a74ad9ad325/guangyuniu8023-arch/gridpop-motion-poster",
+        "custom": false
+      }
+    },
+    {
+      "id": "digitalfact257-droid-juber-video-editor-skill",
+      "name": "juber-video-editor-skill",
+      "url": "https://github.com/digitalfact257-droid/juber-video-editor-skill",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "video-editing",
+        "ffmpeg"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/digitalfact257-droid/juber-video-editor-skill",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Pure-code Python/PIL/FFmpeg YouTube 16:9 editing skill with a Planner/Editor/Reviewer loop, asset catalog and QA. License unknown (no LICENSE).",
+      "zh": "纯代码 Python/PIL/FFmpeg 的 YouTube 16:9 剪辑 skill：策划/剪辑/审片三代理循环、资产目录和质检。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/5640d0a86eacbee825883231196ecefee5e9a8bb810764f815f9f757fab1503f/digitalfact257-droid/juber-video-editor-skill",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "guohuiyuan-framecue",
+      "name": "framecue",
+      "url": "https://github.com/guohuiyuan/framecue",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "short-drama",
+        "video"
+      ],
+      "license": "AGPL-3.0",
+      "license_spdx": "AGPL-3.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/guohuiyuan/framecue/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": true,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill for novel-to-AI-manhua production: storyboards, continuity, VideoForge stills, MiniMax H3 live-sound video, fine cut and pickup shots. AGPL-3.0 copyleft.",
+      "zh": "小说改编 AI 漫剧的 Codex skill：分镜、镜头连戏、VideoForge 生图、MiniMax H3 原声视频、精剪与定点补拍。AGPL-3.0 copyleft。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3bedf19e696abb1268aebe39bf739b7f63ff0bb3badd0c937e552b9bf3f656e5/guohuiyuan/framecue",
+        "custom": false
+      },
+      "link_note": {
+        "en": "AGPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+        "zh": "AGPL-3.0 copyleft。与专有管线结合时需履行源码义务。"
+      }
+    },
+    {
+      "id": "erikkos-ai-science-explainer-lite",
+      "name": "science-explainer-lite",
+      "url": "https://github.com/erikkos-ai/science-explainer-lite",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "explainer",
+        "animation"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/erikkos-ai/science-explainer-lite/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Ask a question, get a finished flat-vector science explainer video. Works in Claude Code, OpenCode and Antigravity. Free voice, no API key. LICENSE is MIT.",
+      "zh": "提问即可得到成片的扁平矢量科学讲解视频。可用于 Claude Code、OpenCode 与 Antigravity。免费配音、无需 API 密钥。LICENSE 为 MIT。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3aa86e5c8ca885ae5724e28cd37b54326c7d6a0dfdd4cf284ec4be3ef5d3dced/erikkos-ai/science-explainer-lite",
+        "custom": false
+      }
+    },
+    {
+      "id": "tiendatmeow-source-soulful-procedural-3d",
+      "name": "soulful-procedural-3d",
+      "url": "https://github.com/tiendatmeow-source/soulful-procedural-3d",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "3d",
+        "character-animation"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/tiendatmeow-source/soulful-procedural-3d/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Code-only 3D character and world skill: box modeling, rigs, procedural animation, blink/breath/gaze life layer and color craft.",
+      "zh": "纯代码做有灵魂的 3D 角色与世界：盒建模、绑定、程序动画、眨眼/呼吸/注视生命层和色彩工艺。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0e3d84116504d488953a9e67db8adc64cd37c5e9f0f0273aae6be7ebd8e0d81b/tiendatmeow-source/soulful-procedural-3d",
+        "custom": false
+      }
+    },
+    {
+      "id": "flowith-ai-remake-everything",
+      "name": "remake-everything",
+      "url": "https://github.com/flowith-ai/remake-everything",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "3d",
+        "film"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/flowith-ai/remake-everything/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/remake-everything/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Skill and tools for coding agents that rebuild film, anime or game shots frame for frame in 3D, then re-film, play or reuse them.",
+      "zh": "给 coding agent 的 skill 与工具：把电影、动画或游戏镜头按帧做成 3D，再重拍、播放或复用。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/47e0b704f3fa08aa758307d73a9215318995c5c105f1dd91b8e54f535b04a871/flowith-ai/remake-everything",
+        "custom": false
+      }
+    },
+    {
+      "id": "4452zsl-blender-forge",
+      "name": "blender-forge",
+      "url": "https://github.com/4452zsl/blender-forge",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "blender",
+        "animation"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/4452zsl/blender-forge/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skill/SKILL.md",
+        "corpus/animation/SKILL.md",
+        "corpus/blender-director/SKILL.md",
+        "corpus/camera-cinematography/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Ninety-five Blender playbooks behind one resident router skill, on-demand packing and a one-shot bpy execution bridge. Not an aggregation of already-cataloged upstream Blender skill repos.",
+      "zh": "95 份 Blender 手册收在一个常驻路由 skill 后，按需打包，并带一次性 bpy 执行桥。不是把已收录的上游 Blender skill 仓再打包。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/468a66d5bd4062da90d28ed04d88473971f3769b3ae92a99b5d7470a185b9585/4452zsl/blender-forge",
+        "custom": false
+      }
+    },
+    {
+      "id": "thanhpham1108-viet-story-video",
+      "name": "viet-story-video",
+      "url": "https://github.com/thanhpham1108/viet-story-video",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "explainer",
+        "captions"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/thanhpham1108/viet-story-video/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/viet-story-video/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill for Vietnamese story films with VieNeu, animation, maps and synced captions. Five templates for books, Qur'an, Bible, history and society.",
+      "zh": "面向 Codex 的越南语故事片 skill：VieNeu、动画、地图和同步字幕。五套模板覆盖书籍、古兰经、圣经、历史与社会。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/c3c2fb6ebdd8ababe70635e9831584bd0545859638b548b15417299e023bb185/thanhpham1108/viet-story-video",
+        "custom": false
+      }
+    },
+    {
+      "id": "pourios-subforge-fa",
+      "name": "subforge-fa",
+      "url": "https://github.com/POuRIos/subforge-fa",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "captions",
+        "localization"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/POuRIos/subforge-fa/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/persian-subtitle-translator/SKILL.md",
+        "editions/parde/SKILL.md",
+        "editions/virast/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Persian (Farsi) subtitle localization skill: 14-gate QA, dual-engine acoustic sync and Virastar typography.",
+      "zh": "波斯语（Farsi）字幕本地化 skill：14 闸门质检、双引擎声学同步和 Virastar 排印。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ea70d57ada41335fc95ae6a7ccec9e5d26ff114b20d637a2d91512bfaec671fb/POuRIos/subforge-fa",
+        "custom": false
+      }
+    },
+    {
+      "id": "nigmat-future-animate-concepts",
+      "name": "animate-concepts",
+      "url": "https://github.com/Nigmat-future/animate-concepts",
+      "type": "skill",
+      "table": "skill",
+      "categories": [
+        "agent-skills",
+        "explainer",
+        "web-animation"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/Nigmat-future/animate-concepts",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/animate-concepts/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Codex skill for learning through interactive animations of promoters, enhancers and cohesin. License unknown (no LICENSE).",
+      "zh": "用交互动画学启动子、增强子和黏连蛋白的 Codex skill。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/34ed8b416bcb8f201afdd8d45a15e565e2da4bdf522a2d95728854f6c1855a76/Nigmat-future/animate-concepts",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "cray5tp-blender-render-queue-mcp",
+      "name": "blender-render-queue-mcp",
+      "url": "https://github.com/Cray5TP/blender-render-queue-mcp",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "blender",
+        "render"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/Cray5TP/blender-render-queue-mcp/blob/main/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "MCP server for Claude Code / Desktop that queues Blender renders, watches progress, reads overlap QA and builds contact sheets. No delete tool; paths sandboxed. Not a SKILL.md package.",
+      "zh": "给 Claude Code / Desktop 的 MCP：排队 Blender 渲染、看进度、读重叠质检、做联系表。无删除工具，路径沙箱。不是 SKILL.md 包。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1a73cccc8404d585b477bc48502a55906892ffeb143fcb78bd052edd1ad87735/Cray5TP/blender-render-queue-mcp",
+        "custom": false
+      }
+    },
+    {
+      "id": "prateekmulye-blender-gpu-mcp",
+      "name": "blender-gpu-mcp",
+      "url": "https://github.com/prateekmulye/blender-gpu-mcp",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "blender",
+        "animation"
+      ],
+      "license": "GPL-3.0",
+      "license_spdx": "GPL-3.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/prateekmulye/blender-gpu-mcp/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/blender-gpu-mcp/SKILL.md",
+        "skills/animation-acting/SKILL.md",
+        "skills/cinematography/SKILL.md",
+        "skills/edit-and-animatic/SKILL.md",
+        "skills/ai-video-handoff/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": true,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Blender MCP for Claude and any MCP client: 96 typed tools, Cycles on Apple Silicon Metal, game-ready GLB and sprite atlases. Ships animation/film skills. GPL-3.0 copyleft. Not a SKILL.md-only package.",
+      "zh": "面向 Claude 与任意 MCP 客户端的 Blender MCP：96 个类型化工具、Apple Silicon Metal 上的 Cycles、游戏向 GLB 与精灵图集。附带动画/影片 skills。GPL-3.0 copyleft。不是纯 SKILL.md 包。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4d50b4c0bd51441f0cd4e403d71acc46666e70b0a8664145ff510b1ff93e6a10/prateekmulye/blender-gpu-mcp",
+        "custom": false
+      },
+      "link_note": {
+        "en": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+        "zh": "GPL-3.0 copyleft。与专有管线结合时需履行源码义务。"
+      }
+    },
+    {
+      "id": "wojciechkownacki-blender-mcp-rust",
+      "name": "blender-mcp-rust",
+      "url": "https://github.com/WojciechKownacki/blender-mcp-rust",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "blender"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/WojciechKownacki/blender-mcp-rust/blob/main/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Fast MCP server in Rust that lets Claude Code work inside Blender. An MCP, not a SKILL.md package.",
+      "zh": "用 Rust 写的快速 MCP：让 Claude Code 在 Blender 里工作。是 MCP，不是 SKILL.md 包。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/b42f21c1fdb070db0d4e39501010bf92c81e68ac88f69efd16b32a60a63084fe/WojciechKownacki/blender-mcp-rust",
+        "custom": false
+      }
+    },
+    {
+      "id": "rolandvyens-industrial-cg-platform-mcp",
+      "name": "industrial-cg-platform-mcp",
+      "url": "https://github.com/RolandVyens/industrial-cg-platform-mcp",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "blender",
+        "cgi"
+      ],
+      "license": "GPL-3.0",
+      "license_spdx": "GPL-3.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/RolandVyens/industrial-cg-platform-mcp/blob/main/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": true,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Industrial CG Platform MCP and Blender bridge, based on Blender Lab blender_mcp. GPL-3.0 copyleft. Not a SKILL.md package.",
+      "zh": "工业 CG 平台 MCP 与 Blender 桥，基于 Blender Lab blender_mcp。GPL-3.0 copyleft。不是 SKILL.md 包。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/0a61bda0ef3d4f4d06a22eaba07650beaa235ae1cfc5cbed3cce186a0ea453c3/RolandVyens/industrial-cg-platform-mcp",
+        "custom": false
+      },
+      "link_note": {
+        "en": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+        "zh": "GPL-3.0 copyleft。与专有管线结合时需履行源码义务。"
+      }
+    },
+    {
+      "id": "heymahh-claublendr",
+      "name": "claublendr",
+      "url": "https://github.com/heymahh/claublendr",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "blender"
+      ],
+      "license": "GPL-3.0",
+      "license_spdx": "GPL-3.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/heymahh/claublendr/blob/main/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": true,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Independent Blender addon to talk to Claude inside Blender and let it edit the scene. Not official Anthropic. GPL-3.0 copyleft. Not a SKILL.md package.",
+      "zh": "独立 Blender 插件：在 Blender 里和 Claude 对话并改场景。非 Anthropic 官方。GPL-3.0 copyleft。不是 SKILL.md 包。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/fe9e49957fed37468c27b9d00fc0dd17e598fd681d4d7a30e9c5b2453d9c61a2/heymahh/claublendr",
+        "custom": false
+      },
+      "link_note": {
+        "en": "GPL-3.0 copyleft. Combining this with proprietary pipelines has source-sharing obligations.",
+        "zh": "GPL-3.0 copyleft。与专有管线结合时需履行源码义务。"
+      }
+    },
+    {
+      "id": "theferrumborn-clapperkit",
+      "name": "ClapperKit",
+      "url": "https://github.com/theferrumborn/ClapperKit",
+      "type": "app",
+      "table": "app-tool",
+      "categories": [
+        "app",
+        "rust",
+        "video"
+      ],
+      "license": "Apache-2.0",
+      "license_spdx": "Apache-2.0",
+      "license_status": "clear",
+      "license_source": "https://github.com/theferrumborn/ClapperKit/blob/main/LICENSE-APACHE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md",
+        "skills/rve-animated-shorts/SKILL.md",
+        "skills/rve-director/SKILL.md",
+        "skills/rve-hyperframes/SKILL.md",
+        "skills/rve-motion-doctrine/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Local Rust video creator/editor (rve CLI) for 2D, 2.5D and 3D, with 30 agent workflows. Dual MIT OR Apache-2.0; GitHub SPDX is Apache-2.0. An app, not a skill.",
+      "zh": "本地 Rust 视频创作/剪辑器（rve CLI），做 2D、2.5D 与 3D，带 30 条 agent 工作流。MIT 或 Apache-2.0 双许可；GitHub SPDX 为 Apache-2.0。是应用，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/782664c6a41c76e06259efb9272ccd0e8628a1b71a7642f4dc2b6e8724e8d5d1/theferrumborn/ClapperKit",
+        "custom": false
+      }
+    },
+    {
+      "id": "jay312008-universal-visual-studio",
+      "name": "universal-visual-studio",
+      "url": "https://github.com/jay312008/universal-visual-studio",
+      "type": "app",
+      "table": "app-tool",
+      "categories": [
+        "app",
+        "animation",
+        "mcp"
+      ],
+      "license": "NO LICENSE",
+      "license_spdx": null,
+      "license_status": "unknown",
+      "license_source": "https://github.com/jay312008/universal-visual-studio",
+      "has_skill_md": true,
+      "skill_paths": [
+        ".agents/skills/universal-visual-studio/SKILL.md",
+        ".agents/skills/pro-svg-and-2d-animation/SKILL.md",
+        ".agents/skills/modular-character-animation/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Local visual creation and animation studio with MCP, CLI and PWA, plus Antigravity skills. An app, not a skill. License unknown (no LICENSE).",
+      "zh": "本地视觉创作与动画工作室，带 MCP、CLI、PWA 和 Antigravity skills。是应用，不是 skill。无 LICENSE，许可存疑。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/4a02ffb536228a131ded82bce91387f71227e858928fd90862d049b045db1279/jay312008/universal-visual-studio",
+        "custom": false
+      },
+      "link_note": {
+        "en": "License unknown (no LICENSE). Do not treat as a clear SPDX grant.",
+        "zh": "许可存疑（无 LICENSE）。勿当作已核清的 SPDX 授权。"
+      }
+    },
+    {
+      "id": "mikeholp87-shortify",
+      "name": "shortify",
+      "url": "https://github.com/mikeholp87/shortify",
+      "type": "tool",
+      "table": "app-tool",
+      "categories": [
+        "tool",
+        "short-video",
+        "captions"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/mikeholp87/shortify/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/shortify/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Open-source AI clipper that turns long videos into vertical 9:16 Shorts, Reels and TikToks with face tracking and word-highlight captions. A tool, not a skill.",
+      "zh": "开源 AI 切片器：把长视频切成 9:16 Shorts / Reels / TikTok，带人脸跟踪和逐字高亮字幕。是工具，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/22682211df03cab7f80eba95403df5dad2ebef4aa5e0d90bf5fa7623ddac6df1/mikeholp87/shortify",
+        "custom": false
+      }
+    },
+    {
+      "id": "astrospacelive-maker-cutscript",
+      "name": "cutscript",
+      "url": "https://github.com/astrospacelive-maker/cutscript",
+      "type": "app",
+      "table": "app-tool",
+      "categories": [
+        "app",
+        "video-editing",
+        "mcp"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/astrospacelive-maker/cutscript/blob/main/LICENSE",
+      "has_skill_md": false,
+      "skill_paths": [],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 1,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Local text-based video editor: remove fillers and pauses, clean sound, lossless export. Works with Claude over MCP. An app, not a skill.",
+      "zh": "本地按文本剪视频：去口头禅和静音、清理声音、无损导出。经 MCP 给 Claude 用。是应用，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/1e9b0cef1482392ec757a969ab509330921cd68df6abf957ae534b8207525d71/astrospacelive-maker/cutscript",
+        "custom": false
+      }
+    },
+    {
+      "id": "jakubvavradev-vcut",
+      "name": "vcut",
+      "url": "https://github.com/jakubvavradev/vcut",
+      "type": "tool",
+      "table": "app-tool",
+      "categories": [
+        "tool",
+        "mcp",
+        "ffmpeg"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/jakubvavradev/vcut/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "One Rust binary for frame-accurate video editing by agents: CLI plus MCP, contact sheets, frame loupe, pipe DSL and verified cuts. A tool, not a skill.",
+      "zh": "给 agent 用的帧精确剪辑：一个 Rust 二进制，CLI 加 MCP，联系表、帧放大镜、管道 DSL 和已验证切片。是工具，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/ce2342c0858de732db627112978d140b242c6e5e0019402d4f402b25aa0e7f36/jakubvavradev/vcut",
+        "custom": false
+      }
+    },
+    {
+      "id": "zackruce-fxckstudio",
+      "name": "fxckstudio",
+      "url": "https://github.com/zackruce/fxckstudio",
+      "type": "app",
+      "table": "app-tool",
+      "categories": [
+        "app",
+        "short-video",
+        "mcp"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/zackruce/fxckstudio/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/viral-short-workflow/SKILL.md",
+        "skills/style-director/SKILL.md",
+        "skills/carousel-builder/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-14",
+      "source": "timed-2026-12-14",
+      "en": "Local Rust video engine for 9:16 Shorts and carousels, with MCP tools and style packs. An app, not a skill.",
+      "zh": "本地 Rust 视频引擎，做 9:16 Shorts 与轮播，带 MCP 工具和风格包。是应用，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/35be6aa902d22e5f01a91bf0d5866ce1fca05810a856d7311309bfdcff4a2409/zackruce/fxckstudio",
+        "custom": false
       }
     }
   ],
