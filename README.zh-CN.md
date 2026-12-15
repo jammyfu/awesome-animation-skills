@@ -6,11 +6,11 @@
 
 本仓原创目录标识。不是第三方画面、产品截图或再分发成片。
 
-378 条 · 6 张类型表 · 5 种语言。Skill 主表在前；库和模型放附表。
+380 条 · 6 张类型表 · 5 种语言。Skill 主表在前；库和模型放附表。
 
 找 skill 或相关工具
 
-[Skill (319)](#agent-skill动画--视频) · [MCP (6)](#mcp) · [应用 / 工具 (26)](#应用--工具部分附带-skill) · [库 (19)](#库不是-skill) · [模型 / 后期 (4)](#模型--后期) · [设计相邻 (4)](#设计相邻-skillui-审美--反-slop)
+[Skill (319)](#agent-skill动画--视频) · [MCP (8)](#mcp) · [应用 / 工具 (26)](#应用--工具部分附带-skill) · [库 (19)](#库不是-skill) · [模型 / 后期 (4)](#模型--后期) · [设计相邻 (4)](#设计相邻-skillui-审美--反-slop)
 
 动画与短视频相关的 **Agent Skill** 精选目录，以及紧密相关的工具。按类型分表：库不是 skill。
 
@@ -27,7 +27,7 @@
 手机上可横向滑动表格，对比封面、项目、许可和类型。
 
 - [Agent Skill（动画 / 视频）](#agent-skill动画--视频) (319)
-- [MCP](#mcp) (6)
+- [MCP](#mcp) (8)
 - [应用 / 工具（部分附带 skill）](#应用--工具部分附带-skill) (26)
 - [库（不是 skill）](#库不是-skill) (19)
 - [模型 / 后期](#模型--后期) (4)
@@ -381,6 +381,8 @@ MCP 服务 / 插件，不是 SKILL.md 技能包。
 | <a href="https://github.com/holdmybeer-gg/blenderwright"><img src="https://opengraph.githubassets.com/a1ee2dff731e4394189e7abbb6f7cad8ab8272926bbbfdfb5005c5e12e158d0c/HoldMyBeer-gg/blenderwright" width="220" alt="Blenderwright (Blender MCP) preview"></a><br><sub>GitHub 官方 social 预览（热链，未复制进本仓）</sub> | [Blenderwright (Blender MCP)](https://github.com/holdmybeer-gg/blenderwright)<br><sub>源页</sub><br><sub>无 SKILL.md（不是 skill 包）</sub><br><sub>GitHub ★ 232</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/HoldMyBeer-gg/blenderwright/blob/main/LICENSE.md))</sub> | Blender 的 MCP 服务器：经签名的本地套接字做建模、材质、渲染等，默认关闭原始 Python。可用于 Claude、Cursor、Codex、Ollama、llama.cpp 或任意 MCP 客户端。是 MCP 服务器，不是 skill。 |
 | <a href="https://github.com/aiseo-virtualabdigital/mcp-video-editor"><img src="https://opengraph.githubassets.com/212c53530b8951351fa6726d31902c329504fc5c7e2bf2cc3bd253d3d41d8139/AISEO-VirtualabDigital/mcp-video-editor" width="220" alt="mcp-video-editor preview"></a><br><sub>GitHub 官方 social 预览（热链，未复制进本仓）</sub> | [mcp-video-editor](https://github.com/aiseo-virtualabdigital/mcp-video-editor)<br><sub>源页</sub><br><sub>⚠ 许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作明确 SPDX 授权。</sub><br><sub>无 SKILL.md（不是 skill 包）</sub><br><sub>GitHub ★ 83</sub> | **存疑 / unknown**<br>存疑 / unknown：GitHub 上无 LICENSE 文件<br><sub>([NO LICENSE](https://github.com/aiseo-virtualabdigital/mcp-video-editor))</sub> | 从 Cursor、Claude、Codex 等调用 CapCut 与 OpenCut 的 MCP 服务器：时间线剪辑、效果目录、配音（OpenAI/ElevenLabs）、Remotion/HyperFrames 渲染。Premiere/Filmora 导出为测试。许可存疑。不是 skill。 |
 | <a href="https://github.com/abo3skralmasaoodi/valmera-mcp"><img src="https://opengraph.githubassets.com/e70ead019ab981699a09b0f96ed2633a4852c611f84bb5bff9d43b285a867656/ABO3SKRALMASAOODI/valmera-mcp" width="220" alt="Valmera MCP preview"></a><br><sub>GitHub 官方 social 预览（热链，未复制进本仓）</sub> | [Valmera MCP](https://github.com/abo3skralmasaoodi/valmera-mcp)<br><sub>源页</sub><br><sub>⚠ 可能需要付费 Valmera 剪辑账号。MIT 仅覆盖 skills 与 MCP 封装。</sub><br><sub>Skill 路径: `skills/edit-video-with-valmera/SKILL.md`, `skills/turn-long-video-into-shorts/SKILL.md`, `skills/verify-published-demo/SKILL.md`, `skills/website-demo-video/SKILL.md`, `powers/valmera-video-editor/skills/valmera-first-edit/SKILL.md`, `plugins/openai/skills/get-started/SKILL.md`</sub><br><sub>GitHub ★ 1</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/ABO3SKRALMASAOODI/valmera-mcp/blob/main/LICENSE))</sub> | 面向 Claude、Codex、Cursor、Gemini CLI 的官方 Valmera AI 剪辑 skills 与托管 MCP 连接器：编辑上传素材、预览、导出 MP4。是 MCP 服务器，不是 skill。可能需要付费 Valmera 账号。 |
+| <a href="https://github.com/CancelYourSaas/hookcut-mcp"><img src="https://opengraph.githubassets.com/3917c46521cd3a810d3cd0ca50088999d4de2a2b4675574e2ac9280f2994bfca/CancelYourSaas/hookcut-mcp" width="220" alt="hookcut-mcp preview"></a><br><sub>GitHub 官方 social 预览（热链，未复制进本仓）</sub> | [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp)<br><sub>源页</sub><br><sub>Skill 路径: `skills/hookcut-brand/SKILL.md`, `skills/hookcut-clip/SKILL.md`, `skills/hookcut-effects/SKILL.md`, `skills/hookcut-repurpose/SKILL.md`, `skills/hookcut-supercut/SKILL.md`, `skills/hookcut-variations/SKILL.md`, `skills/video-style-copy/SKILL.md`</sub><br><sub>GitHub ★ 0</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/CancelYourSaas/hookcut-mcp/blob/main/LICENSE))</sub> | 把长视频（播客、访谈、演讲、直播、产品演示）剪成带字幕、带品牌的竖版短片的 MCP 服务器。Claude 读转录稿挑出片段，Hookcut 在本机完成逐词精确剪切、去停顿与口头禅、自动重构画面、7 种动态字幕样式、品牌套件、钩子标题与 4 种画幅。附带 7 个配套 SKILL.md。是 MCP 服务器，不是 skill。 |
+| <a href="https://github.com/CancelYourSaas/slidecut-mcp"><img src="https://opengraph.githubassets.com/f26104bdac6f83791c601315617c24868e8aa4b5b39fd73d54cbca87862aae28/CancelYourSaas/slidecut-mcp" width="220" alt="slidecut-mcp preview"></a><br><sub>GitHub 官方 social 预览（热链，未复制进本仓）</sub> | [slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp)<br><sub>源页</sub><br><sub>Skill 路径: `skills/slidecut/SKILL.md`</sub><br><sub>GitHub ★ 0</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/CancelYourSaas/slidecut-mcp/blob/main/LICENSE))</sub> | 制作 TikTok 与 Instagram 图片轮播（photo slideshow）的 MCP 服务器。AI 代理写文案并挑图，Slidecut 用 9 种版式（图上大字、拼图网格、清单、聊天记录、图上标签、评分、引言、备忘录页、产品介绍页）与 5 种文字样式渲染 1080 px JPEG，也能生成 MP4。图片搜索走 Unsplash（可选 access key），也支持图片 URL 或本地文件。是 MCP 服务器，不是 skill。 |
 
 ## 应用 / 工具（部分附带 skill）
 

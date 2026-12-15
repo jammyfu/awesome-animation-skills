@@ -398,7 +398,9 @@
     "imageio-imageio-ffmpeg": "Python FFmpeg binary wrapper used in imageio pipelines. A library, not an agent skill.",
     "openai-whisper": "OpenAI Whisper speech-recognition model, widely used for video captions and subtitles. A model, not an agent skill.",
     "systran-faster-whisper": "Faster Whisper transcription via CTranslate2, used in caption pipelines. A model, not an agent skill.",
-    "m-bain-whisperx": "WhisperX automatic speech recognition with word-level timestamps and diarization, for subtitles. A model, not an agent skill."
+    "m-bain-whisperx": "WhisperX automatic speech recognition with word-level timestamps and diarization, for subtitles. A model, not an agent skill.",
+    "cancelyoursaas-hookcut-mcp": "MCP server that turns long videos (podcasts, interviews, talks, streams, product demos) into captioned, branded vertical clips. Claude reads the transcript and picks the moments; Hookcut edits locally on your machine with word-accurate cuts, pause and filler tightening, auto-reframe, 7 animated caption styles, brand kits, hook titles and 4 aspect ratios. Ships 7 companion SKILL.md files. An MCP server, not a skill.",
+    "cancelyoursaas-slidecut-mcp": "MCP server that makes TikTok and Instagram photo slideshows (carousels). Your AI agent writes the slides and picks the photos; Slidecut renders 1080 px JPEGs in 9 layouts (big text on photo, photo grid, list, chat, labels, rating, quote, notes page, product plug) with 5 text styles, and can also make an MP4. Photo search uses Unsplash (optional access key); image URLs or local files also work. An MCP server, not a skill."
   },
   "link_notes": {
     "guiji-renoise-remake": "License unknown (no LICENSE). Do not copy commercial demo assets.",

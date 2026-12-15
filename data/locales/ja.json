@@ -471,7 +471,9 @@
     "ying-hua-claude-science-video": "Claude 向けのプログラム科学解説ツールキット。cairo/numpy キャンバスとカメラ、中国語と英語の字幕、ブルーム/グレイン、moderngl GPU、BGM 解析、効果音、数値 QC、ラウドネス正規化書き出し。",
     "zolem-video-walkthroughs": "コード変更・機能・バグ修正を短いナレーション付きウォークスルーにする。問題、原因、修正、証拠。図、画面録画、字幕。",
     "acooldora-launch-motion-library": "Remotion ローンチフィルムスキル。構築フロー、スマホ優先ショット 24、モーションと文字の規則、品質閾値、自動チェック。前後サンプル付き。LICENSE なし、ライセンス不明／存疑。",
-    "maheshabachu-vantage-video-studio": "一行のアイデアを事実確認済み・ブランド準拠の短尺動画にして公開する Claude Code エージェントハーネス。アプリでありスキルではない。GitHub SPDX は NOASSERTION でライセンス不明／存疑。"
+    "maheshabachu-vantage-video-studio": "一行のアイデアを事実確認済み・ブランド準拠の短尺動画にして公開する Claude Code エージェントハーネス。アプリでありスキルではない。GitHub SPDX は NOASSERTION でライセンス不明／存疑。",
+    "cancelyoursaas-hookcut-mcp": "長い動画（ポッドキャスト、インタビュー、講演、配信、製品デモ）を字幕付き・ブランド入りの縦型ショートクリップに変える MCP サーバー。Claude が文字起こしを読んで区間を選び、Hookcut がローカルで単語単位の正確なカット、ポーズとフィラー語の詰め、自動リフレーム、7 種のアニメーション字幕スタイル、ブランドキット、フックタイトル、4 種のアスペクト比を処理。7 個の同梱 SKILL.md 付き。MCP サーバーでありスキルではない。",
+    "cancelyoursaas-slidecut-mcp": "TikTok と Instagram の写真スライドショー（カルーセル）を作る MCP サーバー。AI エージェントがスライドの文言と写真を選び、Slidecut が 9 レイアウト（写真上の大きな文字、フォトグリッド、リスト、チャット、写真上のラベル、評価、引用、メモ帳ページ、商品紹介）と 5 種の文字スタイルで 1080 px JPEG をレンダリングし、MP4 も生成可能。写真検索は Unsplash（任意のアクセスキー）、画像 URL やローカルファイルも利用可。MCP サーバーでありスキルではない。"
   },
   "link_notes": {
     "guiji-renoise-remake": "ライセンス不明（LICENSE なし）。商用デモ素材を複製しない。",
@@ -586,5 +588,5 @@
     "Unlicense": "パブリックドメイン奉献（Unlicense）",
     "Custom non-commercial": "独自の非商用許諾。商用には書面の許可が必要。GitHub SPDX は NOASSERTION。"
   },
-  "source_sha256": "b906dbf95a130fac7682f5a107f08f7599938c507e0e8ad9aaea27a58327f311"
+  "source_sha256": "89b4f4b6a33e486f033fb49dde40ca277e256ba4475d51188e7b79dbc8058e53"
 }

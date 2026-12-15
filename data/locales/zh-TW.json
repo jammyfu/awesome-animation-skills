@@ -471,7 +471,9 @@
     "ying-hua-claude-science-video": "給 Claude 用的程序化科普講解工具箱：cairo/numpy 畫布與相機、中英字幕、泛光顆粒、moderngl GPU、BGM 分析、音效、數值品管與響度標準化匯出。",
     "zolem-video-walkthroughs": "把一次程式碼改動、功能或修 bug 做成帶旁白的短演示：問題、原因、修復、證據，含圖示、錄影與字幕。",
     "acooldora-launch-motion-library": "Remotion 發布片 skill：搭建流程、24 條手機優先鏡頭配方、動效與字體規則、品質閾值與自動檢查，附前後對照示例片。無 LICENSE，授權存疑。",
-    "maheshabachu-vantage-video-studio": "把一句話想法做成經事實核對、符合品牌的短影音並發布的 Claude Code 代理框架。是應用，不是 skill。GitHub SPDX 為 NOASSERTION，授權存疑。"
+    "maheshabachu-vantage-video-studio": "把一句話想法做成經事實核對、符合品牌的短影音並發布的 Claude Code 代理框架。是應用，不是 skill。GitHub SPDX 為 NOASSERTION，授權存疑。",
+    "cancelyoursaas-hookcut-mcp": "把長影片（播客、訪談、演講、直播、產品示範）剪成帶字幕、帶品牌的直式短片的 MCP 伺服器。Claude 讀逐字稿挑出片段，Hookcut 在本機完成逐字精確剪輯、去停頓與口頭禪、自動重構畫面、7 種動態字幕樣式、品牌套件、鉤子標題與 4 種比例。附帶 7 個配套 SKILL.md。是 MCP 伺服器，不是 skill。",
+    "cancelyoursaas-slidecut-mcp": "製作 TikTok 與 Instagram 圖片輪播（photo slideshow）的 MCP 伺服器。AI 代理寫文案並挑圖，Slidecut 用 9 種版式（圖上大字、拼圖網格、清單、聊天紀錄、圖上標籤、評分、引言、備忘錄頁、產品介紹頁）與 5 種文字樣式渲染 1080 px JPEG，也能產生 MP4。圖片搜尋走 Unsplash（可選 access key），也支援圖片 URL 或本機檔案。是 MCP 伺服器，不是 skill。"
   },
   "link_notes": {
     "guiji-renoise-remake": "授權存疑（無 LICENSE）。禁止複製商業演示成片。",
@@ -586,5 +588,5 @@
     "Unlicense": "公共領域奉獻（Unlicense）",
     "Custom non-commercial": "自訂非商業授權；商用需書面許可。GitHub SPDX 為 NOASSERTION。"
   },
-  "source_sha256": "b906dbf95a130fac7682f5a107f08f7599938c507e0e8ad9aaea27a58327f311"
+  "source_sha256": "89b4f4b6a33e486f033fb49dde40ca277e256ba4475d51188e7b79dbc8058e53"
 }

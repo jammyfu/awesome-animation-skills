@@ -471,7 +471,9 @@
     "ying-hua-claude-science-video": "Claude용 프로그램 과학 설명 툴킷. cairo/numpy 캔버스와 카메라, 중영 자막, 블룸/그레인, moderngl GPU, BGM 분석, 효과음, 수치 QC, 라우드니스 정규화 내보내기.",
     "zolem-video-walkthroughs": "코드 변경, 기능, 버그 수정을 짧은 나레이션 워킹스루로 만든다. 문제, 원인, 수정, 증거. 다이어그램, 화면 녹화, 자막.",
     "acooldora-launch-motion-library": "Remotion 런치 필름 스킬. 구축 흐름, 휴대폰 우선 샷 24, 모션·타이포 규칙, 품질 임계, 자동 검사. 전후 예시 포함. LICENSE 없음, 라이선스 불명/存疑.",
-    "maheshabachu-vantage-video-studio": "한 줄 아이디어를 사실 확인·브랜드에 맞는 숏폼으로 만들어 발행하는 Claude Code 에이전트 하네스. 앱이며 스킬이 아님. GitHub SPDX는 NOASSERTION, 라이선스 불명/存疑."
+    "maheshabachu-vantage-video-studio": "한 줄 아이디어를 사실 확인·브랜드에 맞는 숏폼으로 만들어 발행하는 Claude Code 에이전트 하네스. 앱이며 스킬이 아님. GitHub SPDX는 NOASSERTION, 라이선스 불명/存疑.",
+    "cancelyoursaas-hookcut-mcp": "긴 영상(팟캐스트, 인터뷰, 강연, 스트림, 제품 데모)을 자막과 브랜드가 들어간 세로형 숏클립으로 바꾸는 MCP 서버. Claude가 자막 스크립트를 읽고 구간을 고르며, Hookcut은 로컬에서 단어 단위 정밀 컷, 멈춤과 필러 단어 정리, 자동 리프레임, 7가지 애니메이션 자막 스타일, 브랜드 키트, 훅 제목, 4가지 화면비를 처리. 7개의 함께 제공되는 SKILL.md 포함. MCP 서버이며 스킬이 아님.",
+    "cancelyoursaas-slidecut-mcp": "TikTok과 Instagram 사진 슬라이드쇼(캐러셀)를 만드는 MCP 서버. AI 에이전트가 슬라이드 문구와 사진을 고르면 Slidecut이 9가지 레이아웃(사진 위 큰 글자, 포토 그리드, 목록, 채팅, 사진 위 라벨, 평점, 인용, 메모장 페이지, 제품 소개)과 5가지 텍스트 스타일로 1080 px JPEG를 렌더링하고 MP4도 생성 가능. 사진 검색은 Unsplash(선택적 액세스 키)를 사용하며 이미지 URL이나 로컬 파일도 가능. MCP 서버이며 스킬이 아님."
   },
   "link_notes": {
     "guiji-renoise-remake": "라이선스 불명(LICENSE 없음). 상업 데모 영상을 복사하지 말 것.",
@@ -586,5 +588,5 @@
     "Unlicense": "퍼블릭 도메인 헌정(Unlicense)",
     "Custom non-commercial": "자체 비상업 허가. 상업 이용에는 서면 허가 필요. GitHub SPDX는 NOASSERTION."
   },
-  "source_sha256": "b906dbf95a130fac7682f5a107f08f7599938c507e0e8ad9aaea27a58327f311"
+  "source_sha256": "89b4f4b6a33e486f033fb49dde40ca277e256ba4475d51188e7b79dbc8058e53"
 }
