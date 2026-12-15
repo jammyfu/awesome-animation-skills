@@ -6,11 +6,11 @@
 
 本倉原創目錄識別。不是第三方畫面、產品截圖或再散布成片。
 
-378 條 · 6 張類型表 · 5 種語言。Skill 主表在前；函式庫與模型放附表。
+380 條 · 6 張類型表 · 5 種語言。Skill 主表在前；函式庫與模型放附表。
 
 找 skill 或相關工具
 
-[Skill (319)](#agent-skill動畫--影片) · [MCP (6)](#mcp-伺服器) · [應用 / 工具 (26)](#應用--工具部分附帶-skill) · [函式庫 (19)](#函式庫不是-skill) · [模型 / 後製 (4)](#模型--後製) · [設計相鄰 (4)](#設計相鄰-skillui-品味--反-slop)
+[Skill (319)](#agent-skill動畫--影片) · [MCP (8)](#mcp-伺服器) · [應用 / 工具 (26)](#應用--工具部分附帶-skill) · [函式庫 (19)](#函式庫不是-skill) · [模型 / 後製 (4)](#模型--後製) · [設計相鄰 (4)](#設計相鄰-skillui-品味--反-slop)
 
 動畫與短影音相關的 **Agent Skill** 精選目錄，以及緊密相關的工具。依類型分表：函式庫不是 skill。
 
@@ -27,7 +27,7 @@
 手機上可橫向滑動表格，比較封面、專案、授權與類型。
 
 - [Agent Skill（動畫 / 影片）](#agent-skill動畫--影片) (319)
-- [MCP 伺服器](#mcp-伺服器) (6)
+- [MCP 伺服器](#mcp-伺服器) (8)
 - [應用 / 工具（部分附帶 skill）](#應用--工具部分附帶-skill) (26)
 - [函式庫（不是 skill）](#函式庫不是-skill) (19)
 - [模型 / 後製](#模型--後製) (4)
@@ -381,6 +381,8 @@ MCP 服務／外掛，不是 SKILL.md 技能套件。
 | <a href="https://github.com/holdmybeer-gg/blenderwright"><img src="https://opengraph.githubassets.com/a1ee2dff731e4394189e7abbb6f7cad8ab8272926bbbfdfb5005c5e12e158d0c/HoldMyBeer-gg/blenderwright" width="220" alt="Blenderwright (Blender MCP) preview"></a><br><sub>GitHub 官方 social 預覽（熱連結，未複製進本倉）</sub> | [Blenderwright (Blender MCP)](https://github.com/holdmybeer-gg/blenderwright)<br><sub>來源頁</sub><br><sub>無 SKILL.md（不是 skill 套件）</sub><br><sub>GitHub ★ 232</sub> | 可商用、可修改；保留必要著作權與授權聲明<br><sub>([MIT](https://github.com/HoldMyBeer-gg/blenderwright/blob/main/LICENSE.md))</sub> | Blender 的 MCP 伺服器：經簽署的本機套接字做建模、材質、渲染等，預設關閉原始 Python。可用於 Claude、Cursor、Codex、Ollama、llama.cpp 或任意 MCP 用戶端。是 MCP 伺服器，不是 skill。 |
 | <a href="https://github.com/aiseo-virtualabdigital/mcp-video-editor"><img src="https://opengraph.githubassets.com/212c53530b8951351fa6726d31902c329504fc5c7e2bf2cc3bd253d3d41d8139/AISEO-VirtualabDigital/mcp-video-editor" width="220" alt="mcp-video-editor preview"></a><br><sub>GitHub 官方 social 預覽（熱連結，未複製進本倉）</sub> | [mcp-video-editor](https://github.com/aiseo-virtualabdigital/mcp-video-editor)<br><sub>來源頁</sub><br><sub>⚠ 授權存疑（GitHub SPDX 為 NONE 或 NOASSERTION）。勿當成明確 SPDX 授權。</sub><br><sub>無 SKILL.md（不是 skill 套件）</sub><br><sub>GitHub ★ 83</sub> | **存疑 / unknown**<br>存疑／unknown：GitHub 上無 LICENSE 檔<br><sub>([NO LICENSE](https://github.com/aiseo-virtualabdigital/mcp-video-editor))</sub> | 從 Cursor、Claude、Codex 等呼叫 CapCut 與 OpenCut 的 MCP 伺服器：時間軸剪輯、效果目錄、旁白（OpenAI/ElevenLabs）、Remotion/HyperFrames 渲染。Premiere/Filmora 匯出為測試。授權存疑。不是 skill。 |
 | <a href="https://github.com/abo3skralmasaoodi/valmera-mcp"><img src="https://opengraph.githubassets.com/e70ead019ab981699a09b0f96ed2633a4852c611f84bb5bff9d43b285a867656/ABO3SKRALMASAOODI/valmera-mcp" width="220" alt="Valmera MCP preview"></a><br><sub>GitHub 官方 social 預覽（熱連結，未複製進本倉）</sub> | [Valmera MCP](https://github.com/abo3skralmasaoodi/valmera-mcp)<br><sub>來源頁</sub><br><sub>⚠ 可能需要付費 Valmera 剪輯帳號。MIT 僅覆蓋 skills 與 MCP 封裝。</sub><br><sub>Skill 路徑: `skills/edit-video-with-valmera/SKILL.md`, `skills/turn-long-video-into-shorts/SKILL.md`, `skills/verify-published-demo/SKILL.md`, `skills/website-demo-video/SKILL.md`, `powers/valmera-video-editor/skills/valmera-first-edit/SKILL.md`, `plugins/openai/skills/get-started/SKILL.md`</sub><br><sub>GitHub ★ 1</sub> | 可商用、可修改；保留必要著作權與授權聲明<br><sub>([MIT](https://github.com/ABO3SKRALMASAOODI/valmera-mcp/blob/main/LICENSE))</sub> | 面向 Claude、Codex、Cursor、Gemini CLI 的官方 Valmera AI 剪輯 skills 與託管 MCP 連接器：編輯上傳素材、預覽、匯出 MP4。是 MCP 伺服器，不是 skill。可能需要付費 Valmera 帳號。 |
+| <a href="https://github.com/CancelYourSaas/hookcut-mcp"><img src="https://opengraph.githubassets.com/3917c46521cd3a810d3cd0ca50088999d4de2a2b4675574e2ac9280f2994bfca/CancelYourSaas/hookcut-mcp" width="220" alt="hookcut-mcp preview"></a><br><sub>GitHub 官方 social 預覽（熱連結，未複製進本倉）</sub> | [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp)<br><sub>來源頁</sub><br><sub>Skill 路徑: `skills/hookcut-brand/SKILL.md`, `skills/hookcut-clip/SKILL.md`, `skills/hookcut-effects/SKILL.md`, `skills/hookcut-repurpose/SKILL.md`, `skills/hookcut-supercut/SKILL.md`, `skills/hookcut-variations/SKILL.md`, `skills/video-style-copy/SKILL.md`</sub><br><sub>GitHub ★ 0</sub> | 可商用、可修改；保留必要著作權與授權聲明<br><sub>([MIT](https://github.com/CancelYourSaas/hookcut-mcp/blob/main/LICENSE))</sub> | 把長影片（播客、訪談、演講、直播、產品示範）剪成帶字幕、帶品牌的直式短片的 MCP 伺服器。Claude 讀逐字稿挑出片段，Hookcut 在本機完成逐字精確剪輯、去停頓與口頭禪、自動重構畫面、7 種動態字幕樣式、品牌套件、鉤子標題與 4 種比例。附帶 7 個配套 SKILL.md。是 MCP 伺服器，不是 skill。 |
+| <a href="https://github.com/CancelYourSaas/slidecut-mcp"><img src="https://opengraph.githubassets.com/f26104bdac6f83791c601315617c24868e8aa4b5b39fd73d54cbca87862aae28/CancelYourSaas/slidecut-mcp" width="220" alt="slidecut-mcp preview"></a><br><sub>GitHub 官方 social 預覽（熱連結，未複製進本倉）</sub> | [slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp)<br><sub>來源頁</sub><br><sub>Skill 路徑: `skills/slidecut/SKILL.md`</sub><br><sub>GitHub ★ 0</sub> | 可商用、可修改；保留必要著作權與授權聲明<br><sub>([MIT](https://github.com/CancelYourSaas/slidecut-mcp/blob/main/LICENSE))</sub> | 製作 TikTok 與 Instagram 圖片輪播（photo slideshow）的 MCP 伺服器。AI 代理寫文案並挑圖，Slidecut 用 9 種版式（圖上大字、拼圖網格、清單、聊天紀錄、圖上標籤、評分、引言、備忘錄頁、產品介紹頁）與 5 種文字樣式渲染 1080 px JPEG，也能產生 MP4。圖片搜尋走 Unsplash（可選 access key），也支援圖片 URL 或本機檔案。是 MCP 伺服器，不是 skill。 |
 
 ## 應用 / 工具（部分附帶 skill）
 

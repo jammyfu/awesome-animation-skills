@@ -13636,6 +13636,78 @@
         "en": "License unknown (GitHub SPDX NONE or NOASSERTION). Do not treat as a clear SPDX grant.",
         "zh": "许可存疑（GitHub SPDX 为 NONE 或 NOASSERTION）。勿当作已核清的 SPDX 授权。"
       }
+    },
+    {
+      "id": "cancelyoursaas-hookcut-mcp",
+      "name": "hookcut-mcp",
+      "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "captions",
+        "short-video"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/CancelYourSaas/hookcut-mcp/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/hookcut-brand/SKILL.md",
+        "skills/hookcut-clip/SKILL.md",
+        "skills/hookcut-effects/SKILL.md",
+        "skills/hookcut-repurpose/SKILL.md",
+        "skills/hookcut-supercut/SKILL.md",
+        "skills/hookcut-variations/SKILL.md",
+        "skills/video-style-copy/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-16",
+      "source": "pr-2026-12-16",
+      "en": "MCP server that turns long videos (podcasts, interviews, talks, streams, product demos) into captioned, branded vertical clips. Claude reads the transcript and picks the moments; Hookcut edits locally on your machine with word-accurate cuts, pause and filler tightening, auto-reframe, 7 animated caption styles, brand kits, hook titles and 4 aspect ratios. Ships 7 companion SKILL.md files. An MCP server, not a skill.",
+      "zh": "把长视频（播客、访谈、演讲、直播、产品演示）剪成带字幕、带品牌的竖版短片的 MCP 服务器。Claude 读转录稿挑出片段，Hookcut 在本机完成逐词精确剪切、去停顿与口头禅、自动重构画面、7 种动态字幕样式、品牌套件、钩子标题与 4 种画幅。附带 7 个配套 SKILL.md。是 MCP 服务器，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/3917c46521cd3a810d3cd0ca50088999d4de2a2b4675574e2ac9280f2994bfca/CancelYourSaas/hookcut-mcp",
+        "custom": false
+      }
+    },
+    {
+      "id": "cancelyoursaas-slidecut-mcp",
+      "name": "slidecut-mcp",
+      "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "type": "mcp",
+      "table": "mcp",
+      "categories": [
+        "mcp",
+        "slideshow",
+        "short-video"
+      ],
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_status": "clear",
+      "license_source": "https://github.com/CancelYourSaas/slidecut-mcp/blob/main/LICENSE",
+      "has_skill_md": true,
+      "skill_paths": [
+        "skills/slidecut/SKILL.md"
+      ],
+      "repo_visibility": "public",
+      "copyleft": false,
+      "stars_observed": 0,
+      "stars_observed_at": "2026-12-16",
+      "source": "pr-2026-12-16",
+      "en": "MCP server that makes TikTok and Instagram photo slideshows (carousels). Your AI agent writes the slides and picks the photos; Slidecut renders 1080 px JPEGs in 9 layouts (big text on photo, photo grid, list, chat, labels, rating, quote, notes page, product plug) with 5 text styles, and can also make an MP4. Photo search uses Unsplash (optional access key); image URLs or local files also work. An MCP server, not a skill.",
+      "zh": "制作 TikTok 与 Instagram 图片轮播（photo slideshow）的 MCP 服务器。AI 代理写文案并挑图，Slidecut 用 9 种版式（图上大字、拼图网格、清单、聊天记录、图上标签、评分、引言、备忘录页、产品介绍页）与 5 种文字样式渲染 1080 px JPEG，也能生成 MP4。图片搜索走 Unsplash（可选 access key），也支持图片 URL 或本地文件。是 MCP 服务器，不是 skill。",
+      "notes": "",
+      "preview": {
+        "kind": "github-og",
+        "url": "https://opengraph.githubassets.com/f26104bdac6f83791c601315617c24868e8aa4b5b39fd73d54cbca87862aae28/CancelYourSaas/slidecut-mcp",
+        "custom": false
+      }
     }
   ],
   "discovery": {

@@ -6,11 +6,11 @@
 
 本カタログのオリジナル識別。第三者のフレーム、製品スクリーンショット、再配布クリップではありません。
 
-378 件 · 6 種類の表 · 5 言語。スキル表が先。ライブラリとモデルは付表。
+380 件 · 6 種類の表 · 5 言語。スキル表が先。ライブラリとモデルは付表。
 
 スキルまたは関連ツールを探す
 
-[スキル (319)](#エージェントスキルアニメーション--動画) · [MCP (6)](#mcp-サーバー) · [アプリ / ツール (26)](#アプリ--ツール一部は-skill-同梱) · [ライブラリ (19)](#ライブラリスキルではない) · [モデル / ポスト (4)](#モデル--ポストプロセス) · [デザイン隣接 (4)](#デザイン隣接スキルui-の味--反スロップ)
+[スキル (319)](#エージェントスキルアニメーション--動画) · [MCP (8)](#mcp-サーバー) · [アプリ / ツール (26)](#アプリ--ツール一部は-skill-同梱) · [ライブラリ (19)](#ライブラリスキルではない) · [モデル / ポスト (4)](#モデル--ポストプロセス) · [デザイン隣接 (4)](#デザイン隣接スキルui-の味--反スロップ)
 
 アニメーションと短尺動画向けの **エージェントスキル** と、それに近いツールのキュレーション。種類ごとに表を分けます。ライブラリはスキルではありません。
 
@@ -27,7 +27,7 @@
 スマートフォンでは表を横にスワイプして、プレビュー、プロジェクト、ライセンス、種類を比較できます。
 
 - [エージェントスキル（アニメーション / 動画）](#エージェントスキルアニメーション--動画) (319)
-- [MCP サーバー](#mcp-サーバー) (6)
+- [MCP サーバー](#mcp-サーバー) (8)
 - [アプリ / ツール（一部は skill 同梱）](#アプリ--ツール一部は-skill-同梱) (26)
 - [ライブラリ（スキルではない）](#ライブラリスキルではない) (19)
 - [モデル / ポストプロセス](#モデル--ポストプロセス) (4)
@@ -381,6 +381,8 @@ MCP サーバー／プラグインであり、SKILL.md パッケージではな�
 | <a href="https://github.com/holdmybeer-gg/blenderwright"><img src="https://opengraph.githubassets.com/a1ee2dff731e4394189e7abbb6f7cad8ab8272926bbbfdfb5005c5e12e158d0c/HoldMyBeer-gg/blenderwright" width="220" alt="Blenderwright (Blender MCP) preview"></a><br><sub>GitHub 公式ソーシャルプレビュー（ホットリンク。ここへ複製しない）</sub> | [Blenderwright (Blender MCP)](https://github.com/holdmybeer-gg/blenderwright)<br><sub>ソースページ</sub><br><sub>SKILL.md なし（スキルパッケージではない）</sub><br><sub>GitHub ★ 232</sub> | 商用・改変できる。必要な表示を残す。<br><sub>([MIT](https://github.com/HoldMyBeer-gg/blenderwright/blob/main/LICENSE.md))</sub> | Blender 用 MCP サーバー。署名付きローカルソケットでモデリング、マテリアル、レンダリングなどを行い、生 Python は既定オフ。Claude、Cursor、Codex、Ollama、llama.cpp、任意の MCP クライアント対応。MCP サーバーでありスキルではない。 |
 | <a href="https://github.com/aiseo-virtualabdigital/mcp-video-editor"><img src="https://opengraph.githubassets.com/212c53530b8951351fa6726d31902c329504fc5c7e2bf2cc3bd253d3d41d8139/AISEO-VirtualabDigital/mcp-video-editor" width="220" alt="mcp-video-editor preview"></a><br><sub>GitHub 公式ソーシャルプレビュー（ホットリンク。ここへ複製しない）</sub> | [mcp-video-editor](https://github.com/aiseo-virtualabdigital/mcp-video-editor)<br><sub>ソースページ</sub><br><sub>⚠ ライセンス不明／存疑（GitHub SPDX が NONE または NOASSERTION）。明確な SPDX 許諾として扱わない。</sub><br><sub>SKILL.md なし（スキルパッケージではない）</sub><br><sub>GitHub ★ 83</sub> | **ライセンス不明 / unknown / 存疑**<br>不明 / 存疑：GitHub に LICENSE ファイルがない。<br><sub>([NO LICENSE](https://github.com/aiseo-virtualabdigital/mcp-video-editor))</sub> | Cursor、Claude、Codex などから CapCut と OpenCut を扱う MCP サーバー。タイムライン編集、エフェクト一覧、ボイスオーバー（OpenAI/ElevenLabs）、Remotion/HyperFrames レンダ。Premiere/Filmora 書き出しはベータ。ライセンス不明／存疑。スキルではない。 |
 | <a href="https://github.com/abo3skralmasaoodi/valmera-mcp"><img src="https://opengraph.githubassets.com/e70ead019ab981699a09b0f96ed2633a4852c611f84bb5bff9d43b285a867656/ABO3SKRALMASAOODI/valmera-mcp" width="220" alt="Valmera MCP preview"></a><br><sub>GitHub 公式ソーシャルプレビュー（ホットリンク。ここへ複製しない）</sub> | [Valmera MCP](https://github.com/abo3skralmasaoodi/valmera-mcp)<br><sub>ソースページ</sub><br><sub>⚠ 有償の Valmera 編集アカウントが必要な場合がある。MIT は skills と MCP ラッパのみ。</sub><br><sub>スキルパス: `skills/edit-video-with-valmera/SKILL.md`, `skills/turn-long-video-into-shorts/SKILL.md`, `skills/verify-published-demo/SKILL.md`, `skills/website-demo-video/SKILL.md`, `powers/valmera-video-editor/skills/valmera-first-edit/SKILL.md`, `plugins/openai/skills/get-started/SKILL.md`</sub><br><sub>GitHub ★ 1</sub> | 商用・改変できる。必要な表示を残す。<br><sub>([MIT](https://github.com/ABO3SKRALMASAOODI/valmera-mcp/blob/main/LICENSE))</sub> | Claude、Codex、Cursor、Gemini CLI 向けの公式 Valmera AI 動画編集スキルとホスト型 MCP コネクタ。アップロード素材の編集、プレビュー確認、MP4 書き出し。MCP サーバーでありスキルではない。有償 Valmera アカウントが必要な場合がある。 |
+| <a href="https://github.com/CancelYourSaas/hookcut-mcp"><img src="https://opengraph.githubassets.com/3917c46521cd3a810d3cd0ca50088999d4de2a2b4675574e2ac9280f2994bfca/CancelYourSaas/hookcut-mcp" width="220" alt="hookcut-mcp preview"></a><br><sub>GitHub 公式ソーシャルプレビュー（ホットリンク。ここへ複製しない）</sub> | [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp)<br><sub>ソースページ</sub><br><sub>スキルパス: `skills/hookcut-brand/SKILL.md`, `skills/hookcut-clip/SKILL.md`, `skills/hookcut-effects/SKILL.md`, `skills/hookcut-repurpose/SKILL.md`, `skills/hookcut-supercut/SKILL.md`, `skills/hookcut-variations/SKILL.md`, `skills/video-style-copy/SKILL.md`</sub><br><sub>GitHub ★ 0</sub> | 商用・改変できる。必要な表示を残す。<br><sub>([MIT](https://github.com/CancelYourSaas/hookcut-mcp/blob/main/LICENSE))</sub> | 長い動画（ポッドキャスト、インタビュー、講演、配信、製品デモ）を字幕付き・ブランド入りの縦型ショートクリップに変える MCP サーバー。Claude が文字起こしを読んで区間を選び、Hookcut がローカルで単語単位の正確なカット、ポーズとフィラー語の詰め、自動リフレーム、7 種のアニメーション字幕スタイル、ブランドキット、フックタイトル、4 種のアスペクト比を処理。7 個の同梱 SKILL.md 付き。MCP サーバーでありスキルではない。 |
+| <a href="https://github.com/CancelYourSaas/slidecut-mcp"><img src="https://opengraph.githubassets.com/f26104bdac6f83791c601315617c24868e8aa4b5b39fd73d54cbca87862aae28/CancelYourSaas/slidecut-mcp" width="220" alt="slidecut-mcp preview"></a><br><sub>GitHub 公式ソーシャルプレビュー（ホットリンク。ここへ複製しない）</sub> | [slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp)<br><sub>ソースページ</sub><br><sub>スキルパス: `skills/slidecut/SKILL.md`</sub><br><sub>GitHub ★ 0</sub> | 商用・改変できる。必要な表示を残す。<br><sub>([MIT](https://github.com/CancelYourSaas/slidecut-mcp/blob/main/LICENSE))</sub> | TikTok と Instagram の写真スライドショー（カルーセル）を作る MCP サーバー。AI エージェントがスライドの文言と写真を選び、Slidecut が 9 レイアウト（写真上の大きな文字、フォトグリッド、リスト、チャット、写真上のラベル、評価、引用、メモ帳ページ、商品紹介）と 5 種の文字スタイルで 1080 px JPEG をレンダリングし、MP4 も生成可能。写真検索は Unsplash（任意のアクセスキー）、画像 URL やローカルファイルも利用可。MCP サーバーでありスキルではない。 |
 
 ## アプリ / ツール（一部は skill 同梱）
 
