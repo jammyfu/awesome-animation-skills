@@ -1,5 +1,12 @@
 # WORKLOG.md
 
+## 2026-12-19 — Timed collection quality gate
+
+- Scouted the window since PR #11 (2026-12-15): agent skills (`SKILL.md`, topic `agent-skills`) plus related MCP / app / tool. Deduped against `data/entries.json`, `data/excluded.json`, and open PRs #4–#12 (read-only; those PRs were not modified).
+- Added 92 public rows (82 skill, 4 mcp, 4 app, 2 tool). No new library or model rows in this window. Unknown / NOASSERTION stay `license_status=unknown`. Four hosted/API rows are `api-only`.
+- Repaired seven main rows: kaomei→doorlessai transfers, luckysonyu99→lucaisgrowing, acooldora/launch-motion-library→launch-video-skills, chilingling MIT, Anniket074 rename, aeolus-reel MIT→AGPL-3.0 copyleft. Dropped dead `aipmandy/andy-video-skill` (HTTP 404) into excluded; did not use a 0-star fork. CoderSkills remains labeled private. punchbox-video-studio stays excluded.
+- Regenerated five-language READMEs. Did not merge. Did not touch already-open PRs.
+
 ## 2026-12-07 — Retry GitHub API 502 in check_links
 
 - `tools/check_links.py` retries GitHub repo metadata on 429/5xx and timeouts. CI failed once on a live `lgarbayo/product-walkthrough-video` 502; the catalog row is unchanged.
