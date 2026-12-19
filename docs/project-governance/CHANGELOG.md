@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-19 (timed collection)
+
+- Catalog +92 public animation/short-video rows from the 2026-12-15…2026-12-19 scout, minus one dead main row (378 → 469). Type-split tables preserved; no new library/model rows this window.
+- Existing-row repairs: two kaomei repos transferred to doorlessai; claymation and launch-video-skills successor URLs; chilingling now MIT; Anniket074 renamed; aeolus-reel AGPL-3.0 copyleft. Dropped `aipmandy/andy-video-skill` (GitHub 404).
+- Regenerated five-language READMEs via `tools/render_readme.py`. Did not merge.
+
 ## 2026-12-07 (larger preview thumbnails)
 
 - Preview / 封面 table images render at `width="220"` (was 160). Still a table thumbnail, not a hero. Hotlink only; no preview binaries added.

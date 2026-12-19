@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-19",
   "entries": [
     {
       "id": "vercel-labs-skills",
@@ -160,6 +160,16 @@
       "license_status": "unknown",
       "drop_reason": "Documentation copy of already-cataloged remotion-dev/skills (same remotion-* skill set, not official).",
       "drop_reason_zh": "已收录 remotion-dev/skills 的文档整理/复制（同一套 remotion-* skill），非官方仓。"
+    },
+    {
+      "id": "aipmandy-andy-video-skill",
+      "name": "AIPMAndy/Andy-Video-Skill",
+      "url": "https://github.com/aipmandy/andy-video-skill",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "unknown",
+      "drop_reason": "GitHub 404 on 2026-12-19 verification; original AIPMAndy/Andy-Video-Skill is gone. Did not substitute the 0-star third-party fork. Distinct from remaining AIPMAndy/Apple-Style-Video-Skill.",
+      "drop_reason_zh": "2026-12-19 复核时 GitHub 404，原仓 AIPMAndy/Andy-Video-Skill 已失效。未改用 0 星第三方 fork。与仍收录的 AIPMAndy/Apple-Style-Video-Skill 不是同一仓。"
     }
   ]
 }
