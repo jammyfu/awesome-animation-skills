@@ -160,6 +160,76 @@
       "license_status": "unknown",
       "drop_reason": "Documentation copy of already-cataloged remotion-dev/skills (same remotion-* skill set, not official).",
       "drop_reason_zh": "已收录 remotion-dev/skills 的文档整理/复制（同一套 remotion-* skill），非官方仓。"
+    },
+    {
+      "id": "aipmandy-andy-video-skill",
+      "name": "AIPMAndy/Andy-Video-Skill",
+      "url": "https://github.com/aipmandy/andy-video-skill",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "GitHub 404 on 2026-12-25 verification; original public skill repo is gone (site-only AndyVideoSkill-site is not a replacement skill pack).",
+      "drop_reason_zh": "2026-12-25 复核 GitHub 404，原公开 skill 仓已消失；官网仓 AndyVideoSkill-site 不是可安装 skill 包。"
+    },
+    {
+      "id": "datongcfl-keynote-shorts-skill",
+      "name": "datongcfl/keynote-shorts-skill",
+      "url": "https://github.com/datongcfl/keynote-shorts-skill",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "GitHub 404 on 2026-12-25 verification; repository deleted, no official rename found.",
+      "drop_reason_zh": "2026-12-25 复核 GitHub 404，仓已删除，未找到官方更名。"
+    },
+    {
+      "id": "datongcfl-graphite-shorts-skill",
+      "name": "datongcfl/graphite-shorts-skill",
+      "url": "https://github.com/datongcfl/graphite-shorts-skill",
+      "type": "skill",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "GitHub 404 on 2026-12-25 verification; repository deleted, no official rename found.",
+      "drop_reason_zh": "2026-12-25 复核 GitHub 404，仓已删除，未找到官方更名。"
+    },
+    {
+      "id": "luckysonyu99-claymation-video-skill",
+      "name": "luckysonyu99/claymation-video-skill",
+      "url": "https://github.com/luckysonyu99/claymation-video-skill",
+      "type": "skill",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "GitHub 404 on 2026-12-25 verification; original repo gone. Did not retarget to a different-owner copy.",
+      "drop_reason_zh": "2026-12-25 复核 GitHub 404，原仓消失；不改挂到其他账号的拷贝。"
+    },
+    {
+      "id": "subclip-app-community-video-editing-skills",
+      "name": "subclip-app/community-video-editing-skills",
+      "url": "https://github.com/subclip-app/community-video-editing-skills",
+      "type": "other",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Community directory that vendors/copies already-cataloged third-party video skills (bang-motion, huashu-motion, video-shotcraft, reanimate, stickman, hallmark, etc.), not an original main-table skill.",
+      "drop_reason_zh": "社区目录：把已收录的第三方视频 skills 再打包（bang-motion、huashu-motion、video-shotcraft 等），不是原创主表 skill。"
+    },
+    {
+      "id": "visualxintelligence-motion-tools-and-skills",
+      "name": "VisualxIntelligence/motion-tools-and-skills",
+      "url": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
+      "type": "other",
+      "license": "MIT",
+      "license_status": "clear",
+      "drop_reason": "Aggregation of already-cataloged upstream skills plus vendored Three.js; keep linking the original rows instead.",
+      "drop_reason_zh": "把已收录上游 skills 再聚合，并 vendor 了 Three.js；主表继续链原仓。"
+    },
+    {
+      "id": "youichi-uda-blender-mcp-pro",
+      "name": "youichi-uda/blender-mcp-pro",
+      "url": "https://github.com/youichi-uda/blender-mcp-pro",
+      "type": "mcp",
+      "license": null,
+      "license_status": "unknown",
+      "drop_reason": "Paid storefront stub (itch.io / Gumroad); public GitHub tree has no LICENSE and is not a redistributable MCP source.",
+      "drop_reason_zh": "付费商店页（itch.io / Gumroad）；公开仓无 LICENSE，也不是可再分发的 MCP 源码。"
     }
   ]
 }

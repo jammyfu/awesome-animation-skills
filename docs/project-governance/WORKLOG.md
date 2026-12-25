@@ -1,5 +1,12 @@
 # WORKLOG.md
 
+## 2026-12-25 — Timed collection and quality gate
+
+- Live-verified 33 candidate GitHub repos. Accepted 30 public rows after license/SKILL.md/type checks. Star snapshots dated 2026-12-25.
+- Dropped 4 catalog rows that 404: `aipmandy/andy-video-skill`, `datongcfl/keynote-shorts-skill`, `datongcfl/graphite-shorts-skill`, `luckysonyu99/claymation-video-skill`.
+- Repaired rename `acooldora/launch-video-skills` (MIT). Repaired licenses: mcp-video-editor and aeolus-reel AGPL-3.0 copyleft; web-tutorial-video MIT.
+- Excluded community skill directories, a Three.js-vendoring aggregation, and `youichi-uda/blender-mcp-pro` (paid stub, no LICENSE). Did not merge.
+
 ## 2026-12-07 — Retry GitHub API 502 in check_links
 
 - `tools/check_links.py` retries GitHub repo metadata on 429/5xx and timeouts. CI failed once on a live `lgarbayo/product-walkthrough-video` 502; the catalog row is unchanged.
