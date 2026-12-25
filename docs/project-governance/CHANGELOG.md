@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-25 (timed collection)
+
+- Timed collection pass: 30 new public rows (12 skill, 3 MCP, 13 app-tool, 2 library). Did not list libraries, apps or MCP servers as skills.
+- Catalog maintenance: dropped 4 GitHub 404 rows; retargeted `acooldora/launch-motion-library` to `acooldora/launch-video-skills` (MIT); updated three stale SPDX records (AGPL-3.0 / MIT).
+- Rejected meta aggregations and a paid Blender MCP storefront; recorded them in `data/excluded.json`. Regenerated five-language READMEs. Did not merge.
+
 ## 2026-12-07 (larger preview thumbnails)
 
 - Preview / 封面 table images render at `width="220"` (was 160). Still a table thumbnail, not a hero. Hotlink only; no preview binaries added.
